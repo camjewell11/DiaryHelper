@@ -1,0 +1,1266 @@
+{
+  "region": "KARAMJA",
+  "name": "Karamja",
+  "journalTitle": "Karamja Area Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Karamja_Diary",
+  "tasks": [
+    {
+      "id": "karamja_easy_01",
+      "tier": "EASY",
+      "text": "Pick 5 bananas from the plantation located east of the volcano.",
+      "done": {
+        "var": "KARAMJA_EASY_BANANA",
+        "min": 5
+      },
+      "steps": [
+        "Pick 5 bananas from the banana plantation."
+      ],
+      "location": "Banana plantation, east of the volcano",
+      "wiki": "https://oldschool.runescape.wiki/w/banana"
+    },
+    {
+      "id": "karamja_easy_02",
+      "tier": "EASY",
+      "text": "Use the rope swing to travel to the Moss Giant Island north-west of Karamja.",
+      "journalText": "Use the rope swing to travel to the small island north-west of Karamja, where the moss giants are.",
+      "done": {
+        "var": "KARAMJA_EASY_SWING",
+        "min": 1
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 10
+      },
+      "steps": [
+        "Swing on the ropeswing west of Brimhaven."
+      ],
+      "location": "West of Brimhaven",
+      "wiki": "https://oldschool.runescape.wiki/w/Ropeswing_(Brimhaven)"
+    },
+    {
+      "id": "karamja_easy_03",
+      "tier": "EASY",
+      "text": "Mine some gold from the rocks on the north-west peninsula of Karamja.",
+      "done": {
+        "var": "KARAMJA_EASY_GOLD",
+        "min": 1
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 40
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine a gold rock north west of Brimhaven."
+      ],
+      "location": "North-west of Brimhaven",
+      "wiki": "https://oldschool.runescape.wiki/w/gold_ore"
+    },
+    {
+      "id": "karamja_easy_04",
+      "tier": "EASY",
+      "text": "Travel to Port Sarim via the dock, east of Musa Point.",
+      "done": {
+        "var": "KARAMJA_EASY_BOAT_SARIM",
+        "min": 1
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Travel to Port Sarim from Musa Point with the Customs officer."
+      ],
+      "location": "Musa Point docks",
+      "wiki": "https://oldschool.runescape.wiki/w/Port_Sarim"
+    },
+    {
+      "id": "karamja_easy_05",
+      "tier": "EASY",
+      "text": "Travel to Ardougne via the port near Brimhaven.",
+      "done": {
+        "var": "KARAMJA_EASY_BOAT_ARDY",
+        "min": 1
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Travel to Ardougne from Brimhaven with Captain Barnaby."
+      ],
+      "location": "Brimhaven docks",
+      "wiki": "https://oldschool.runescape.wiki/w/Ardougne"
+    },
+    {
+      "id": "karamja_easy_06",
+      "tier": "EASY",
+      "text": "Explore Cairn Island to the west of Karamja.",
+      "done": {
+        "var": "KARAMJA_EASY_CAIRN",
+        "min": 1
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 15
+      },
+      "steps": [
+        "Climb the rocks east of Cairn Isle and cross the bridge."
+      ],
+      "location": "Cairn Isle, west of Karamja",
+      "wiki": "https://oldschool.runescape.wiki/w/Cairn_Isle"
+    },
+    {
+      "id": "karamja_easy_07",
+      "tier": "EASY",
+      "text": "Use the Fishing spots north of the banana plantation.",
+      "done": {
+        "var": "KARAMJA_EASY_FISHING",
+        "min": 1
+      },
+      "items": [
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Fish north of the banana plantation."
+      ],
+      "location": "North of the banana plantation",
+      "wiki": "https://oldschool.runescape.wiki/w/Fishing_spots"
+    },
+    {
+      "id": "karamja_easy_08",
+      "tier": "EASY",
+      "text": "Collect 5 seaweed from anywhere on Karamja.",
+      "done": {
+        "var": "KARAMJA_EASY_SEAWEED",
+        "min": 5
+      },
+      "steps": [
+        "Pick up 5 seaweed on Karamja's coast. You can just drop a piece and pick it up again 5 times."
+      ],
+      "location": "Karamja coast",
+      "wiki": "https://oldschool.runescape.wiki/w/seaweed"
+    },
+    {
+      "id": "karamja_easy_09",
+      "tier": "EASY",
+      "text": "Attempt the TzHaar Fight Pits or Fight Cave.",
+      "done": {
+        "var": "KARAMJA_EASY_TZHAAR",
+        "min": 1
+      },
+      "steps": [
+        "Enter the fight pits or fight caves in Mor Ul Rek under the Karamja Volcano."
+      ],
+      "notes": [
+        "You can leave once the first wave starts. The Fight Pits need at least one other player."
+      ],
+      "location": "Mor Ul Rek, under the volcano",
+      "wiki": "https://oldschool.runescape.wiki/w/TzHaar_Fight_Pit"
+    },
+    {
+      "id": "karamja_easy_10",
+      "tier": "EASY",
+      "text": "Kill a jogre in the Pothole dungeon.",
+      "done": {
+        "var": "KARAMJA_EASY_JOGRE",
+        "min": 1
+      },
+      "steps": [
+        "Enter the dungeon east of Tai Bwo Wannai, and kill a Jogre in there."
+      ],
+      "location": "Pothole Dungeon, east of Tai Bwo Wannai",
+      "wiki": "https://oldschool.runescape.wiki/w/jogre"
+    },
+    {
+      "id": "karamja_medium_01",
+      "tier": "MEDIUM",
+      "text": "Claim a ticket from the Agility Arena in Brimhaven.",
+      "done": {
+        "var": "KARAMJA_MED_AGILITY",
+        "min": 1
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 200
+        }
+      ],
+      "steps": [
+        "Pay Cap'n Izzy No-Beard 200 coins and enter the Agility Arena.",
+        "Tag marked pillars until you get a ticket."
+      ],
+      "notes": [
+        "40 Agility is recommended."
+      ],
+      "location": "Brimhaven Agility Arena",
+      "wiki": "https://oldschool.runescape.wiki/w/Brimhaven_Agility_Arena",
+      "unverified": [
+        "RuneLite lists 30 Agility as required. The wiki only recommends 40."
+      ]
+    },
+    {
+      "id": "karamja_medium_02",
+      "tier": "MEDIUM",
+      "text": "Discover hidden wall in the dungeon below the volcano.",
+      "done": {
+        "var": "KARAMJA_MED_VOLCANO",
+        "min": 1
+      },
+      "requires": {
+        "quest": "DRAGON_SLAYER_I",
+        "state": "STARTED"
+      },
+      "steps": [
+        "Enter the dungeon under the volcano.",
+        "Go through the hidden wall."
+      ],
+      "location": "Karamja Volcano dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Wall_(Crandor_and_Karamja_Dungeon)"
+    },
+    {
+      "id": "karamja_medium_03",
+      "tier": "MEDIUM",
+      "text": "Visit the Isle of Crandor via the dungeon below the volcano.",
+      "done": {
+        "var": "KARAMJA_MED_CRANDOR",
+        "min": 1
+      },
+      "requires": {
+        "quest": "DRAGON_SLAYER_I",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the dungeon under the volcano.",
+        "Go through the hidden wall and past the lesser demons.",
+        "Climb the rope up to Crandor."
+      ],
+      "location": "Karamja Volcano dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Crandor"
+    },
+    {
+      "id": "karamja_medium_04",
+      "tier": "MEDIUM",
+      "text": "Use Vigroy and Hajedy's cart service.",
+      "done": {
+        "var": "KARAMJA_MED_CART",
+        "min": 1
+      },
+      "requires": {
+        "quest": "SHILO_VILLAGE",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 200
+        }
+      ],
+      "steps": [
+        "Pay for a ride on the cart between Brimhaven and Shilo Village."
+      ],
+      "location": "Brimhaven or Shilo Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Vigroy"
+    },
+    {
+      "id": "karamja_medium_05",
+      "tier": "MEDIUM",
+      "text": "Earn 100% favour in the village of Tai Bwo Wannai.",
+      "done": {
+        "var": "KARAMJA_MED_CLEANUP",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "JUNGLE_POTION",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 10
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_MACHETE"
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        },
+        {
+          "item": "ANY_PICKAXE",
+          "optional": true
+        },
+        {
+          "item": "ANTIPOISON",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Talk to Murcaily in the east of Tai Bwo Wannai to start the cleanup.",
+        "Chop light jungle and repair the rotten fences until you have 100% favour."
+      ],
+      "location": "Tai Bwo Wannai",
+      "wiki": "https://oldschool.runescape.wiki/w/Tai_Bwo_Wannai_Cleanup"
+    },
+    {
+      "id": "karamja_medium_06",
+      "tier": "MEDIUM",
+      "text": "Cook a spider on a stick.",
+      "done": {
+        "var": "KARAMJA_MED_SPIDER",
+        "min": 1
+      },
+      "requires": {
+        "skill": "COOKING",
+        "level": 16
+      },
+      "items": [
+        {
+          "item": "SPIDER_CARCASS"
+        },
+        {
+          "item": "ARROW_SHAFT_OR_SKEWER_STICK"
+        }
+      ],
+      "steps": [
+        "Use the spider carcass on a skewer stick or arrow shaft.",
+        "Cook it on a fire or range."
+      ],
+      "location": "Any fire or range",
+      "wiki": "https://oldschool.runescape.wiki/w/Spider_on_stick"
+    },
+    {
+      "id": "karamja_medium_07",
+      "tier": "MEDIUM",
+      "text": "Charter the Lady of the Waves from Cairn Isle to Port Khazard.",
+      "done": {
+        "var": "KARAMJA_MED_KHAZARD",
+        "min": 1
+      },
+      "requires": {
+        "quest": "SHILO_VILLAGE",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Charter the Lady of the Waves from south of Cairn Isle to Port Khazard."
+      ],
+      "location": "South of Cairn Isle",
+      "wiki": "https://oldschool.runescape.wiki/w/Lady_of_the_Waves"
+    },
+    {
+      "id": "karamja_medium_08",
+      "tier": "MEDIUM",
+      "text": "Cut a log from a teak tree.",
+      "done": {
+        "var": "KARAMJA_MED_TEAK",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "JUNGLE_POTION",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 35
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TRADING_STICKS",
+          "qty": 100
+        }
+      ],
+      "steps": [
+        "Pay 100 trading sticks to enter the Hardwood Grove in Tai Bwo Wannai.",
+        "Chop a teak tree."
+      ],
+      "notes": [
+        "The Kharazi Jungle also has teak trees. Getting there needs Legends' Quest started, and a machete or 79 Agility."
+      ],
+      "location": "Hardwood Grove, Tai Bwo Wannai",
+      "wiki": "https://oldschool.runescape.wiki/w/teak_tree"
+    },
+    {
+      "id": "karamja_medium_09",
+      "tier": "MEDIUM",
+      "text": "Cut a log from a mahogany tree.",
+      "done": {
+        "var": "KARAMJA_MED_MAHOGANY",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "JUNGLE_POTION",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 50
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TRADING_STICKS",
+          "qty": 100
+        }
+      ],
+      "steps": [
+        "Pay 100 trading sticks to enter the Hardwood Grove in Tai Bwo Wannai.",
+        "Chop a mahogany tree."
+      ],
+      "notes": [
+        "The Kharazi Jungle also has mahogany trees. Getting there needs Legends' Quest started, and a machete or 79 Agility."
+      ],
+      "location": "Hardwood Grove, Tai Bwo Wannai",
+      "wiki": "https://oldschool.runescape.wiki/w/mahogany_tree"
+    },
+    {
+      "id": "karamja_medium_10",
+      "tier": "MEDIUM",
+      "text": "Catch a karambwan.",
+      "done": {
+        "var": "KARAMJA_MED_KARAMBWAN",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "TAI_BWO_WANNAI_TRIO",
+            "state": "PARTIAL",
+            "note": "until you can fish karambwan"
+          },
+          {
+            "skill": "FISHING",
+            "level": 65
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "KARAMBWAN_VESSEL"
+        },
+        {
+          "item": "RAW_KARAMBWANJI"
+        },
+        {
+          "item": "SMALL_FISHING_NET",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Fill the karambwan vessel with raw karambwanji.",
+        "Fish at the karambwan spot."
+      ],
+      "location": "North-east coast of Karamja",
+      "wiki": "https://oldschool.runescape.wiki/w/raw_karambwan"
+    },
+    {
+      "id": "karamja_medium_11",
+      "tier": "MEDIUM",
+      "text": "Exchange gems for a machete.",
+      "done": {
+        "var": "KARAMJA_MED_MACHETTE",
+        "min": 1
+      },
+      "requires": {
+        "quest": "JUNGLE_POTION",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "GOUT_TUBER"
+        },
+        {
+          "item": "OPAL",
+          "qty": 3
+        },
+        {
+          "item": "TRADING_STICKS",
+          "qty": 300
+        }
+      ],
+      "steps": [
+        "Talk to Sharimika in Tai Bwo Wannai first, or the option won't show.",
+        "Bring Safta Doc a gout tuber, three opals and 300 trading sticks."
+      ],
+      "notes": [
+        "Jades need 600 sticks and red topazes 1,200. Cut and uncut gems both work."
+      ],
+      "location": "Tai Bwo Wannai",
+      "wiki": "https://oldschool.runescape.wiki/w/gems"
+    },
+    {
+      "id": "karamja_medium_12",
+      "tier": "MEDIUM",
+      "text": "Use the gnome glider to travel to Karamja.",
+      "done": {
+        "var": "KARAMJA_MED_GLIDER",
+        "min": 1
+      },
+      "requires": {
+        "quest": "THE_GRAND_TREE",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Fly on a Gnome Glider to Karamja."
+      ],
+      "location": "Any gnome glider",
+      "wiki": "https://oldschool.runescape.wiki/w/gnome_glider"
+    },
+    {
+      "id": "karamja_medium_13",
+      "tier": "MEDIUM",
+      "text": "Grow a healthy fruit tree in the patch near Brimhaven.",
+      "done": {
+        "var": "KARAMJA_MED_FARMING",
+        "min": 1
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 27
+      },
+      "items": [
+        {
+          "item": "ANY_FRUIT_TREE_SAPLING"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant any fruit tree sapling in the Brimhaven patch.",
+        "Check its health when it has grown."
+      ],
+      "location": "Fruit tree patch, Brimhaven",
+      "wiki": "https://oldschool.runescape.wiki/w/fruit_tree"
+    },
+    {
+      "id": "karamja_medium_14",
+      "tier": "MEDIUM",
+      "text": "Trap a horned graahk.",
+      "done": {
+        "var": "KARAMJA_MED_GRAAHK",
+        "min": 1
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 41
+      },
+      "items": [
+        {
+          "item": "TEASING_STICK"
+        },
+        {
+          "item": "KNIFE"
+        },
+        {
+          "item": "LOGS"
+        }
+      ],
+      "steps": [
+        "Place logs over a pit north of Cairn Isle, and poke a graahk with a teasing stick. Jump over the pits until the graahk falls in and loot it."
+      ],
+      "location": "Karamja hunter area, north of Cairn Isle",
+      "wiki": "https://oldschool.runescape.wiki/w/horned_graahk"
+    },
+    {
+      "id": "karamja_medium_15",
+      "tier": "MEDIUM",
+      "text": "Chop the vines to gain deeper access to Brimhaven Dungeon.",
+      "done": {
+        "var": "KARAMJA_MED_SHILO_VINES",
+        "min": 1
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 10
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "COINS",
+          "qty": 875
+        }
+      ],
+      "steps": [
+        "Enter Brimhaven Dungeon.",
+        "Chop the vines nearby."
+      ],
+      "location": "Brimhaven Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Vines_(Brimhaven_Dungeon)"
+    },
+    {
+      "id": "karamja_medium_16",
+      "tier": "MEDIUM",
+      "text": "Cross the lava using the stepping stones within Brimhaven Dungeon.",
+      "done": {
+        "var": "KARAMJA_MED_SHILO_LAVA",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 10
+          },
+          {
+            "skill": "AGILITY",
+            "level": 12
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "COINS",
+          "qty": 875
+        }
+      ],
+      "steps": [
+        "Enter Brimhaven Dungeon.",
+        "Cross the lava to the west of the entrance."
+      ],
+      "location": "Brimhaven Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Stepping_stones_(Western_Brimhaven_Dungeon)"
+    },
+    {
+      "id": "karamja_medium_17",
+      "tier": "MEDIUM",
+      "text": "Climb the stairs within Brimhaven Dungeon.",
+      "done": {
+        "var": "KARAMJA_MED_SHILO_STAIRS",
+        "min": 1
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 10
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "COINS",
+          "qty": 875
+        }
+      ],
+      "steps": [
+        "Enter Brimhaven Dungeon.",
+        "Climb up to the top floor of the Brimhaven Dungeon."
+      ],
+      "location": "Brimhaven Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon"
+    },
+    {
+      "id": "karamja_medium_18",
+      "tier": "MEDIUM",
+      "text": "Charter a ship from the shipyard in the far east of Karamja.",
+      "done": {
+        "var": "KARAMJA_MED_CHARTER",
+        "min": 1
+      },
+      "requires": {
+        "quest": "THE_GRAND_TREE",
+        "state": "PARTIAL",
+        "note": "until you can enter the shipyard"
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 200
+        }
+      ],
+      "steps": [
+        "Travel with the charter ship in the Shipyard. Musa Point is the cheapest destination."
+      ],
+      "location": "Shipyard, east Karamja",
+      "wiki": "https://oldschool.runescape.wiki/w/Shipyard_(Karamja)"
+    },
+    {
+      "id": "karamja_medium_19",
+      "tier": "MEDIUM",
+      "text": "Mine a red topaz from a gem rock.",
+      "done": {
+        "var": "KARAMJA_MED_TOPAZ",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "JUNGLE_POTION",
+            "state": "FINISHED"
+          },
+          {
+            "any": [
+              {
+                "quest": "SHILO_VILLAGE",
+                "state": "FINISHED"
+              },
+              {
+                "check": "Use Tai Bwo Wannai Cleanup, where gem rocks rarely appear"
+              }
+            ]
+          },
+          {
+            "skill": "MINING",
+            "level": 40
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine gem rocks until you get a red topaz."
+      ],
+      "location": "Shilo Village",
+      "wiki": "https://oldschool.runescape.wiki/w/red_topaz"
+    },
+    {
+      "id": "karamja_hard_01",
+      "tier": "HARD",
+      "text": "Become the Champion of the Fight Pits.",
+      "done": {
+        "var": "KARAMJA_HARD_FIGHTPITS",
+        "min": 1
+      },
+      "steps": [
+        "Enter Mor Ul Rek under the volcano.",
+        "Win a round of the Fight Pits. A friend can join and lose to you."
+      ],
+      "location": "TzHaar Fight Pit, Mor Ul Rek",
+      "wiki": "https://oldschool.runescape.wiki/w/TzHaar_Fight_Pit"
+    },
+    {
+      "id": "karamja_hard_02",
+      "tier": "HARD",
+      "text": "Kill a Ket-Zek in the Fight Caves.",
+      "done": {
+        "var": "KARAMJA_HARD_FIGHTCAVE",
+        "min": 1
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Fight Caves in Mor Ul Rek.",
+        "Reach wave 31 and kill a Ket-Zek. You can leave after that."
+      ],
+      "location": "TzHaar Fight Cave, Mor Ul Rek",
+      "wiki": "https://oldschool.runescape.wiki/w/Ket-Zek"
+    },
+    {
+      "id": "karamja_hard_03",
+      "tier": "HARD",
+      "text": "Eat an oomlie wrap.",
+      "done": {
+        "var": "KARAMJA_HARD_OOMLIE",
+        "min": 1
+      },
+      "items": [
+        {
+          "item": "COOKED_OOMLIE_WRAP"
+        }
+      ],
+      "steps": [
+        "Get a cooked oomlie wrap.",
+        "Eat it."
+      ],
+      "notes": [
+        "To make one, use a palm leaf on a raw oomlie and cook it. That needs 50 Cooking, which can't be boosted."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/oomlie_wrap"
+    },
+    {
+      "id": "karamja_hard_04",
+      "tier": "HARD",
+      "text": "Craft some nature runes from Essence.",
+      "done": {
+        "var": "KARAMJA_HARD_NATURE",
+        "min": 1
+      },
+      "requires": {
+        "skill": "RUNECRAFT",
+        "level": 44
+      },
+      "items": [
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE"
+        },
+        {
+          "item": "ACCESS_TO_THE_NATURE_ALTAR"
+        }
+      ],
+      "steps": [
+        "Enter the nature altar, either from the ruin or through the Abyss.",
+        "Craft a nature rune."
+      ],
+      "location": "Nature Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/nature_rune"
+    },
+    {
+      "id": "karamja_hard_05",
+      "tier": "HARD",
+      "text": "Cook a karambwan thoroughly.",
+      "done": {
+        "var": "KARAMJA_HARD_KARAMBWAN",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "COOKING",
+            "level": 30
+          },
+          {
+            "quest": "TAI_BWO_WANNAI_TRIO",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "RAW_KARAMBWAN"
+        }
+      ],
+      "steps": [
+        "Talk to Tinsay after Tai Bwo Wannai Trio to learn how.",
+        "Cook a raw karambwan thoroughly."
+      ],
+      "notes": [
+        "Bring a few in case you burn one."
+      ],
+      "location": "Any fire or range",
+      "wiki": "https://oldschool.runescape.wiki/w/Raw_karambwan"
+    },
+    {
+      "id": "karamja_hard_06",
+      "tier": "HARD",
+      "text": "Kill a deathwing in the dungeon under the Kharazi Jungle.",
+      "done": {
+        "var": "KARAMJA_HARD_DEATHWING",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "LEGENDS_QUEST",
+            "state": "PARTIAL",
+            "note": "until you can enter the caves"
+          },
+          {
+            "skill": "AGILITY",
+            "level": 50
+          },
+          {
+            "skill": "THIEVING",
+            "level": 50
+          },
+          {
+            "skill": "MINING",
+            "level": 52
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 50
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 15
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "ANY_MACHETE"
+        },
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "LOCKPICK"
+        }
+      ],
+      "steps": [
+        "Enter the mossy rocks in the north-west of the Kharazi Jungle.",
+        "Search the bookcase and slide past it.",
+        "Smash the boulders and go through the gate.",
+        "Kill a death wing."
+      ],
+      "location": "Kharazi Jungle dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Death_wing",
+      "unverified": [
+        "Only RuneLite lists 15 Woodcutting."
+      ]
+    },
+    {
+      "id": "karamja_hard_07",
+      "tier": "HARD",
+      "text": "Use the crossbow shortcut south of the volcano.",
+      "done": {
+        "var": "KARAMJA_HARD_XBOW",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 53
+          },
+          {
+            "skill": "RANGED",
+            "level": 42
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 21
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_CROSSBOW"
+        },
+        {
+          "item": "MITH_GRAPPLE"
+        }
+      ],
+      "steps": [
+        "Grapple across the shortcut south of Musa Point."
+      ],
+      "location": "South of Musa Point",
+      "wiki": "https://oldschool.runescape.wiki/w/Strong_Tree_(Karamja)"
+    },
+    {
+      "id": "karamja_hard_08",
+      "tier": "HARD",
+      "text": "Collect 5 palm leaves.",
+      "done": {
+        "var": "KARAMJA_HARD_PALM",
+        "min": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "LEGENDS_QUEST",
+            "state": "PARTIAL",
+            "note": "until you can enter the Kharazi Jungle"
+          },
+          {
+            "any": [
+              {
+                "skill": "AGILITY",
+                "level": 79
+              },
+              {
+                "skill": "WOODCUTTING",
+                "level": 15
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "ANY_MACHETE"
+        }
+      ],
+      "steps": [
+        "Enter the Kharazi Jungle by chopping through with an axe and machete, or by the 79 Agility vine shortcut.",
+        "Shake leafy palm trees and pick up five palm leaves. You can drop and pick up the same one."
+      ],
+      "location": "Kharazi Jungle",
+      "wiki": "https://oldschool.runescape.wiki/w/Palm_leaf",
+      "unverified": [
+        "Only RuneLite lists 15 Woodcutting. The wiki lists no level for the axe and machete route."
+      ]
+    },
+    {
+      "id": "karamja_hard_09",
+      "tier": "HARD",
+      "text": "Be assigned a Slayer task by the Slayer Master in Shilo Village.",
+      "done": {
+        "var": "KARAMJA_HARD_DURADEL",
+        "min": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "SHILO_VILLAGE",
+            "state": "FINISHED"
+          },
+          {
+            "any": [
+              {
+                "skill": "SLAYER",
+                "level": 99,
+                "boostable": false
+              },
+              {
+                "all": [
+                  {
+                    "combat": 100
+                  },
+                  {
+                    "skill": "SLAYER",
+                    "level": 50,
+                    "boostable": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "steps": [
+        "Climb the ladder in the building where the Slayer master lives.",
+        "Get a task from the Slayer Master in Shilo Village."
+      ],
+      "location": "Shilo Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Slayer",
+      "unverified": [
+        "The wiki says a Slayer cape also works. This checks for level 99 instead of the cape.",
+        "Quest Helper says 50 Slayer can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "karamja_hard_10",
+      "tier": "HARD",
+      "text": "Kill a metal dragon in Brimhaven Dungeon.",
+      "done": {
+        "var": "KARAMJA_HARD_DRAGON",
+        "min": 1
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 10
+      },
+      "items": [
+        {
+          "item": "DRAGONFIRE_PROTECTION"
+        },
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "COINS",
+          "qty": 875,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter Brimhaven Dungeon.",
+        "Kill any metal dragon in the south of the dungeon."
+      ],
+      "location": "Brimhaven Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/metal_dragon"
+    },
+    {
+      "id": "karamja_elite_01",
+      "tier": "ELITE",
+      "text": "Craft 56 Nature runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "KARAMJA_ELITE",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "RUNECRAFT",
+        "level": 91
+      },
+      "items": [
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE",
+          "qty": 28
+        },
+        {
+          "item": "ACCESS_TO_THE_NATURE_ALTAR"
+        }
+      ],
+      "steps": [
+        "Bring a full inventory of essence and access to the Nature Altar.",
+        "Craft all the nature runes with one click."
+      ],
+      "notes": [
+        "Extracts don't count. Raiments of the Eye let you bring less essence."
+      ],
+      "location": "Nature Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/Nature_rune"
+    },
+    {
+      "id": "karamja_elite_02",
+      "tier": "ELITE",
+      "text": "Equip a Fire Cape or Infernal Cape in Mor Ul Rek.",
+      "done": {
+        "var": "KARAMJA_ELITE",
+        "bit": 2
+      },
+      "items": [
+        {
+          "item": "FIRE_CAPE_OR_INFERNAL_CAPE"
+        }
+      ],
+      "steps": [
+        "Equip a fire or infernal cape."
+      ],
+      "location": "Mor Ul Rek",
+      "wiki": "https://oldschool.runescape.wiki/w/Fire_Cape"
+    },
+    {
+      "id": "karamja_elite_03",
+      "tier": "ELITE",
+      "text": "Check the health of a palm tree in Brimhaven.",
+      "done": {
+        "var": "KARAMJA_ELITE",
+        "bit": 3
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 68
+      },
+      "items": [
+        {
+          "item": "PALM_TREE_SAPLING"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "PAPAYA_FRUIT",
+          "qty": 15,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a palm sapling in the Brimhaven patch.",
+        "Check its health when it has grown."
+      ],
+      "location": "Fruit tree patch, Brimhaven",
+      "wiki": "https://oldschool.runescape.wiki/w/palm_tree"
+    },
+    {
+      "id": "karamja_elite_04",
+      "tier": "ELITE",
+      "text": "Create an antivenom potion whilst standing in the horse shoe mine.",
+      "done": {
+        "var": "KARAMJA_ELITE",
+        "bit": 4
+      },
+      "requires": {
+        "skill": "HERBLORE",
+        "level": 87
+      },
+      "items": [
+        {
+          "item": "ANTIDOTE"
+        },
+        {
+          "item": "ZULRAH_SCALES",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Go to the horse shoe mine north west of Brimhaven.",
+        "Make an antivenom potion whilst standing in the horse shoe mine."
+      ],
+      "location": "Horseshoe mine, north-west of Brimhaven",
+      "wiki": "https://oldschool.runescape.wiki/w/Anti-venom"
+    },
+    {
+      "id": "karamja_elite_05",
+      "tier": "ELITE",
+      "text": "Check the health of your Calquat tree patch.",
+      "done": {
+        "var": "KARAMJA_ELITE",
+        "bit": 5
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 72
+      },
+      "items": [
+        {
+          "item": "CALQUAT_SAPLING"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "POISON_IVY_BERRIES",
+          "qty": 8,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a calquat sapling in the patch next to Imiago.",
+        "Check its health when it has grown."
+      ],
+      "location": "Tai Bwo Wannai",
+      "wiki": "https://oldschool.runescape.wiki/w/Calquat_tree"
+    }
+  ]
+}

@@ -1,0 +1,1150 @@
+{
+  "region": "ARDOUGNE",
+  "name": "Ardougne",
+  "journalTitle": "Ardougne Area Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Ardougne_Diary",
+  "tasks": [
+    {
+      "id": "ardougne_easy_01",
+      "tier": "EASY",
+      "text": "Have Wizard Cromperty teleport you to the Rune Essence mine.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 0
+      },
+      "requires": {
+        "quest": "RUNE_MYSTERIES",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Have Wizard Cromperty teleport you to the Rune essence mine."
+      ],
+      "location": "Wizard Cromperty's house, East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Wizard_Cromperty"
+    },
+    {
+      "id": "ardougne_easy_02",
+      "tier": "EASY",
+      "text": "Steal a cake from the Ardougne market stalls.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 5
+      },
+      "steps": [
+        "Steal a cake from the East Ardougne market stalls."
+      ],
+      "notes": [
+        "Guards nearby may attack if you are caught."
+      ],
+      "location": "East Ardougne market",
+      "wiki": "https://oldschool.runescape.wiki/w/cake"
+    },
+    {
+      "id": "ardougne_easy_03",
+      "tier": "EASY",
+      "text": "Sell Silk to Silk trader in Ardougne for 60 coins each.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 2
+      },
+      "items": [
+        {
+          "item": "SILK"
+        }
+      ],
+      "steps": [
+        "Talk to the silk trader and offer your silk for 120 coins.",
+        "Turn down his offer and settle on 60 coins each."
+      ],
+      "notes": [
+        "He won't talk to you for a while after you steal from his stall."
+      ],
+      "location": "East Ardougne market",
+      "wiki": "https://oldschool.runescape.wiki/w/Silk"
+    },
+    {
+      "id": "ardougne_easy_04",
+      "tier": "EASY",
+      "text": "Use the altar in East Ardougne's church.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 4
+      },
+      "steps": [
+        "Use the altar in East Ardougne's church (requires less than full Prayer points)."
+      ],
+      "notes": [
+        "You need to be missing at least one prayer point."
+      ],
+      "location": "East Ardougne church",
+      "wiki": "https://oldschool.runescape.wiki/w/East_Ardougne"
+    },
+    {
+      "id": "ardougne_easy_05",
+      "tier": "EASY",
+      "text": "Go out fishing on the Fishing Trawler",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 5
+      },
+      "steps": [
+        "Talk to Murphy in Port Khazard and board the trawler.",
+        "Set sail. You don't have to finish the trip."
+      ],
+      "location": "Port Khazard",
+      "wiki": "https://oldschool.runescape.wiki/w/Fishing_Trawler"
+    },
+    {
+      "id": "ardougne_easy_06",
+      "tier": "EASY",
+      "text": "Enter the Combat Training Camp north of W. Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 6
+      },
+      "requires": {
+        "quest": "BIOHAZARD",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Enter the Combat Training Camp north of West Ardougne."
+      ],
+      "location": "North of West Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Combat_Training_Camp"
+    },
+    {
+      "id": "ardougne_easy_07",
+      "tier": "EASY",
+      "text": "Have Tindel Marchant identify a Rusted Sword for you.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 7
+      },
+      "items": [
+        {
+          "item": "RUSTY_SWORD"
+        },
+        {
+          "item": "COINS",
+          "qty": 100
+        }
+      ],
+      "steps": [
+        "Take a rusty sword and 100 coins to Tindel Marchant in Port Khazard.",
+        "Have him identify it. There is a small chance it turns out to be worthless; if so, try another."
+      ],
+      "location": "Port Khazard",
+      "wiki": "https://oldschool.runescape.wiki/w/Tindel_Marchant"
+    },
+    {
+      "id": "ardougne_easy_08",
+      "tier": "EASY",
+      "text": "Use the Ardougne Lever to teleport to the Wilderness.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 9
+      },
+      "steps": [
+        "Bank anything you don't want to lose: the lever leads to deep Wilderness.",
+        "Pull the lever west of East Ardougne castle.",
+        "Pull the lever at the other end to return."
+      ],
+      "location": "East Ardougne, by the castle",
+      "wiki": "https://oldschool.runescape.wiki/w/Ardougne_teleport_lever"
+    },
+    {
+      "id": "ardougne_easy_09",
+      "tier": "EASY",
+      "text": "View Aleck's Hunter Emporium in Yanille.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 11
+      },
+      "steps": [
+        "View Aleck's Hunter Emporium in Yanille."
+      ],
+      "location": "Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/Aleck%27s_Hunter_Emporium"
+    },
+    {
+      "id": "ardougne_easy_10",
+      "tier": "EASY",
+      "text": "Check what pets you have Insured with Probita in Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 12
+      },
+      "steps": [
+        "Check what pets you have insured with Probita in East Ardougne (right-click her to Check)."
+      ],
+      "location": "East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/pet"
+    },
+    {
+      "id": "ardougne_medium_01",
+      "tier": "MEDIUM",
+      "text": "Enter the Unicorn pen in Ardougne zoo using Fairy rings.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 13
+      },
+      "requires": {
+        "quest": "FAIRYTALE_II__CURE_A_QUEEN",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Enter the unicorn pen in Ardougne Zoo using Fairy rings (BIS)."
+      ],
+      "location": "Ardougne Zoo",
+      "wiki": "https://oldschool.runescape.wiki/w/Unicorn"
+    },
+    {
+      "id": "ardougne_medium_02",
+      "tier": "MEDIUM",
+      "text": "Grapple over Yanille's south wall.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 14
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 39
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 38
+          },
+          {
+            "skill": "RANGED",
+            "level": 21
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MITH_GRAPPLE"
+        },
+        {
+          "item": "ANY_CROSSBOW"
+        }
+      ],
+      "steps": [
+        "Grapple up Yanille's south wall.",
+        "Jump off the opposite side!"
+      ],
+      "location": "Yanille south wall",
+      "wiki": "https://oldschool.runescape.wiki/w/Yanille"
+    },
+    {
+      "id": "ardougne_medium_03",
+      "tier": "MEDIUM",
+      "text": "Harvest some strawberries from the Ardougne farming patch.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 15
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 31
+      },
+      "items": [
+        {
+          "item": "STRAWBERRY_SEEDS",
+          "qty": 3
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "BASKET_OF_APPLES",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant strawberry seeds in the allotment north of East Ardougne.",
+        "Harvest them when they have grown."
+      ],
+      "location": "Farming patches north of East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Strawberry"
+    },
+    {
+      "id": "ardougne_medium_04",
+      "tier": "MEDIUM",
+      "text": "Cast the Ardougne Teleport spell.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 16
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 51
+          },
+          {
+            "quest": "PLAGUE_CITY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "WATER_RUNES",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Ardougne Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Ardougne_Teleport"
+    },
+    {
+      "id": "ardougne_medium_05",
+      "tier": "MEDIUM",
+      "text": "Travel to Castlewars by Hot Air Balloon.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 17
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FIREMAKING",
+            "level": 50
+          },
+          {
+            "quest": "ENLIGHTENED_JOURNEY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "YEW_LOGS"
+        }
+      ],
+      "steps": [
+        "If the Castle Wars balloon isn't unlocked, take 11 yew logs to Augustine on Entrana and fly there first.",
+        "Fly to Castle Wars from any other balloon, using a yew log."
+      ],
+      "location": "Entrana, or any unlocked balloon",
+      "wiki": "https://oldschool.runescape.wiki/w/Castle_Wars",
+      "unverified": [
+        "The wiki says the unlocking flight doesn't count, so you have to fly there again."
+      ]
+    },
+    {
+      "id": "ardougne_medium_06",
+      "tier": "MEDIUM",
+      "text": "Claim buckets of sand from Bert in Yanille.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 18
+      },
+      "requires": {
+        "quest": "THE_HAND_IN_THE_SAND",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Talk to Bert in Yanille and claim your daily buckets of sand."
+      ],
+      "notes": [
+        "Ultimate Ironmen fill a bucket at Bert's sand pit instead."
+      ],
+      "location": "Bert's house, Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/buckets_of_sand",
+      "unverified": [
+        "RuneLite also lists 49 Crafting, which The Hand in the Sand itself needs."
+      ]
+    },
+    {
+      "id": "ardougne_medium_07",
+      "tier": "MEDIUM",
+      "text": "Catch any fish on the Fishing Platform.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 19
+      },
+      "requires": {
+        "quest": "SEA_SLUG",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Talk to Jeb or Holgart to travel to the Fishing Platform.",
+        "Catch any fish on the Fishing Platform."
+      ],
+      "location": "Fishing Platform, from Witchaven",
+      "wiki": "https://oldschool.runescape.wiki/w/Fishing_Platform"
+    },
+    {
+      "id": "ardougne_medium_08",
+      "tier": "MEDIUM",
+      "text": "Pickpocket the master farmer north of Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 20
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 38
+      },
+      "steps": [
+        "Pickpocket the master farmer north of East Ardougne."
+      ],
+      "location": "Farming patches north of East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/master_farmer"
+    },
+    {
+      "id": "ardougne_medium_09",
+      "tier": "MEDIUM",
+      "text": "Collect some Nightshade from the Skavid Caves.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 21
+      },
+      "requires": {
+        "quest": "WATCHTOWER",
+        "state": "PARTIAL"
+      },
+      "items": [
+        {
+          "item": "LIGHT_SOURCE"
+        },
+        {
+          "item": "SKAVID_MAP"
+        }
+      ],
+      "steps": [
+        "Enter the northernmost Skavid cave with a light source and the map.",
+        "Pick up the cave nightshade."
+      ],
+      "location": "Skavid caves, south of Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/cave_nightshade"
+    },
+    {
+      "id": "ardougne_medium_10",
+      "tier": "MEDIUM",
+      "text": "Kill a swordchick in the Tower of Life.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 23
+      },
+      "requires": {
+        "quest": "TOWER_OF_LIFE",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "RAW_SWORDFISH"
+        },
+        {
+          "item": "RAW_CHICKEN"
+        }
+      ],
+      "steps": [
+        "Enter the basement of the Tower of Life.",
+        "Activate the Symbol of Life and kill the Swordchick."
+      ],
+      "location": "Tower of Life, south of Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/swordchick"
+    },
+    {
+      "id": "ardougne_medium_11",
+      "tier": "MEDIUM",
+      "text": "Equip Iban's upgraded staff or upgrade an Iban staff.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 24
+      },
+      "requires": {
+        "quest": "UNDERGROUND_PASS",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "IBAN_STAFF"
+        },
+        {
+          "item": "COINS",
+          "qty": 200000
+        }
+      ],
+      "steps": [
+        "Wear Iban's staff (u) if you have it, or take Iban's staff and 200,000 coins to the Dark Mage in West Ardougne."
+      ],
+      "location": "West Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Iban%27s_staff_(u)",
+      "unverified": [
+        "RuneLite lists 50 Magic and 50 Attack. The wiki says you can upgrade the staff without equipping it."
+      ]
+    },
+    {
+      "id": "ardougne_medium_12",
+      "tier": "MEDIUM",
+      "text": "Visit the Island East of the Necromancer's Tower.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 25
+      },
+      "requires": {
+        "quest": "FAIRYTALE_II__CURE_A_QUEEN",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Visit the island east of the Necromancer Tower (AIR)."
+      ],
+      "location": "South of Ardougne, fairy ring AIR",
+      "wiki": "https://oldschool.runescape.wiki/w/Necromancer%27s_Tower"
+    },
+    {
+      "id": "ardougne_hard_01",
+      "tier": "HARD",
+      "text": "Recharge some Jewellery at the Totem in the Legends Guild.",
+      "journalText": "Recharge some Jewellery at Totem in the Legends Guild.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 26
+      },
+      "requires": {
+        "quest": "LEGENDS_QUEST",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "SKILLS_NECKLACE_OR_COMBAT_BRACELET_NOT_FULLY_CHARGED"
+        }
+      ],
+      "steps": [
+        "Recharge some jewellery at the Totem pole in the Legends' Guild."
+      ],
+      "location": "Legends' Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Jewellery"
+    },
+    {
+      "id": "ardougne_hard_02",
+      "tier": "HARD",
+      "text": "Enter the Magic Guild.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 27
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 66
+      },
+      "steps": [
+        "Enter the Magic Guild."
+      ],
+      "location": "Magic Guild, Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/Wizards%27_Guild"
+    },
+    {
+      "id": "ardougne_hard_03",
+      "tier": "HARD",
+      "text": "Steal from a chest in Ardougne Castle.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 28
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 72
+      },
+      "items": [
+        {
+          "item": "LOCKPICK",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Climb the stairs in the Ardougne Castle.",
+        "Attempt to steal from a chest in Ardougne Castle."
+      ],
+      "location": "East Ardougne castle, upstairs",
+      "wiki": "https://oldschool.runescape.wiki/w/Chest_(Ardougne_Castle)"
+    },
+    {
+      "id": "ardougne_hard_04",
+      "tier": "HARD",
+      "text": "Have a zookeeper put you in Ardougne Zoo's monkey cage.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 29
+      },
+      "requires": {
+        "quest": "MONKEY_MADNESS_I",
+        "state": "PARTIAL"
+      },
+      "items": [
+        {
+          "item": "KARAMJA_MONKEY_GREEGREE"
+        }
+      ],
+      "steps": [
+        "Talk to a Monkey minder with the Karamja monkey greegree equipped."
+      ],
+      "location": "Ardougne Zoo",
+      "wiki": "https://oldschool.runescape.wiki/w/Monkey_minder"
+    },
+    {
+      "id": "ardougne_hard_05",
+      "tier": "HARD",
+      "text": "Teleport to the Watchtower.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 30
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 58
+          },
+          {
+            "quest": "WATCHTOWER",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "EARTH_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Watchtower Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Watchtower_(building)"
+    },
+    {
+      "id": "ardougne_hard_06",
+      "tier": "HARD",
+      "text": "Catch a Red Salamander.",
+      "done": {
+        "var": "ARDOUGNE_1",
+        "bit": 31
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 59
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        },
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Catch a Red Salamander."
+      ],
+      "location": "Ourania hunter area, south-west of Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Red_salamander_(Hunter)"
+    },
+    {
+      "id": "ardougne_hard_07",
+      "tier": "HARD",
+      "text": "Check the health of a Palm tree near tree gnome village.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 0
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 68
+      },
+      "items": [
+        {
+          "item": "PALM_TREE_SAPLING"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "PAPAYA_FRUIT",
+          "qty": 15,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a palm sapling in the fruit tree patch next to Gileth.",
+        "Check its health when it has grown."
+      ],
+      "location": "Fruit tree patch west of Tree Gnome Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Palm_tree"
+    },
+    {
+      "id": "ardougne_hard_08",
+      "tier": "HARD",
+      "text": "Pick some Poison Ivy berries from the patch south of Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 70
+      },
+      "items": [
+        {
+          "item": "POISON_IVY_SEED"
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a poison ivy seed in the bush patch by the monastery.",
+        "Pick the berries when it has grown."
+      ],
+      "location": "Bush patch by Ardougne Monastery",
+      "wiki": "https://oldschool.runescape.wiki/w/Poison_Ivy_berries"
+    },
+    {
+      "id": "ardougne_hard_09",
+      "tier": "HARD",
+      "text": "Smith a Mithril platebody near Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "SMITHING",
+        "level": 68
+      },
+      "items": [
+        {
+          "item": "MITHRIL_BARS",
+          "qty": 5
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Smith a Mithril platebody in Yanille."
+      ],
+      "location": "Anvil in Yanille, Port Khazard or West Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Mithril_platebody"
+    },
+    {
+      "id": "ardougne_hard_10",
+      "tier": "HARD",
+      "text": "Enter your POH from Yanille.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 3
+      },
+      "requires": {
+        "skill": "CONSTRUCTION",
+        "level": 50,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 25000,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "If your house is somewhere else, pay an estate agent 25,000 coins to move it to Yanille.",
+        "Enter it through the Yanille portal."
+      ],
+      "location": "Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/Player-owned_house"
+    },
+    {
+      "id": "ardougne_hard_11",
+      "tier": "HARD",
+      "text": "Smith a Dragon sq shield in West Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SMITHING",
+            "level": 60
+          },
+          {
+            "quest": "PLAGUE_CITY",
+            "state": "PARTIAL"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SHIELD_LEFT_HALF"
+        },
+        {
+          "item": "SHIELD_RIGHT_HALF"
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Smith a Dragon sq shield in West Ardougne."
+      ],
+      "location": "West Ardougne anvil",
+      "wiki": "https://oldschool.runescape.wiki/w/Dragon_sq_shield",
+      "unverified": [
+        "RuneLite lists Legends' Quest; the wiki lists part of Plague City (for reaching West Ardougne) instead."
+      ]
+    },
+    {
+      "id": "ardougne_hard_12",
+      "tier": "HARD",
+      "text": "Craft some Death runes from Essence.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 65
+          },
+          {
+            "quest": "MOURNINGS_END_PART_II",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE"
+        },
+        {
+          "item": "ACCESS_TO_THE_DEATH_ALTAR"
+        }
+      ],
+      "steps": [
+        "Go through the Abyss to the Death Altar.",
+        "Craft death runes from pure or daeyalt essence."
+      ],
+      "notes": [
+        "Guardian essence doesn't count. You can also walk from the Mourner Headquarters, but it is a long route."
+      ],
+      "location": "Death Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/Death_rune"
+    },
+    {
+      "id": "ardougne_elite_01",
+      "tier": "ELITE",
+      "text": "Catch a Manta ray in the Fishing Trawler and cook it in Port Khazard.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 6
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 81,
+            "boostable": false
+          },
+          {
+            "skill": "COOKING",
+            "level": 91
+          }
+        ]
+      },
+      "steps": [
+        "Catch a raw manta ray in the Fishing Trawler.",
+        "Cook it in Port Khazard. Several are safer, in case you burn one."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Port Khazard",
+      "wiki": "https://oldschool.runescape.wiki/w/Manta_ray"
+    },
+    {
+      "id": "ardougne_elite_02",
+      "tier": "ELITE",
+      "text": "Picklock the door to the basement of Yanille Agility Dungeon.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 7
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 82
+      },
+      "items": [
+        {
+          "item": "LOCKPICK"
+        }
+      ],
+      "steps": [
+        "Climb down the stairs to enter the Yanille Agility Dungeon.",
+        "Lockpick the door to the Yanille Agility Dungeon."
+      ],
+      "location": "Yanille Agility Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Yanille_Agility_Dungeon"
+    },
+    {
+      "id": "ardougne_elite_03",
+      "tier": "ELITE",
+      "text": "Pickpocket a Hero.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 80
+      },
+      "steps": [
+        "Pickpocket a Hero in East Ardougne."
+      ],
+      "location": "East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Hero"
+    },
+    {
+      "id": "ardougne_elite_04",
+      "tier": "ELITE",
+      "text": "Make a rune crossbow yourself from scratch within Witchaven or Yanille.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 8
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CRAFTING",
+            "level": 10
+          },
+          {
+            "skill": "SMITHING",
+            "level": 91
+          },
+          {
+            "skill": "FLETCHING",
+            "level": 69
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "YEW_LOGS"
+        },
+        {
+          "item": "RUNITE_BAR"
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "KNIFE"
+        },
+        {
+          "item": "SINEW_OR_TREE_ROOTS"
+        }
+      ],
+      "steps": [
+        "Spin a crossbow string at the wheel in Witchaven.",
+        "Smith runite limbs at the anvil in Yanille.",
+        "Fletch the yew stock, attach the limbs and add the string, in either town."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Witchaven and Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/rune_crossbow"
+    },
+    {
+      "id": "ardougne_elite_05",
+      "tier": "ELITE",
+      "text": "Imbue a Salve amulet at Nightmare Zone, or equip a Salve amulet that was imbued there.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 10
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "HAUNTED_MINE",
+            "state": "FINISHED"
+          },
+          {
+            "check": "Nightmare Zone unlocked, with 800,000 points (400,000 with hard Combat Achievements), or a salve amulet already imbued there"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SALVE_AMULET"
+        }
+      ],
+      "steps": [
+        "Earn enough points in the Nightmare Zone.",
+        "Imbue a salve amulet at its rewards chest, or equip one you imbued there."
+      ],
+      "notes": [
+        "Amulets imbued with a scroll or at Soul Wars don't count."
+      ],
+      "location": "Nightmare Zone, north-west of Yanille",
+      "wiki": "https://oldschool.runescape.wiki/w/Salve_amulet",
+      "unverified": [
+        "Nightmare Zone access and points aren't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "ardougne_elite_06",
+      "tier": "ELITE",
+      "text": "Pick some Torstol from the patch north of Ardougne.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 11
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 85
+      },
+      "items": [
+        {
+          "item": "TORSTOL_SEED"
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "COMPOST",
+          "optional": true
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a torstol seed in the herb patch north of East Ardougne.",
+        "Harvest it when it has grown."
+      ],
+      "location": "Herb patch north of East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Torstol"
+    },
+    {
+      "id": "ardougne_elite_07",
+      "tier": "ELITE",
+      "text": "Complete a lap of Ardougne's rooftop agility course.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 12
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 90
+      },
+      "steps": [
+        "Complete a lap of Ardougne's rooftop agility course."
+      ],
+      "location": "East Ardougne",
+      "wiki": "https://oldschool.runescape.wiki/w/Ardougne_Rooftop_Course"
+    },
+    {
+      "id": "ardougne_elite_08",
+      "tier": "ELITE",
+      "text": "Cast Ice Barrage on another player within Castle Wars.",
+      "done": {
+        "var": "ARDOUGNE_2",
+        "bit": 13
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 94
+          },
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "WATER_RUNES",
+          "qty": 6
+        },
+        {
+          "item": "BLOOD_RUNES",
+          "qty": 2
+        },
+        {
+          "item": "DEATH_RUNES",
+          "qty": 4
+        }
+      ],
+      "steps": [
+        "Switch to Ancient Magicks and join a Castle Wars game.",
+        "Hit another player with Ice Barrage. A splash doesn't count."
+      ],
+      "location": "Castle Wars",
+      "wiki": "https://oldschool.runescape.wiki/w/Ice_Barrage"
+    }
+  ]
+}

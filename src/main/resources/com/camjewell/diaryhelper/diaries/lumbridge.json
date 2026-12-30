@@ -1,0 +1,1199 @@
+{
+  "region": "LUMBRIDGE",
+  "name": "Lumbridge & Draynor",
+  "journalTitle": "Lumbridge & Draynor Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Lumbridge_&_Draynor_Diary",
+  "tasks": [
+    {
+      "id": "lumbridge_easy_01",
+      "tier": "EASY",
+      "text": "Complete a lap of the Draynor Village agility course.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 1
+      },
+      "steps": [
+        "Complete a lap of the Draynor Rooftop Course."
+      ],
+      "location": "Draynor Village rooftop course",
+      "wiki": "https://oldschool.runescape.wiki/w/Draynor_Village_Rooftop_Course"
+    },
+    {
+      "id": "lumbridge_easy_02",
+      "tier": "EASY",
+      "text": "Slay a Cave bug beneath Lumbridge Swamp.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 7
+      },
+      "items": [
+        {
+          "item": "LIGHT_SOURCE"
+        },
+        {
+          "item": "ROPE",
+          "optional": true
+        },
+        {
+          "item": "SPINY_OR_SLAYER_HELMET",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the dark hole in Lumbridge Swamp. Use a rope on it the first time.",
+        "Kill a cave bug."
+      ],
+      "location": "Lumbridge Swamp Caves",
+      "wiki": "https://oldschool.runescape.wiki/w/Cave_bug"
+    },
+    {
+      "id": "lumbridge_easy_03",
+      "tier": "EASY",
+      "text": "Have Sedridor teleport you to the Rune essence mine.",
+      "journalText": "Have Sedridor teleport you to the Essence Mine.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 3
+      },
+      "requires": {
+        "quest": "RUNE_MYSTERIES",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Climb down the ladder in the Wizards' Tower.",
+        "Teleport to the Rune essence mine via Sedridor."
+      ],
+      "location": "Wizards' Tower",
+      "wiki": "https://oldschool.runescape.wiki/w/Archmage_Sedridor"
+    },
+    {
+      "id": "lumbridge_easy_04",
+      "tier": "EASY",
+      "text": "Craft some water runes from Essence.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 4
+      },
+      "requires": {
+        "skill": "RUNECRAFT",
+        "level": 5
+      },
+      "items": [
+        {
+          "item": "ACCESS_TO_THE_WATER_ALTAR"
+        },
+        {
+          "item": "ESSENCE"
+        }
+      ],
+      "steps": [
+        "Enter the water altar in Lumbridge Swamp.",
+        "Craft water runes."
+      ],
+      "location": "Water Altar, Lumbridge Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/water_rune"
+    },
+    {
+      "id": "lumbridge_easy_05",
+      "tier": "EASY",
+      "text": "Learn your age from Hans in Lumbridge.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 5
+      },
+      "steps": [
+        "Talk to Hans to learn your age."
+      ],
+      "location": "Lumbridge Castle",
+      "wiki": "https://oldschool.runescape.wiki/w/Hans"
+    },
+    {
+      "id": "lumbridge_easy_06",
+      "tier": "EASY",
+      "text": "Pickpocket a man or woman in Lumbridge.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 6
+      },
+      "steps": [
+        "Pickpocket a man or woman in front of Lumbridge Castle."
+      ],
+      "location": "Lumbridge",
+      "wiki": "https://oldschool.runescape.wiki/w/man"
+    },
+    {
+      "id": "lumbridge_easy_07",
+      "tier": "EASY",
+      "text": "Chop and burn some oak logs in Lumbridge.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 15
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 15
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Chop an oak tree in Lumbridge.",
+        "Burn the logs there."
+      ],
+      "location": "Lumbridge",
+      "wiki": "https://oldschool.runescape.wiki/w/oak_logs"
+    },
+    {
+      "id": "lumbridge_easy_08",
+      "tier": "EASY",
+      "text": "Kill a Zombie in Draynor Sewers.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 8
+      },
+      "steps": [
+        "Climb down into the Draynor Sewer.",
+        "Kill a zombie."
+      ],
+      "location": "Draynor Sewers",
+      "wiki": "https://oldschool.runescape.wiki/w/Zombie"
+    },
+    {
+      "id": "lumbridge_easy_09",
+      "tier": "EASY",
+      "text": "Catch some Anchovies in Al Kharid.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "FISHING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Fish for anchovies in Al-Kharid."
+      ],
+      "location": "Al Kharid",
+      "wiki": "https://oldschool.runescape.wiki/w/Anchovies"
+    },
+    {
+      "id": "lumbridge_easy_10",
+      "tier": "EASY",
+      "text": "Bake some Bread on the Lumbridge kitchen range.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 10
+      },
+      "requires": {
+        "quest": "COOKS_ASSISTANT",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "BREAD_DOUGH"
+        }
+      ],
+      "steps": [
+        "Cook bread on the cooking range in Lumbridge Castle."
+      ],
+      "notes": [
+        "Bring a few pieces of dough. You can burn bread until 34 Cooking."
+      ],
+      "location": "Lumbridge Castle kitchen",
+      "wiki": "https://oldschool.runescape.wiki/w/Bread"
+    },
+    {
+      "id": "lumbridge_easy_11",
+      "tier": "EASY",
+      "text": "Mine some Iron ore at the Al Kharid mine.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 11
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine some iron ore at the Al-Kharid mine."
+      ],
+      "location": "Al Kharid mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Iron_ore"
+    },
+    {
+      "id": "lumbridge_easy_12",
+      "tier": "EASY",
+      "text": "Enter the H.A.M. Hideout.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 12
+      },
+      "items": [
+        {
+          "item": "LOCKPICK",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Pick the lock of the trapdoor west of Lumbridge. A lockpick helps.",
+        "Climb down into the H.A.M. Hideout."
+      ],
+      "location": "H.A.M. Hideout, west of Lumbridge",
+      "wiki": "https://oldschool.runescape.wiki/w/H.A.M._Hideout"
+    },
+    {
+      "id": "lumbridge_medium_01",
+      "tier": "MEDIUM",
+      "text": "Complete a lap of the Al Kharid agility course.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 13
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 20
+      },
+      "steps": [
+        "Complete the Al Kharid Rooftop Course."
+      ],
+      "location": "Al Kharid rooftop course",
+      "wiki": "https://oldschool.runescape.wiki/w/Al_Kharid_Rooftop_Course"
+    },
+    {
+      "id": "lumbridge_medium_02",
+      "tier": "MEDIUM",
+      "text": "Grapple across the River Lum.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 14
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 8
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 19
+          },
+          {
+            "skill": "RANGED",
+            "level": 37
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_CROSSBOW"
+        },
+        {
+          "item": "MITH_GRAPPLE"
+        }
+      ],
+      "steps": [
+        "Grapple across the River Lum."
+      ],
+      "location": "River Lum",
+      "wiki": "https://oldschool.runescape.wiki/w/Broken_Raft"
+    },
+    {
+      "id": "lumbridge_medium_03",
+      "tier": "MEDIUM",
+      "text": "Purchase an upgraded device from Ava.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 15
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "ANIMAL_MAGNETISM",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "RANGED",
+            "level": 50,
+            "boostable": false
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "STEEL_ARROWS",
+          "qty": 75
+        },
+        {
+          "item": "COINS",
+          "qty": 999
+        }
+      ],
+      "steps": [
+        "Bring Ava 75 steel arrows and 999 coins, or an Ava's attractor instead of the coins.",
+        "Buy an Ava's accumulator from her in Draynor Manor."
+      ],
+      "location": "Draynor Manor",
+      "wiki": "https://oldschool.runescape.wiki/w/Ava%27s_accumulator"
+    },
+    {
+      "id": "lumbridge_medium_04",
+      "tier": "MEDIUM",
+      "text": "Travel to the Wizards' Tower by Fairy ring.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 16
+      },
+      "requires": {
+        "quest": "FAIRYTALE_II__CURE_A_QUEEN",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Take a fairy ring to DIS."
+      ],
+      "notes": [
+        "You don't need the staff after the Lumbridge & Draynor elite diary."
+      ],
+      "location": "Wizards' Tower, fairy ring DIS",
+      "wiki": "https://oldschool.runescape.wiki/w/Wizards%27_Tower"
+    },
+    {
+      "id": "lumbridge_medium_05",
+      "tier": "MEDIUM",
+      "text": "Cast the Teleport to Lumbridge spell.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 17
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 31
+      },
+      "items": [
+        {
+          "item": "AIR_RUNE",
+          "qty": 3
+        },
+        {
+          "item": "EARTH_RUNE"
+        },
+        {
+          "item": "LAW_RUNE"
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Lumbridge Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Lumbridge_Teleport"
+    },
+    {
+      "id": "lumbridge_medium_06",
+      "tier": "MEDIUM",
+      "text": "Catch some Salmon in Lumbridge.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 18
+      },
+      "requires": {
+        "skill": "FISHING",
+        "level": 30
+      },
+      "items": [
+        {
+          "item": "FLY_FISHING_ROD"
+        },
+        {
+          "item": "FEATHER",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Catch a salmon in the River Lum."
+      ],
+      "location": "River Lum",
+      "wiki": "https://oldschool.runescape.wiki/w/Salmon"
+    },
+    {
+      "id": "lumbridge_medium_07",
+      "tier": "MEDIUM",
+      "text": "Craft a coif in the Lumbridge cow pen.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 19
+      },
+      "requires": {
+        "skill": "CRAFTING",
+        "level": 38
+      },
+      "items": [
+        {
+          "item": "LEATHER"
+        },
+        {
+          "item": "NEEDLE"
+        },
+        {
+          "item": "THREAD"
+        }
+      ],
+      "steps": [
+        "Enter the cow pen in Lumbridge.",
+        "Craft a coif."
+      ],
+      "notes": [
+        "A leather cowl doesn't count. It has to be a coif."
+      ],
+      "location": "Lumbridge cow pen",
+      "wiki": "https://oldschool.runescape.wiki/w/coif"
+    },
+    {
+      "id": "lumbridge_medium_08",
+      "tier": "MEDIUM",
+      "text": "Chop some willow logs in Draynor Village.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 20
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 30
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Chop some Willow logs in Draynor Village."
+      ],
+      "location": "Draynor Village",
+      "wiki": "https://oldschool.runescape.wiki/w/willow_logs"
+    },
+    {
+      "id": "lumbridge_medium_09",
+      "tier": "MEDIUM",
+      "text": "Pickpocket Martin the Master Gardener.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 21
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 38
+      },
+      "steps": [
+        "Pickpocket Martin the Master Gardener in Draynor Village."
+      ],
+      "location": "Draynor Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Martin_the_Master_Gardener"
+    },
+    {
+      "id": "lumbridge_medium_10",
+      "tier": "MEDIUM",
+      "text": "Get a slayer task from Chaeldar.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 22
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "LOST_CITY",
+            "state": "FINISHED"
+          },
+          {
+            "combat": 70
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Go to Zanaris through the shed in Lumbridge Swamp or by fairy ring.",
+        "Get a Slayer task from Chaeldar."
+      ],
+      "location": "Zanaris",
+      "wiki": "https://oldschool.runescape.wiki/w/slayer_task"
+    },
+    {
+      "id": "lumbridge_medium_11",
+      "tier": "MEDIUM",
+      "text": "Catch an Essence or Eclectic impling in Puro-Puro.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 23
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "LOST_CITY",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "HUNTER",
+            "level": 42
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        },
+        {
+          "item": "BUTTERFLY_NET",
+          "optional": true
+        },
+        {
+          "item": "IMPLING_JAR",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Go to Zanaris through the shed in Lumbridge Swamp or by fairy ring.",
+        "Enter the centre of the crop circle to reach Puro-Puro.",
+        "Catch an essence or eclectic impling."
+      ],
+      "location": "Puro-Puro",
+      "wiki": "https://oldschool.runescape.wiki/w/Essence_impling",
+      "unverified": [
+        "The diary's wiki page doesn't list Lost City. RuneLite does, and it is needed to enter Zanaris."
+      ]
+    },
+    {
+      "id": "lumbridge_medium_12",
+      "tier": "MEDIUM",
+      "text": "Craft some Lava runes at the fire altar in Al Kharid.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 24
+      },
+      "requires": {
+        "skill": "RUNECRAFT",
+        "level": 23
+      },
+      "items": [
+        {
+          "item": "ACCESS_TO_THE_FIRE_ALTAR"
+        },
+        {
+          "item": "EARTH_TALISMAN"
+        },
+        {
+          "item": "EARTH_RUNE"
+        },
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE"
+        },
+        {
+          "item": "BINDING_NECKLACE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Fire Altar.",
+        "Use earth runes on the altar with an earth talisman and essence in your inventory."
+      ],
+      "notes": [
+        "Don't click the altar with the essence. A binding necklace guarantees the runes."
+      ],
+      "location": "Fire Altar, north of Al Kharid",
+      "wiki": "https://oldschool.runescape.wiki/w/Lava_rune"
+    },
+    {
+      "id": "lumbridge_hard_01",
+      "tier": "HARD",
+      "text": "Cast Bones to Peaches in Al Kharid palace.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 25
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 60
+          },
+          {
+            "var": "BONES_TO_PEACHES",
+            "min": 1,
+            "label": "Bones to Peaches"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BONES"
+        },
+        {
+          "item": "EARTH_RUNE",
+          "qty": 4
+        },
+        {
+          "item": "WATER_RUNES",
+          "qty": 4
+        },
+        {
+          "item": "NATURE_RUNE",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Unlock Bones to Peaches at the Mage Training Arena if you haven't.",
+        "Cast it inside the Al Kharid palace with bones in your inventory."
+      ],
+      "notes": [
+        "The tablet doesn't count."
+      ],
+      "location": "Al Kharid palace",
+      "wiki": "https://oldschool.runescape.wiki/w/Bones_to_Peaches"
+    },
+    {
+      "id": "lumbridge_hard_02",
+      "tier": "HARD",
+      "text": "Squeeze past the jutting wall on your way to the cosmic altar.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 46
+          },
+          {
+            "quest": "LOST_CITY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Go to Zanaris through the shed in Lumbridge Swamp or by fairy ring.",
+        "Squeeze past the jutting wall on the way to the Cosmic Altar."
+      ],
+      "location": "Zanaris",
+      "wiki": "https://oldschool.runescape.wiki/w/Jutting_wall_(Zanaris)"
+    },
+    {
+      "id": "lumbridge_hard_03",
+      "tier": "HARD",
+      "text": "Craft 56 Cosmic runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 27
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 59
+          },
+          {
+            "quest": "LOST_CITY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE",
+          "qty": 28
+        },
+        {
+          "item": "ACCESS_TO_THE_COSMIC_ALTAR"
+        },
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Bring a full inventory of essence to the Cosmic Altar in Zanaris.",
+        "Craft all the cosmic runes with one click."
+      ],
+      "notes": [
+        "Extracts don't count. Raiments of the Eye let you bring less essence."
+      ],
+      "location": "Cosmic Altar, Zanaris",
+      "wiki": "https://oldschool.runescape.wiki/w/Cosmic_runes"
+    },
+    {
+      "id": "lumbridge_hard_04",
+      "tier": "HARD",
+      "text": "Travel from Lumbridge to Edgeville on a Waka Canoe.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 28
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 57
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Use the canoe station in lumbridge to make a Waka and travel to Edgeville."
+      ],
+      "location": "Lumbridge",
+      "wiki": "https://oldschool.runescape.wiki/w/Lumbridge"
+    },
+    {
+      "id": "lumbridge_hard_05",
+      "tier": "HARD",
+      "text": "Collect at least 100 Tears of Guthix in one visit.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 29
+      },
+      "requires": {
+        "quest": "TEARS_OF_GUTHIX",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Go to Juna in the Tears of Guthix cave. A games necklace teleports you there.",
+        "Collect at least 100 tears in one visit."
+      ],
+      "notes": [
+        "You can only try once a week. Each quest point adds a little time, and 150 or more is recommended."
+      ],
+      "location": "Tears of Guthix cave, Lumbridge Swamp Caves",
+      "wiki": "https://oldschool.runescape.wiki/w/Tears_of_Guthix_(minigame)"
+    },
+    {
+      "id": "lumbridge_hard_06",
+      "tier": "HARD",
+      "text": "Take the train from Dorgesh-Kaan to Keldagrim.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 30
+      },
+      "requires": {
+        "quest": "ANOTHER_SLICE_OF_HAM",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Enter Dorgesh-Kaan from the Lumbridge Castle basement.",
+        "Go up to the second level and into the train station.",
+        "Board the train and wait for it to leave."
+      ],
+      "location": "Dorgesh-Kaan",
+      "wiki": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan–Keldagrim_train_system"
+    },
+    {
+      "id": "lumbridge_hard_07",
+      "tier": "HARD",
+      "text": "Purchase some Barrows gloves from the Lumbridge bank chest.",
+      "done": {
+        "var": "LUMBRIDGE_1",
+        "bit": 31
+      },
+      "requires": {
+        "quest": "RECIPE_FOR_DISASTER",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 130000
+        }
+      ],
+      "steps": [
+        "Buy barrows gloves from the chest in the Lumbridge Castle basement."
+      ],
+      "location": "Lumbridge Castle basement",
+      "wiki": "https://oldschool.runescape.wiki/w/Barrows_gloves"
+    },
+    {
+      "id": "lumbridge_hard_08",
+      "tier": "HARD",
+      "text": "Pick some Belladonna from the farming patch at Draynor Manor.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 0
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 63
+      },
+      "items": [
+        {
+          "item": "BELLADONNA_SEED"
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "GLOVES"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a belladonna seed in the patch by Draynor Manor.",
+        "Wear gloves and pick it when it has grown."
+      ],
+      "location": "Draynor Manor",
+      "wiki": "https://oldschool.runescape.wiki/w/Belladonna"
+    },
+    {
+      "id": "lumbridge_hard_09",
+      "tier": "HARD",
+      "text": "Light your mining helmet in the Lumbridge castle basement.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "FIREMAKING",
+        "level": 65
+      },
+      "items": [
+        {
+          "item": "MINING_HELMET"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Climb down the trapdoor in the Lumbridge Castle.",
+        "Light your mining helmet."
+      ],
+      "location": "Lumbridge Castle basement",
+      "wiki": "https://oldschool.runescape.wiki/w/mining_helmet"
+    },
+    {
+      "id": "lumbridge_hard_10",
+      "tier": "HARD",
+      "text": "Recharge your prayer at Emir's Arena with Smite activated.",
+      "journalText": "Recharge your prayer at the Emir's Arena with Smite activated.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "PRAYER",
+        "level": 52,
+        "boostable": false
+      },
+      "steps": [
+        "Pray at the altar at the Emir's Arena with smite active."
+      ],
+      "location": "Emir's Arena, Al Kharid",
+      "wiki": "https://oldschool.runescape.wiki/w/prayer",
+      "unverified": [
+        "Quest Helper says 52 Prayer can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "lumbridge_hard_11",
+      "tier": "HARD",
+      "text": "Craft, string and enchant an Amulet of Power in Lumbridge.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 3
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CRAFTING",
+            "level": 70
+          },
+          {
+            "skill": "MAGIC",
+            "level": 57
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "GOLD_BAR"
+        },
+        {
+          "item": "DIAMOND"
+        },
+        {
+          "item": "AMULET_MOULD"
+        },
+        {
+          "item": "BALL_OF_WOOL"
+        },
+        {
+          "item": "COSMIC_RUNE"
+        },
+        {
+          "item": "EARTH_RUNE",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Make a diamond amulet (u) at the furnace in Lumbridge.",
+        "String it with the ball of wool.",
+        "Switch to the standard spellbook and cast Lvl-4 Enchant on it."
+      ],
+      "notes": [
+        "Upstairs in Lumbridge Castle doesn't count."
+      ],
+      "location": "Lumbridge",
+      "wiki": "https://oldschool.runescape.wiki/w/Amulet_of_Power"
+    },
+    {
+      "id": "lumbridge_elite_01",
+      "tier": "ELITE",
+      "text": "Steal from a Dorgesh-Kaan rich chest.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 78
+          },
+          {
+            "quest": "DEATH_TO_THE_DORGESHUUN",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "LOCKPICK"
+        }
+      ],
+      "steps": [
+        "Enter Dorgesh-Kaan from the Lumbridge Castle basement.",
+        "Go up to the second level.",
+        "Pick the lock of a rich chest."
+      ],
+      "location": "Dorgesh-Kaan",
+      "wiki": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_Rich_Chest"
+    },
+    {
+      "id": "lumbridge_elite_02",
+      "tier": "ELITE",
+      "text": "Grapple across a pylon on the Dorgesh-Kaan Agility Course.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 70
+          },
+          {
+            "skill": "RANGED",
+            "level": 70
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 70
+          },
+          {
+            "quest": "DEATH_TO_THE_DORGESHUUN",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MITH_GRAPPLE"
+        },
+        {
+          "item": "ANY_CROSSBOW"
+        },
+        {
+          "item": "LIGHT_SOURCE"
+        }
+      ],
+      "steps": [
+        "Travel to the Dorgesh-Kaan agility course.",
+        "Grapple a pylon near the start of the grapple route in the agility course."
+      ],
+      "location": "Dorgesh-Kaan agility course",
+      "wiki": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_Agility_Course"
+    },
+    {
+      "id": "lumbridge_elite_03",
+      "tier": "ELITE",
+      "text": "Chop some magic logs at the Mage Training Arena.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 6
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 75
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Chop some magic logs near the Mage Training Arena."
+      ],
+      "location": "Mage Training Arena",
+      "wiki": "https://oldschool.runescape.wiki/w/magic_logs"
+    },
+    {
+      "id": "lumbridge_elite_04",
+      "tier": "ELITE",
+      "text": "Smith an Adamant platebody down Draynor sewer.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 7
+      },
+      "requires": {
+        "skill": "SMITHING",
+        "level": 88
+      },
+      "items": [
+        {
+          "item": "ADAMANTITE_BAR",
+          "qty": 5
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Climb down into the Draynor Sewer.",
+        "Smith an adamant platebody at the anvil in Draynor Sewer."
+      ],
+      "location": "Draynor Sewers",
+      "wiki": "https://oldschool.runescape.wiki/w/Adamant_platebody"
+    },
+    {
+      "id": "lumbridge_elite_05",
+      "tier": "ELITE",
+      "text": "Craft 140 or more Water runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 8
+      },
+      "requires": {
+        "any": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 76
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 57
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 3,
+                "label": "Raiments of the Eye pieces"
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ESSENCE",
+          "qty": 28
+        },
+        {
+          "item": "ACCESS_TO_THE_WATER_ALTAR"
+        }
+      ],
+      "steps": [
+        "Bring a full inventory of essence and access to the Water Altar.",
+        "Craft all the water runes with one click."
+      ],
+      "notes": [
+        "Extracts don't count."
+      ],
+      "location": "Water Altar, Lumbridge Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/Water_runes",
+      "unverified": [
+        "The wiki also allows 57 Runecraft with two Raiments pieces and a lit abyssal lantern, or 38 with four pieces and luck. Those options aren't checked."
+      ]
+    },
+    {
+      "id": "lumbridge_elite_06",
+      "tier": "ELITE",
+      "text": "Perform the Quest cape emote in the Wise Old Man's house.",
+      "done": {
+        "var": "LUMBRIDGE_2",
+        "bit": 9
+      },
+      "requires": {
+        "allQuests": true
+      },
+      "items": [
+        {
+          "item": "QUEST_CAPE"
+        }
+      ],
+      "steps": [
+        "Wear the quest cape in the Wise Old Man's house in Draynor Village.",
+        "Perform its emote."
+      ],
+      "location": "Wise Old Man's house, Draynor Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Quest_point_cape"
+    }
+  ]
+}

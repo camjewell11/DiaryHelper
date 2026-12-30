@@ -1,0 +1,1072 @@
+{
+  "region": "DESERT",
+  "name": "Desert",
+  "journalTitle": "Desert Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Desert_Diary",
+  "tasks": [
+    {
+      "id": "desert_easy_01",
+      "tier": "EASY",
+      "text": "Catch a Golden Warbler.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 5
+      },
+      "items": [
+        {
+          "item": "BIRD_SNARE"
+        }
+      ],
+      "steps": [
+        "Catch a Golden Warbler in the Uzer hunter area."
+      ],
+      "location": "Uzer hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Golden_Warbler"
+    },
+    {
+      "id": "desert_easy_02",
+      "tier": "EASY",
+      "text": "Mine 5 clay in the north-eastern desert.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 2
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine five clay in the north east of the desert."
+      ],
+      "notes": [
+        "A necklace of passage to the Eagle's Eyrie gets you close."
+      ],
+      "location": "Mine in the north-east desert",
+      "wiki": "https://oldschool.runescape.wiki/w/clay",
+      "unverified": [
+        "RuneLite lists 5 Mining; the wiki lists no level."
+      ]
+    },
+    {
+      "id": "desert_easy_03",
+      "tier": "EASY",
+      "text": "Enter the Kalphite Hive.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 3
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        }
+      ],
+      "steps": [
+        "Use the rope on the entrance and enter the Kalphite Hive."
+      ],
+      "location": "Kalphite Lair",
+      "wiki": "https://oldschool.runescape.wiki/w/Kalphite_Lair"
+    },
+    {
+      "id": "desert_easy_04",
+      "tier": "EASY",
+      "text": "Enter the Desert with a set of Desert robes equipped.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 4
+      },
+      "items": [
+        {
+          "item": "DESERT_BOOTS"
+        },
+        {
+          "item": "DESERT_SHIRT"
+        },
+        {
+          "item": "DESERT_ROBE"
+        },
+        {
+          "item": "SHANTAY_PASS"
+        }
+      ],
+      "steps": [
+        "Wear a desert shirt, desert robe and desert boots.",
+        "Go through the Shantay Pass into the desert."
+      ],
+      "notes": [
+        "The desert outfit and the black versions don't count."
+      ],
+      "location": "Shantay Pass",
+      "wiki": "https://oldschool.runescape.wiki/w/Desert"
+    },
+    {
+      "id": "desert_easy_05",
+      "tier": "EASY",
+      "text": "Kill a Vulture",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 5
+      },
+      "steps": [
+        "Kill a vulture."
+      ],
+      "location": "North of Sophanem",
+      "wiki": "https://oldschool.runescape.wiki/w/Vulture"
+    },
+    {
+      "id": "desert_easy_06",
+      "tier": "EASY",
+      "text": "Have the Nardah Herbalist clean a Herb for you.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 6
+      },
+      "items": [
+        {
+          "item": "GRIMY_HERB"
+        },
+        {
+          "item": "COINS",
+          "qty": 200
+        }
+      ],
+      "steps": [
+        "Bring a grimy herb and 200 coins to Zahur in Nardah.",
+        "Talk to Zahur to have it cleaned. Using the herb on Zahur doesn't count."
+      ],
+      "location": "Nardah",
+      "wiki": "https://oldschool.runescape.wiki/w/Zahur"
+    },
+    {
+      "id": "desert_easy_07",
+      "tier": "EASY",
+      "text": "Collect 5 Potato Cactus from the Kalphite Hive.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 7
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        },
+        {
+          "item": "POTATO_CACTUS",
+          "optional": true
+        },
+        {
+          "item": "ANTIPOISON",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Use a rope on the entrance and go in.",
+        "Pick up five potato cacti. You can drop and pick up the same one."
+      ],
+      "location": "Kalphite Lair",
+      "wiki": "https://oldschool.runescape.wiki/w/Potato_Cactus"
+    },
+    {
+      "id": "desert_easy_08",
+      "tier": "EASY",
+      "text": "Sell some artefacts to Simon Templeton.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 8
+      },
+      "requires": {
+        "quest": "ICTHLARINS_LITTLE_HELPER",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "ANY_ARTEFACT_FROM_PYRAMID_PLUNDER"
+        }
+      ],
+      "steps": [
+        "Get any artefact from Pyramid Plunder.",
+        "Sell it to Simon Templeton by the Agility Pyramid. The pyramid top doesn't count."
+      ],
+      "location": "Agility Pyramid",
+      "wiki": "https://oldschool.runescape.wiki/w/Simon_Templeton"
+    },
+    {
+      "id": "desert_easy_09",
+      "tier": "EASY",
+      "text": "Open the Sarcophagus in the first room of Pyramid Plunder",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 9
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 21,
+            "boostable": false
+          },
+          {
+            "quest": "ICTHLARINS_LITTLE_HELPER",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "steps": [
+        "Enter the Pyramid plunder minigame. If you don't see a Guardian mummy exit and try a different entrance.",
+        "Talk to the guardian mummy to start the minigame. If you don't see a Guardian mummy exit and try a different entrance.",
+        "Open the sarcophagus in the first room."
+      ],
+      "location": "Pyramid Plunder, Sophanem",
+      "wiki": "https://oldschool.runescape.wiki/w/Sarcophagus_(Pyramid_Plunder)",
+      "unverified": [
+        "Quest Helper says 21 Thieving can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "desert_easy_10",
+      "tier": "EASY",
+      "text": "Cut a desert cactus open to fill a waterskin.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 10
+      },
+      "items": [
+        {
+          "item": "KNIFE"
+        },
+        {
+          "item": "EMPTY_WATERSKIN"
+        }
+      ],
+      "steps": [
+        "Cut Kharidian cacti and fill up your waterskin. You may need to cut multiple cacti before you successfully get water."
+      ],
+      "location": "Any Kharidian cactus",
+      "wiki": "https://oldschool.runescape.wiki/w/Kharidian_cactus"
+    },
+    {
+      "id": "desert_easy_11",
+      "tier": "EASY",
+      "text": "Travel from the Shantay Pass to Pollnivneach by Magic Carpet.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 11
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 200
+        },
+        {
+          "item": "SHANTAY_PASS"
+        }
+      ],
+      "steps": [
+        "Talk to the rug merchant and travel to Pollnivneach."
+      ],
+      "location": "Shantay Pass",
+      "wiki": "https://oldschool.runescape.wiki/w/Shantay_Pass"
+    },
+    {
+      "id": "desert_medium_01",
+      "tier": "MEDIUM",
+      "text": "Climb to the summit of the Agility Pyramid.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 12
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 30
+      },
+      "steps": [
+        "Go to the Agility Pyramid.",
+        "Talk to Simon Templeton.",
+        "Climb the Agility Pyramid and collect the pyramid top. Be sure to click continue in the dialog."
+      ],
+      "location": "Agility Pyramid",
+      "wiki": "https://oldschool.runescape.wiki/w/Agility_Pyramid"
+    },
+    {
+      "id": "desert_medium_02",
+      "tier": "MEDIUM",
+      "text": "Slay a desert lizard.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 13
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 22
+      },
+      "items": [
+        {
+          "item": "ICE_COOLER"
+        }
+      ],
+      "steps": [
+        "Use an Ice cooler on a low hp Lizard in the desert."
+      ],
+      "location": "Desert, near the Shantay Pass",
+      "wiki": "https://oldschool.runescape.wiki/w/desert_lizard"
+    },
+    {
+      "id": "desert_medium_03",
+      "tier": "MEDIUM",
+      "text": "Catch an Orange Salamander.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 47
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        },
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Setup a net trap and catch an Orange Salamander in the Uzer hunting area."
+      ],
+      "location": "Uzer hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Orange_salamander_(Hunter)"
+    },
+    {
+      "id": "desert_medium_04",
+      "tier": "MEDIUM",
+      "text": "Steal a feather from the Desert Phoenix.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 15
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 25
+      },
+      "steps": [
+        "Pluck a feather from a Desert Phoenix."
+      ],
+      "location": "North of the River Elid",
+      "wiki": "https://oldschool.runescape.wiki/w/Phoenix_feather"
+    },
+    {
+      "id": "desert_medium_05",
+      "tier": "MEDIUM",
+      "text": "Travel to Uzer via Magic Carpet.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 16
+      },
+      "requires": {
+        "quest": "THE_GOLEM",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 200
+        }
+      ],
+      "steps": [
+        "Talk to the rug merchant and travel to Uzer."
+      ],
+      "location": "Shantay Pass",
+      "wiki": "https://oldschool.runescape.wiki/w/Ruins_of_Uzer"
+    },
+    {
+      "id": "desert_medium_06",
+      "tier": "MEDIUM",
+      "text": "Travel to the Desert via Eagle.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 17
+      },
+      "requires": {
+        "quest": "EAGLES_PEAK",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        }
+      ],
+      "steps": [
+        "Enter the cave at the top of Eagles' Peak. You can use a fairy ring to (AKQ), then head south to get there easily.",
+        "Use a rope on the Desert Eagle to travel to the Desert area."
+      ],
+      "location": "Eagles' Peak",
+      "wiki": "https://oldschool.runescape.wiki/w/Desert"
+    },
+    {
+      "id": "desert_medium_07",
+      "tier": "MEDIUM",
+      "text": "Pray at the Elidinis statuette in Nardah",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 18
+      },
+      "requires": {
+        "quest": "SPIRITS_OF_THE_ELID",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Go to the shrine in Nardah while missing at least one prayer point.",
+        "Pray at the Elidinis statuette."
+      ],
+      "location": "Nardah",
+      "wiki": "https://oldschool.runescape.wiki/w/Elidinis_statuette"
+    },
+    {
+      "id": "desert_medium_08",
+      "tier": "MEDIUM",
+      "text": "Create a combat potion in the desert.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 19
+      },
+      "requires": {
+        "skill": "HERBLORE",
+        "level": 36
+      },
+      "items": [
+        {
+          "item": "HARRALANDER_POTION_UNF"
+        },
+        {
+          "item": "GOAT_HORN_DUST"
+        }
+      ],
+      "steps": [
+        "Enter the desert and be out of any city limits (You must be losing health or water from the heat).",
+        "Create a combat potion in the desert. Note: Do not be within a city."
+      ],
+      "location": "Desert, outside any town",
+      "wiki": "https://oldschool.runescape.wiki/w/combat_potion"
+    },
+    {
+      "id": "desert_medium_09",
+      "tier": "MEDIUM",
+      "text": "Teleport to Enakhra's Temple with the Camulet.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 20
+      },
+      "requires": {
+        "quest": "ENAKHRAS_LAMENT",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "CAMULET"
+        }
+      ],
+      "steps": [
+        "Teleport to Enakhra's Temple with the Camulet."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Enakhra%27s_Temple"
+    },
+    {
+      "id": "desert_medium_10",
+      "tier": "MEDIUM",
+      "text": "Visit the Genie.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 21
+      },
+      "requires": {
+        "quest": "SPIRITS_OF_THE_ELID",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        },
+        {
+          "item": "LIGHT_SOURCE"
+        }
+      ],
+      "steps": [
+        "Climb down the crevice west of Nardah.",
+        "Visit the genie."
+      ],
+      "location": "Crevice west of Nardah",
+      "wiki": "https://oldschool.runescape.wiki/w/Genie_(Spirits_of_the_Elid)"
+    },
+    {
+      "id": "desert_medium_11",
+      "tier": "MEDIUM",
+      "text": "Teleport to Pollnivneach with a redirected teleport to house tablet.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 22
+      },
+      "requires": {
+        "skill": "CONSTRUCTION",
+        "level": 20,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "SCROLL_OF_REDIRECTION"
+        },
+        {
+          "item": "TELEPORT_TO_HOUSE_TABLET"
+        },
+        {
+          "item": "COINS",
+          "qty": 7500,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Use a scroll of redirection on a teleport to house tablet and pick Pollnivneach.",
+        "Break the redirected tablet."
+      ],
+      "notes": [
+        "Ironmen instead move their house to Pollnivneach and enter it through the portal there."
+      ],
+      "location": "Pollnivneach",
+      "wiki": "https://oldschool.runescape.wiki/w/Pollnivneach",
+      "unverified": [
+        "Quest Helper says 20 Construction can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "desert_medium_12",
+      "tier": "MEDIUM",
+      "text": "Chop some Teak Logs near Uzer.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 23
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 35
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Chop some teak logs near Uzer."
+      ],
+      "location": "North-east of Uzer oasis",
+      "wiki": "https://oldschool.runescape.wiki/w/Teak_Logs"
+    },
+    {
+      "id": "desert_hard_01",
+      "tier": "HARD",
+      "text": "Knock out and pickpocket a Menaphite Thug.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 24
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 65
+          },
+          {
+            "quest": "THE_FEUD",
+            "state": "PARTIAL"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BLACKJACK"
+        }
+      ],
+      "steps": [
+        "Knockout and pickpocket a Menaphite thug."
+      ],
+      "location": "Pollnivneach",
+      "wiki": "https://oldschool.runescape.wiki/w/pickpocket"
+    },
+    {
+      "id": "desert_hard_02",
+      "tier": "HARD",
+      "text": "Mine some Granite.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 25
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 45
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine granite in the mine south of the Bandit Camp."
+      ],
+      "location": "Quarry south of the Bandit Camp",
+      "wiki": "https://oldschool.runescape.wiki/w/Granite"
+    },
+    {
+      "id": "desert_hard_03",
+      "tier": "HARD",
+      "text": "Refill your waterskins in the Desert using Lunar magic.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 68
+          },
+          {
+            "quest": "DREAM_MENTOR",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FIRE_RUNE"
+        },
+        {
+          "item": "WATER_RUNES",
+          "qty": 3
+        },
+        {
+          "item": "ASTRAL_RUNE"
+        },
+        {
+          "item": "EMPTY_WATERSKIN"
+        }
+      ],
+      "steps": [
+        "Switch to the Lunar spellbook.",
+        "Cast Humidify in the desert with a waterskin that isn't full."
+      ],
+      "location": "Desert, outside any town",
+      "wiki": "https://oldschool.runescape.wiki/w/waterskin"
+    },
+    {
+      "id": "desert_hard_04",
+      "tier": "HARD",
+      "text": "Kill the Kalphite Queen.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 27
+      },
+      "items": [
+        {
+          "item": "ROPE",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Use a rope on the lair entrance and go in.",
+        "Use the second rope on the tunnel to the queen.",
+        "Kill both of the queen's forms."
+      ],
+      "location": "Kalphite Lair",
+      "wiki": "https://oldschool.runescape.wiki/w/Kalphite_Queen"
+    },
+    {
+      "id": "desert_hard_05",
+      "tier": "HARD",
+      "text": "Complete a lap of the Pollnivneach agility course.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 28
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 70
+      },
+      "steps": [
+        "Climb on the basket and complete a lap of the Pollnivneach Rooftop course."
+      ],
+      "location": "Pollnivneach",
+      "wiki": "https://oldschool.runescape.wiki/w/Pollnivneach_Rooftop_Course"
+    },
+    {
+      "id": "desert_hard_06",
+      "tier": "HARD",
+      "text": "Slay a Dust Devil in the desert cave with a Slayer helmet equipped.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 29
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SLAYER",
+            "level": 65
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 10,
+            "boostable": false
+          },
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SLAYER_HELMET",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Go down the Smokey well.",
+        "Kill a Dust devil with a slayer helm equipped."
+      ],
+      "location": "Smoke Dungeon, west of Pollnivneach",
+      "wiki": "https://oldschool.runescape.wiki/w/Dust_Devil",
+      "unverified": [
+        "Making your own slayer helmet needs 55 Crafting, and Cabin Fever for ironmen. That isn't part of the status.",
+        "Quest Helper says 10 Defence can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "desert_hard_07",
+      "tier": "HARD",
+      "text": "Activate Ancient Magicks at the altar in the Jaldraocht Pyramid.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 30
+      },
+      "requires": {
+        "quest": "DESERT_TREASURE_I",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Enter the Jaldraocht Pyramid.",
+        "Pray at the altar."
+      ],
+      "location": "Jaldraocht Pyramid",
+      "wiki": "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+    },
+    {
+      "id": "desert_hard_08",
+      "tier": "HARD",
+      "text": "Defeat a Locust Rider with Keris.",
+      "done": {
+        "var": "DESERT_1",
+        "bit": 31
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "ATTACK",
+            "level": 50,
+            "boostable": false
+          },
+          {
+            "quest": "CONTACT",
+            "state": "PARTIAL"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "KERIS"
+        },
+        {
+          "item": "LIGHT_SOURCE"
+        }
+      ],
+      "steps": [
+        "Enter the dungeon under Sophanem with a light source.",
+        "Weaken a locust rider, then have the keris equipped when it dies."
+      ],
+      "location": "Sophanem Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Locust_Rider",
+      "unverified": [
+        "Quest Helper says 50 Attack can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "desert_hard_09",
+      "tier": "HARD",
+      "text": "Burn some yew logs on the Nardah Mayor's balcony.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 0
+      },
+      "requires": {
+        "skill": "FIREMAKING",
+        "level": 60
+      },
+      "items": [
+        {
+          "item": "YEW_LOGS"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Climb the staircase in the Nardah Mayor's house.",
+        "Burn yew logs on the balcony."
+      ],
+      "location": "Nardah, house east of the fountain",
+      "wiki": "https://oldschool.runescape.wiki/w/yew_logs"
+    },
+    {
+      "id": "desert_hard_10",
+      "tier": "HARD",
+      "text": "Create a Mithril Platebody in Nardah.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "SMITHING",
+        "level": 68
+      },
+      "items": [
+        {
+          "item": "MITHRIL_BARS",
+          "qty": 5
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Make a Mithril platebody in Nardah."
+      ],
+      "location": "Nardah, westernmost building",
+      "wiki": "https://oldschool.runescape.wiki/w/Mithril_Platebody"
+    },
+    {
+      "id": "desert_elite_01",
+      "tier": "ELITE",
+      "text": "Bake a wild pie at the Nardah Clay Oven.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "COOKING",
+        "level": 85
+      },
+      "items": [
+        {
+          "item": "RAW_WILD_PIE"
+        }
+      ],
+      "steps": [
+        "Cook a wild pie on the clay oven in Nardah."
+      ],
+      "location": "Nardah",
+      "wiki": "https://oldschool.runescape.wiki/w/wild_pie"
+    },
+    {
+      "id": "desert_elite_02",
+      "tier": "ELITE",
+      "text": "Cast Ice Barrage against a foe in the Desert",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 94
+          },
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "WATER_RUNES",
+          "qty": 6
+        },
+        {
+          "item": "BLOOD_RUNES",
+          "qty": 2
+        },
+        {
+          "item": "DEATH_RUNES",
+          "qty": 4
+        }
+      ],
+      "steps": [
+        "Switch to Ancient Magicks.",
+        "Hit any enemy with Ice Barrage in the open desert. A splash doesn't count."
+      ],
+      "location": "Desert, outside any town",
+      "wiki": "https://oldschool.runescape.wiki/w/Ice_Barrage"
+    },
+    {
+      "id": "desert_elite_03",
+      "tier": "ELITE",
+      "text": "Fletch some Dragon darts at the Bedabin Camp.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FLETCHING",
+            "level": 95
+          },
+          {
+            "quest": "THE_TOURIST_TRAP",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "DRAGON_DART_TIP"
+        },
+        {
+          "item": "FEATHER"
+        }
+      ],
+      "steps": [
+        "Go to Bedabin Camp south-west of Al Kharid.",
+        "Fletch a dragon dart."
+      ],
+      "location": "Bedabin Camp",
+      "wiki": "https://oldschool.runescape.wiki/w/Dragon_dart",
+      "unverified": [
+        "The diary's wiki page leaves out The Tourist Trap; RuneLite lists it, and the wiki lists it for the Varrock dart task."
+      ]
+    },
+    {
+      "id": "desert_elite_04",
+      "tier": "ELITE",
+      "text": "Speak to the KQ head in your POH.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 6
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CONSTRUCTION",
+            "level": 78,
+            "house": true,
+            "saw": true
+          },
+          {
+            "quest": "PRIEST_IN_PERIL",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "STUFFED_KQ_HEAD"
+        },
+        {
+          "item": "COINS",
+          "qty": 50000
+        },
+        {
+          "item": "MAHOGANY_PLANK",
+          "qty": 2
+        },
+        {
+          "item": "GOLD_LEAF",
+          "qty": 2
+        },
+        {
+          "item": "SAW"
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Get a Kalphite Queen head and pay the taxidermist in Canifis 50,000 coins to stuff it.",
+        "Mount it in the Skill Hall of your house.",
+        "Talk to it."
+      ],
+      "notes": [
+        "A new Skill Hall costs another 15,000 coins."
+      ],
+      "location": "Your house",
+      "wiki": "https://oldschool.runescape.wiki/w/Kalphite_Queen_head_(mounted)"
+    },
+    {
+      "id": "desert_elite_05",
+      "tier": "ELITE",
+      "text": "Steal from the Grand Gold Chest in the final room of Pyramid Plunder.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 91,
+            "boostable": false
+          },
+          {
+            "quest": "ICTHLARINS_LITTLE_HELPER",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "steps": [
+        "Enter the Pyramid plunder minigame. If you don't see a Guardian mummy exit and try a different entrance.",
+        "Talk to the guardian mummy to start the minigame.",
+        "Loot the grand gold chest."
+      ],
+      "location": "Pyramid Plunder, Sophanem",
+      "wiki": "https://oldschool.runescape.wiki/w/Grand_Gold_Chest"
+    },
+    {
+      "id": "desert_elite_06",
+      "tier": "ELITE",
+      "text": "Restore at least 85 Prayer points when praying at the Altar in Sophanem.",
+      "done": {
+        "var": "DESERT_2",
+        "bit": 8
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "PRAYER",
+            "level": 85,
+            "boostable": false
+          },
+          {
+            "quest": "ICTHLARINS_LITTLE_HELPER",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "steps": [
+        "Drain your prayer until you are missing at least 85 points.",
+        "Pray at the altar in Sophanem."
+      ],
+      "location": "Sophanem",
+      "wiki": "https://oldschool.runescape.wiki/w/Prayer_points"
+    }
+  ]
+}

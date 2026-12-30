@@ -1,0 +1,1196 @@
+{
+  "region": "KOUREND",
+  "name": "Kourend & Kebos",
+  "journalTitle": "Kourend & Kebos Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Kourend_&_Kebos_Diary",
+  "tasks": [
+    {
+      "id": "kourend_easy_01",
+      "tier": "EASY",
+      "text": "Mine some Iron at the Mount Karuulm mine.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine some iron ore at the Mount Karuulm mine."
+      ],
+      "location": "Mount Karuulm mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Iron_ore"
+    },
+    {
+      "id": "kourend_easy_02",
+      "tier": "EASY",
+      "text": "Kill a Sandcrab.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 2
+      },
+      "steps": [
+        "Kill a sand crab."
+      ],
+      "notes": [
+        "Sand crabs in Varlamore don't count."
+      ],
+      "location": "Kourend coast",
+      "wiki": "https://oldschool.runescape.wiki/w/Sand_Crab"
+    },
+    {
+      "id": "kourend_easy_03",
+      "tier": "EASY",
+      "text": "Hand in a book at the Arceuus Library.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 3
+      },
+      "steps": [
+        "Talk to a customer in the Arceuus Library to find out which book they want.",
+        "Search the shelves for it and hand it in."
+      ],
+      "location": "Arceuus Library",
+      "wiki": "https://oldschool.runescape.wiki/w/Arceuus_Library"
+    },
+    {
+      "id": "kourend_easy_04",
+      "tier": "EASY",
+      "text": "Steal from a Hosidius Food Stall.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 4
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 25
+      },
+      "steps": [
+        "Steal from a Hosidius fruit stall."
+      ],
+      "location": "Hosidius",
+      "wiki": "https://oldschool.runescape.wiki/w/Fruit_Stall"
+    },
+    {
+      "id": "kourend_easy_05",
+      "tier": "EASY",
+      "text": "Browse the Warrens General Store.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 5
+      },
+      "steps": [
+        "Enter the Warrens.",
+        "Browse the Warrens General Store."
+      ],
+      "location": "The Warrens, under Port Piscarilius",
+      "wiki": "https://oldschool.runescape.wiki/w/Warrens_General_Store"
+    },
+    {
+      "id": "kourend_easy_06",
+      "tier": "EASY",
+      "text": "Take a boat to Land's End.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 6
+      },
+      "steps": [
+        "Sail to Land's End with Veos or Cabin Boy Herbert, from Port Sarim or Port Piscarilius."
+      ],
+      "location": "Land's End",
+      "wiki": "https://oldschool.runescape.wiki/w/Land%27s_End"
+    },
+    {
+      "id": "kourend_easy_07",
+      "tier": "EASY",
+      "text": "Pray at the Altar in Kourend Castle",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 7
+      },
+      "steps": [
+        "Climb the stairs to the second floor of the Kourend Castle.",
+        "Climb the stairs to the third floor of the Kourend Castle.",
+        "Pray at the Kourend Castle altar."
+      ],
+      "location": "Kourend Castle, top floor",
+      "wiki": "https://oldschool.runescape.wiki/w/Altar"
+    },
+    {
+      "id": "kourend_easy_08",
+      "tier": "EASY",
+      "text": "Dig up some Saltpetre.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 8
+      },
+      "items": [
+        {
+          "item": "SPADE"
+        }
+      ],
+      "steps": [
+        "Dig up some Saltpetre in Hosidius."
+      ],
+      "location": "Hosidius",
+      "wiki": "https://oldschool.runescape.wiki/w/Saltpetre_(deposit)"
+    },
+    {
+      "id": "kourend_easy_09",
+      "tier": "EASY",
+      "text": "Enter your Player Owned House from Hosidius.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "CONSTRUCTION",
+        "level": 25,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 8750,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "If your house is somewhere else, pay an estate agent 8,750 coins to move it to Hosidius.",
+        "Enter it through the Hosidius portal."
+      ],
+      "notes": [
+        "You can only move it there after visiting Great Kourend."
+      ],
+      "location": "Hosidius",
+      "wiki": "https://oldschool.runescape.wiki/w/Player-owned_house"
+    },
+    {
+      "id": "kourend_easy_10",
+      "tier": "EASY",
+      "text": "Do a lap of either tier of the Shayzien Agility Course.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 10
+      },
+      "steps": [
+        "Complete the Shayzien Agility Course."
+      ],
+      "notes": [
+        "Either tier of the course counts."
+      ],
+      "location": "Shayzien",
+      "wiki": "https://oldschool.runescape.wiki/w/Shayzien_Agility_Course"
+    },
+    {
+      "id": "kourend_easy_11",
+      "tier": "EASY",
+      "text": "Create a Strength potion in the Lovakengj Pub.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 11
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "HERBLORE",
+            "level": 12
+          },
+          {
+            "quest": "DRUIDIC_RITUAL",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "TARROMIN_POTION_UNF"
+        },
+        {
+          "item": "LIMPWURT_ROOT"
+        }
+      ],
+      "steps": [
+        "Enter The Deeper Lode pub in Lovakengj.",
+        "Create a strength potion in The Deeper Lode pub."
+      ],
+      "location": "The Deeper Lode, Lovakengj",
+      "wiki": "https://oldschool.runescape.wiki/w/Strength_potion"
+    },
+    {
+      "id": "kourend_easy_12",
+      "tier": "EASY",
+      "text": "Fish a Trout from the River Molch.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 12
+      },
+      "requires": {
+        "skill": "FISHING",
+        "level": 20
+      },
+      "items": [
+        {
+          "item": "FLY_FISHING_ROD"
+        },
+        {
+          "item": "FEATHER",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fish a trout from the River Molch."
+      ],
+      "notes": [
+        "You may catch salmon first, so bring enough feathers."
+      ],
+      "location": "River Molch, south-east of the Farming Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Raw_trout"
+    },
+    {
+      "id": "kourend_medium_01",
+      "tier": "MEDIUM",
+      "text": "Travel to the Fairy Ring south of Mount Karuulm.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 25
+      },
+      "requires": {
+        "quest": "FAIRYTALE_II__CURE_A_QUEEN",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Travel from any fairy ring to south of Mount Karuulm (CIR)."
+      ],
+      "notes": [
+        "You don't need the staff after the Lumbridge & Draynor elite diary."
+      ],
+      "location": "South of Mount Karuulm, fairy ring CIR",
+      "wiki": "https://oldschool.runescape.wiki/w/Fairy_Ring"
+    },
+    {
+      "id": "kourend_medium_02",
+      "tier": "MEDIUM",
+      "text": "Kill a Lizardman.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 13
+      },
+      "items": [
+        {
+          "item": "ANTIPOISON",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Kill a lizardman."
+      ],
+      "location": "Lizardman Canyon, Shayzien",
+      "wiki": "https://oldschool.runescape.wiki/w/Lizardman"
+    },
+    {
+      "id": "kourend_medium_03",
+      "tier": "MEDIUM",
+      "text": "Use Kharedst's memoirs to teleport to all five cities in Great Kourend.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 14
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "THE_ASCENT_OF_ARCEUUS",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "THE_DEPTHS_OF_DESPAIR",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "TALE_OF_THE_RIGHTEOUS",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "THE_QUEEN_OF_THIEVES",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "THE_FORSAKEN_TOWER",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "KHAREDSTS_MEMOIRS_OR_BOOK_OF_THE_DEAD"
+        }
+      ],
+      "steps": [
+        "Use Kharedst's memoirs or the Book of the Dead to teleport to all five cities in Great Kourend."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Kharedst%27s_memoirs"
+    },
+    {
+      "id": "kourend_medium_04",
+      "tier": "MEDIUM",
+      "text": "Mine some Volcanic Sulphur.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 15
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 42
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Wear a face mask, gas mask or slayer helmet.",
+        "Mine volcanic sulphur in Lovakengj."
+      ],
+      "location": "Lovakengj sulphur mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Volcanic_Sulphur"
+    },
+    {
+      "id": "kourend_medium_05",
+      "tier": "MEDIUM",
+      "text": "Enter the Farming Guild.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 21
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 45
+      },
+      "steps": [
+        "Walk in through the guild's main entrance."
+      ],
+      "location": "Farming Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Farming_Guild"
+    },
+    {
+      "id": "kourend_medium_06",
+      "tier": "MEDIUM",
+      "text": "Switch to the Necromancy Spellbook at Tyss.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 16
+      },
+      "steps": [
+        "Talk to Tyss near the Dark Altar and switch to the Arceuus spellbook."
+      ],
+      "location": "Tyss, near the Dark Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+    },
+    {
+      "id": "kourend_medium_07",
+      "tier": "MEDIUM",
+      "text": "Repair a Piscarilius crane.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 17
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CRAFTING",
+            "level": 30
+          },
+          {
+            "skill": "CONSTRUCTION",
+            "level": 30
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "PLANK",
+          "qty": 3
+        },
+        {
+          "item": "NAILS",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Repair a crane within Port Piscarilius."
+      ],
+      "location": "Port Piscarilius",
+      "wiki": "https://oldschool.runescape.wiki/w/Fishing_crane"
+    },
+    {
+      "id": "kourend_medium_08",
+      "tier": "MEDIUM",
+      "text": "Deliver some intelligence to Captain Ginea.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 18
+      },
+      "steps": [
+        "Kill a gang boss or gang members in Shayzien until you get intelligence.",
+        "Hand it to Captain Ginea."
+      ],
+      "location": "Shayzien",
+      "wiki": "https://oldschool.runescape.wiki/w/intelligence"
+    },
+    {
+      "id": "kourend_medium_09",
+      "tier": "MEDIUM",
+      "text": "Catch a Bluegill on Molch Island.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 19
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 43,
+            "boostable": false
+          },
+          {
+            "skill": "HUNTER",
+            "level": 35,
+            "boostable": false
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "KING_WORM_OR_FISH_CHUNKS",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Take the boaty to Molch Island.",
+        "Collect king worms from the ground.",
+        "Talk to Alry the Angler to borrow a bird.",
+        "Catch a bluegill."
+      ],
+      "location": "Molch Island, Lake Molch",
+      "wiki": "https://oldschool.runescape.wiki/w/Bluegill",
+      "unverified": [
+        "Quest Helper says 43 Fishing can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 35 Hunter can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "kourend_medium_10",
+      "tier": "MEDIUM",
+      "text": "Use the boulder leap shortcut in the Arceuus essence mine.",
+      "journalText": "Use the boulder leap in the Arceuus essence mine.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 22
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 49
+      },
+      "steps": [
+        "Use the boulder leap shortcut from the path to the Soul Altar."
+      ],
+      "location": "Arceuus essence mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Boulder_(dense_essence_mine)"
+    },
+    {
+      "id": "kourend_medium_11",
+      "tier": "MEDIUM",
+      "text": "Subdue the Wintertodt",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 20
+      },
+      "requires": {
+        "skill": "FIREMAKING",
+        "level": 50,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        },
+        {
+          "item": "KNIFE",
+          "optional": true
+        },
+        {
+          "item": "HAMMER",
+          "optional": true
+        },
+        {
+          "item": "WARM_CLOTHING",
+          "qty": 4
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Wintertodt prison.",
+        "Earn at least 500 points in a round that you win."
+      ],
+      "location": "Wintertodt",
+      "wiki": "https://oldschool.runescape.wiki/w/Wintertodt",
+      "unverified": [
+        "Quest Helper says 50 Firemaking can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "kourend_medium_12",
+      "tier": "MEDIUM",
+      "text": "Catch a Chinchompa in the Kourend Woodland.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 23
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "EAGLES_PEAK",
+            "state": "PARTIAL",
+            "note": "until you can use box traps"
+          },
+          {
+            "skill": "HUNTER",
+            "level": 53
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BOX_TRAP"
+        }
+      ],
+      "steps": [
+        "Catch a chinchompa in the Kourend Woodland."
+      ],
+      "location": "Kourend Woodland",
+      "wiki": "https://oldschool.runescape.wiki/w/Chinchompa_(Hunter)"
+    },
+    {
+      "id": "kourend_medium_13",
+      "tier": "MEDIUM",
+      "text": "Chop some Mahogany logs north of the Farming Guild.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 24
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 50
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Chop some logs from a mahogany tree North of the Farming Guild."
+      ],
+      "location": "North of the Farming Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Mahogany_logs"
+    },
+    {
+      "id": "kourend_hard_01",
+      "tier": "HARD",
+      "text": "Enter the Woodcutting Guild.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 26
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 60
+      },
+      "steps": [
+        "Enter the Woodcutting Guild."
+      ],
+      "location": "Woodcutting Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Woodcutting_Guild"
+    },
+    {
+      "id": "kourend_hard_02",
+      "tier": "HARD",
+      "text": "Smelt an Adamantite bar in The Forsaken Tower.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 27
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "THE_FORSAKEN_TOWER",
+            "state": "PARTIAL",
+            "note": "until you can enter the tower"
+          },
+          {
+            "skill": "SMITHING",
+            "level": 70
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ADAMANTITE_ORE"
+        },
+        {
+          "item": "COAL",
+          "qty": 6
+        }
+      ],
+      "steps": [
+        "Enter the Forsaken Tower.",
+        "Smelt an adamantite bar."
+      ],
+      "notes": [
+        "Superheat Item doesn't count."
+      ],
+      "location": "The Forsaken Tower, Lovakengj",
+      "wiki": "https://oldschool.runescape.wiki/w/Adamantite_bar"
+    },
+    {
+      "id": "kourend_hard_03",
+      "tier": "HARD",
+      "text": "Kill a Lizardman Shaman in the Lizardman Temple.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 28
+      },
+      "items": [
+        {
+          "item": "ANTIPOISON",
+          "optional": true
+        },
+        {
+          "item": "SHAYZIEN_HELMET_5",
+          "optional": true
+        },
+        {
+          "item": "SHAYZIEN_BODY_5",
+          "optional": true
+        },
+        {
+          "item": "SHAYZIEN_GREAVES_5",
+          "optional": true
+        },
+        {
+          "item": "SHAYZIEN_BOOTS_5",
+          "optional": true
+        },
+        {
+          "item": "SHAYZIEN_GLOVES_5",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Lizardman temple.",
+        "Kill a Lizardman Shaman."
+      ],
+      "location": "Lizardman Temple, under Molch",
+      "wiki": "https://oldschool.runescape.wiki/w/Lizardman_shaman"
+    },
+    {
+      "id": "kourend_hard_04",
+      "tier": "HARD",
+      "text": "Mine some Lovakite.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 29
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 65
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine some lovakite ore."
+      ],
+      "location": "Lovakite mine, Lovakengj",
+      "wiki": "https://oldschool.runescape.wiki/w/Lovakite_ore"
+    },
+    {
+      "id": "kourend_hard_05",
+      "tier": "HARD",
+      "text": "Plant some Logavano seeds at the Tithe Farm.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 31
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 74
+      },
+      "items": [
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        },
+        {
+          "item": "WATERING_CAN",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Take logavano seeds from the table at the Tithe Farm entrance.",
+        "Enter the farm and plant them in any patch."
+      ],
+      "location": "Tithe Farm, Hosidius",
+      "wiki": "https://oldschool.runescape.wiki/w/Logavano_seed"
+    },
+    {
+      "id": "kourend_hard_06",
+      "tier": "HARD",
+      "text": "Kill a Zombie in the Shayzien Crypts.",
+      "done": {
+        "var": "KOUREND_1",
+        "bit": 30
+      },
+      "items": [
+        {
+          "item": "LIGHT_SOURCE"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the shayzien crypt.",
+        "Kill a zombie in the shayzien crypt."
+      ],
+      "location": "Shayzien Crypts",
+      "wiki": "https://oldschool.runescape.wiki/w/Zombie_(Shayzien_Crypts)"
+    },
+    {
+      "id": "kourend_hard_07",
+      "tier": "HARD",
+      "text": "Teleport to Xeric's Heart using Xeric's Talisman.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 0
+      },
+      "items": [
+        {
+          "item": "XERICS_TALISMAN"
+        }
+      ],
+      "steps": [
+        "Rub a charged Xeric's talisman, or use one mounted in a house.",
+        "Choose Xeric's Heart."
+      ],
+      "notes": [
+        "A mounted talisman in someone else's house also works."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Kourend_Castle"
+    },
+    {
+      "id": "kourend_hard_08",
+      "tier": "HARD",
+      "text": "Deliver an artefact to Captain Khaled.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 49,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "LOCKPICK"
+        }
+      ],
+      "steps": [
+        "Talk to Captain Khaled in Port Piscarilius for a job.",
+        "Steal the artefact he asks for.",
+        "Deliver it to him."
+      ],
+      "location": "Port Piscarilius",
+      "wiki": "https://oldschool.runescape.wiki/w/Stealing_artefacts",
+      "unverified": [
+        "Quest Helper says 49 Thieving can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "kourend_hard_09",
+      "tier": "HARD",
+      "text": "Kill a Wyrm in the Karuulm Slayer Dungeon.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 62
+      },
+      "items": [
+        {
+          "item": "BOOTS_OF_STONE"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Mount Karuulm Slayer Dungeon.",
+        "Enter the wyrm area.",
+        "Kill a wyrm."
+      ],
+      "location": "Karuulm Slayer Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Wyrm"
+    },
+    {
+      "id": "kourend_hard_10",
+      "tier": "HARD",
+      "text": "Cast Monster Examine on a Troll south of Mount Quidamortem.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 3
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 66
+          },
+          {
+            "quest": "DREAM_MENTOR",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MIND_RUNE"
+        },
+        {
+          "item": "ASTRAL_RUNE"
+        },
+        {
+          "item": "COSMIC_RUNE"
+        }
+      ],
+      "steps": [
+        "Switch to the Lunar spellbook.",
+        "Cast Monster Examine on a mountain troll south of Mount Quidamortem."
+      ],
+      "location": "South of Mount Quidamortem",
+      "wiki": "https://oldschool.runescape.wiki/w/Monster_Examine"
+    },
+    {
+      "id": "kourend_elite_01",
+      "tier": "ELITE",
+      "text": "Craft one or more Blood runes from Dark essence.",
+      "journalText": "Craft one or more Blood runes from Dark essence fragments.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 77
+          },
+          {
+            "skill": "MINING",
+            "level": 38
+          },
+          {
+            "skill": "CRAFTING",
+            "level": 38
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "CHISEL"
+        }
+      ],
+      "steps": [
+        "Mine a dense essence block in the Arceuus essence mine.",
+        "Venerate it at the Dark Altar.",
+        "Chisel it into fragments.",
+        "Craft blood runes at the Kourend Blood Altar."
+      ],
+      "location": "Blood Altar, Arceuus",
+      "wiki": "https://oldschool.runescape.wiki/w/Blood_rune"
+    },
+    {
+      "id": "kourend_elite_02",
+      "tier": "ELITE",
+      "text": "Chop some Redwood logs.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 5
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 90
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Enter the Woodcutting Guild.",
+        "Climb the redwood tree.",
+        "Chop the redwood tree."
+      ],
+      "location": "Woodcutting Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Redwood_logs"
+    },
+    {
+      "id": "kourend_elite_03",
+      "tier": "ELITE",
+      "text": "Defeat Skotizo in the Catacombs of Kourend.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 6
+      },
+      "items": [
+        {
+          "item": "DARK_TOTEM"
+        },
+        {
+          "item": "PRAYER_POTIONS",
+          "optional": true
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Collect the three dark totem pieces from monsters in the catacombs and combine them.",
+        "Take the totem to Skotizo's lair in the catacombs.",
+        "Defeat Skotizo."
+      ],
+      "location": "Catacombs of Kourend",
+      "wiki": "https://oldschool.runescape.wiki/w/Skotizo"
+    },
+    {
+      "id": "kourend_elite_04",
+      "tier": "ELITE",
+      "text": "Catch an Anglerfish and cook it whilst in Great Kourend.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 82
+          },
+          {
+            "skill": "COOKING",
+            "level": 84
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FISHING_ROD"
+        },
+        {
+          "item": "SANDWORMS"
+        }
+      ],
+      "steps": [
+        "Catch a raw anglerfish in Port Piscarilius.",
+        "Cook it without leaving Great Kourend. Several are safer, in case you burn one."
+      ],
+      "location": "Port Piscarilius",
+      "wiki": "https://oldschool.runescape.wiki/w/Anglerfish"
+    },
+    {
+      "id": "kourend_elite_05",
+      "tier": "ELITE",
+      "text": "Kill a Hydra in the Karuulm Slayer Dungeon.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 8
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 95
+      },
+      "items": [
+        {
+          "item": "BOOTS_OF_STONE"
+        },
+        {
+          "item": "ANTIPOISON",
+          "optional": true
+        },
+        {
+          "item": "PRAYER_POTIONS",
+          "optional": true
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Mount Karuulm Slayer Dungeon.",
+        "Enter the hydra area.",
+        "Kill a hydra."
+      ],
+      "notes": [
+        "Only the Alchemical Hydra needs a Slayer task. The ordinary hydra also counts."
+      ],
+      "location": "Karuulm Slayer Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Hydra_(disambiguation)"
+    },
+    {
+      "id": "kourend_elite_06",
+      "tier": "ELITE",
+      "text": "Create an Ape Atoll teleport tablet.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 90
+      },
+      "items": [
+        {
+          "item": "CHISEL",
+          "optional": true
+        },
+        {
+          "item": "ANY_PICKAXE",
+          "optional": true
+        },
+        {
+          "item": "SOUL_RUNES",
+          "qty": 2
+        },
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "BLOOD_RUNES",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Mine a dense essence block and venerate it at the Dark Altar.",
+        "Switch to the Arceuus spellbook.",
+        "Make an Ape Atoll teleport tablet at a lectern in Arceuus."
+      ],
+      "location": "Dark Altar, Arceuus",
+      "wiki": "https://oldschool.runescape.wiki/w/Ape_Atoll_teleport_tablet",
+      "unverified": [
+        "RuneLite also lists 38 Mining and 38 Crafting. The wiki lists only 90 Magic for the task."
+      ]
+    },
+    {
+      "id": "kourend_elite_07",
+      "tier": "ELITE",
+      "text": "Complete a Raid in the Chambers of Xeric.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 10
+      },
+      "steps": [
+        "Complete a Chambers of Xeric raid."
+      ],
+      "location": "Chambers of Xeric",
+      "wiki": "https://oldschool.runescape.wiki/w/Chambers_of_Xeric"
+    },
+    {
+      "id": "kourend_elite_08",
+      "tier": "ELITE",
+      "text": "Create your own Battlestaff from scratch within the Farming Guild.",
+      "done": {
+        "var": "KOUREND_2",
+        "bit": 11
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FARMING",
+            "level": 85
+          },
+          {
+            "skill": "FLETCHING",
+            "level": 40
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "CELASTRUS_SAPLING"
+        },
+        {
+          "item": "KNIFE"
+        },
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "POTATO_CACTUS",
+          "qty": 8,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a celastrus sapling in the Farming Guild.",
+        "When it has grown, check it and harvest the bark.",
+        "Fletch the bark into a battlestaff without leaving the guild."
+      ],
+      "location": "Farming Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Battlestaff"
+    }
+  ]
+}

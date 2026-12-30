@@ -1,0 +1,1335 @@
+{
+  "region": "KANDARIN",
+  "name": "Kandarin",
+  "journalTitle": "Kandarin Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Kandarin_Diary",
+  "tasks": [
+    {
+      "id": "kandarin_easy_01",
+      "tier": "EASY",
+      "text": "Catch a Mackerel at Catherby.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "FISHING",
+        "level": 16
+      },
+      "items": [
+        {
+          "item": "BIG_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Fish on Catherby beach at the Big Net fishing spots for a mackerel."
+      ],
+      "location": "Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Raw_mackerel"
+    },
+    {
+      "id": "kandarin_easy_02",
+      "tier": "EASY",
+      "text": "Buy a candle from the Chandler in Catherby.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 2
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 3
+        }
+      ],
+      "steps": [
+        "Buy a candle from the candle maker in Catherby."
+      ],
+      "location": "Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/candle"
+    },
+    {
+      "id": "kandarin_easy_03",
+      "tier": "EASY",
+      "text": "Collect five Flax from the Seers' flax fields.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 3
+      },
+      "steps": [
+        "Pick five flax in the flax field near Seers' Village."
+      ],
+      "location": "Flax field west of Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Flax"
+    },
+    {
+      "id": "kandarin_easy_04",
+      "tier": "EASY",
+      "text": "Play the Organ in Seers' church.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 4
+      },
+      "steps": [
+        "Play the organ in Seers' Village Church."
+      ],
+      "location": "Seers' Village church",
+      "wiki": "https://oldschool.runescape.wiki/w/Church_organ"
+    },
+    {
+      "id": "kandarin_easy_05",
+      "tier": "EASY",
+      "text": "Plant some Jute seeds in the patch north of McGrubor's Wood.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 5
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 13
+      },
+      "items": [
+        {
+          "item": "JUTE_SEEDS",
+          "qty": 3
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant 3 jute seeds in the hops patch north west of Seers' Village."
+      ],
+      "location": "Hops patch north of McGrubor's Wood",
+      "wiki": "https://oldschool.runescape.wiki/w/Jute_seed"
+    },
+    {
+      "id": "kandarin_easy_06",
+      "tier": "EASY",
+      "text": "Have Galahad make you a cup of tea.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 6
+      },
+      "steps": [
+        "Talk with Galahad west of McGrubor's Wood until he gives you some tea."
+      ],
+      "location": "West of McGrubor's Wood",
+      "wiki": "https://oldschool.runescape.wiki/w/Galahad"
+    },
+    {
+      "id": "kandarin_easy_07",
+      "tier": "EASY",
+      "text": "Defeat one of each elemental in the workshop.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 7
+      },
+      "requires": {
+        "quest": "ELEMENTAL_WORKSHOP_I",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "BATTERED_KEY"
+        }
+      ],
+      "steps": [
+        "Enter the Elemental Workshop in Seers' Village.",
+        "Kill one of the fire elementals.",
+        "Kill one of the earth elementals. Only the roaming ones work for this.",
+        "Kill one of the water elementals.",
+        "Kill one of the air elementals."
+      ],
+      "notes": [
+        "Only the earth elementals that roam around count."
+      ],
+      "location": "Elemental Workshop, Seers' Village",
+      "wiki": "https://oldschool.runescape.wiki/w/elemental"
+    },
+    {
+      "id": "kandarin_easy_08",
+      "tier": "EASY",
+      "text": "Get a pet fish from Harry in Catherby.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 8
+      },
+      "items": [
+        {
+          "item": "FISHBOWL"
+        },
+        {
+          "item": "SEAWEED"
+        },
+        {
+          "item": "COINS",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fill a fishbowl with water and put seaweed in it.",
+        "Talk to Harry in the Catherby fishing shop with the bowl and 10 coins.",
+        "Use the tiny net on the aquarium to catch a fish."
+      ],
+      "location": "Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Fishbowl_(pet)"
+    },
+    {
+      "id": "kandarin_easy_09",
+      "tier": "EASY",
+      "text": "Buy a Stew from the Seers' pub.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 9
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Talk with the bartender in Seers' Village and buy a stew."
+      ],
+      "location": "Seers' Village pub",
+      "wiki": "https://oldschool.runescape.wiki/w/Stew"
+    },
+    {
+      "id": "kandarin_easy_10",
+      "tier": "EASY",
+      "text": "Speak to Sherlock.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 10
+      },
+      "steps": [
+        "Speak with Sherlock west of Catherby."
+      ],
+      "location": "West of Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Sherlock"
+    },
+    {
+      "id": "kandarin_easy_11",
+      "tier": "EASY",
+      "text": "Cross the Coal truck log shortcut.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 11
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 20
+      },
+      "steps": [
+        "Cross the log shortcut near to Galahad."
+      ],
+      "notes": [
+        "With a pickaxe you can also mine coal here for a medium task."
+      ],
+      "location": "West of McGrubor's Wood",
+      "wiki": "https://oldschool.runescape.wiki/w/Log_balance_(Coal_Trucks)"
+    },
+    {
+      "id": "kandarin_medium_01",
+      "tier": "MEDIUM",
+      "text": "Complete a lap of the Barbarian agility course.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 12
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 35
+          },
+          {
+            "quest": "ALFRED_GRIMHANDS_BARCRAWL",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "steps": [
+        "Complete a lap of the Barbarian Outpost agility course."
+      ],
+      "location": "Barbarian Outpost",
+      "wiki": "https://oldschool.runescape.wiki/w/Barbarian_Outpost_Agility_Course"
+    },
+    {
+      "id": "kandarin_medium_02",
+      "tier": "MEDIUM",
+      "text": "Create a Super Antipoison potion from scratch in the Seers/Catherby Area.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 13
+      },
+      "requires": {
+        "skill": "HERBLORE",
+        "level": 48
+      },
+      "items": [
+        {
+          "item": "VIAL_OF_WATER"
+        },
+        {
+          "item": "IRIT_LEAF"
+        },
+        {
+          "item": "UNICORN_HORN_DUST"
+        }
+      ],
+      "steps": [
+        "Stand in Seers' Village or Catherby.",
+        "Add the irit leaf to the vial of water.",
+        "Add the unicorn horn dust."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Seers' Village or Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Superantipoison"
+    },
+    {
+      "id": "kandarin_medium_03",
+      "tier": "MEDIUM",
+      "text": "Enter the Ranging guild.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "RANGED",
+        "level": 40
+      },
+      "steps": [
+        "Enter the Ranging Guild."
+      ],
+      "location": "Ranging Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Ranging_guild"
+    },
+    {
+      "id": "kandarin_medium_04",
+      "tier": "MEDIUM",
+      "text": "Use the grapple shortcut to get from the water obelisk to Catherby shore.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 15
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 36
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 22
+          },
+          {
+            "skill": "RANGED",
+            "level": 39
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MITH_GRAPPLE"
+        },
+        {
+          "item": "ANY_CROSSBOW"
+        },
+        {
+          "item": "DUSTY_KEY",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Go through Taverley Dungeon to the ladder at the far end. You need a dusty key, or 70 Agility for the shortcut.",
+        "Climb up to the water obelisk.",
+        "Grapple across to the Catherby shore."
+      ],
+      "notes": [
+        "Bring protection from dragonfire. With 56 Magic you can also charge a water orb here for a hard task."
+      ],
+      "location": "Water obelisk, Taverley Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Crossbow_Tree"
+    },
+    {
+      "id": "kandarin_medium_05",
+      "tier": "MEDIUM",
+      "text": "Catch and cook a Bass in Catherby.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 16
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 46
+          },
+          {
+            "skill": "COOKING",
+            "level": 43
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BIG_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Catch a raw bass on Catherby beach.",
+        "Cook it on a range in Catherby."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Bass"
+    },
+    {
+      "id": "kandarin_medium_06",
+      "tier": "MEDIUM",
+      "text": "Teleport to Camelot.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 17
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 45
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE"
+        },
+        {
+          "item": "AIR_RUNE",
+          "qty": 5
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Camelot Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Camelot"
+    },
+    {
+      "id": "kandarin_medium_07",
+      "tier": "MEDIUM",
+      "text": "String a Maple shortbow in Seers' Village bank.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 18
+      },
+      "requires": {
+        "skill": "FLETCHING",
+        "level": 50
+      },
+      "items": [
+        {
+          "item": "MAPLE_SHORTBOW_U"
+        },
+        {
+          "item": "BOW_STRING"
+        }
+      ],
+      "steps": [
+        "Go to Seers' Village bank to string a maple shortbow.",
+        "String a maple shortbow."
+      ],
+      "location": "Seers' Village bank",
+      "wiki": "https://oldschool.runescape.wiki/w/Maple_shortbow"
+    },
+    {
+      "id": "kandarin_medium_08",
+      "tier": "MEDIUM",
+      "text": "Pick some Limpwurt root from the farming patch in Catherby.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 19
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 26
+      },
+      "items": [
+        {
+          "item": "LIMPWURT_SEED"
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "COMPOST",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a limpwurt seed in the flower patch near Catherby.",
+        "Harvest it when it has grown."
+      ],
+      "location": "Flower patch near Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Limpwurt_root"
+    },
+    {
+      "id": "kandarin_medium_09",
+      "tier": "MEDIUM",
+      "text": "Create a Mind helmet.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 20
+      },
+      "requires": {
+        "quest": "ELEMENTAL_WORKSHOP_II",
+        "state": "PARTIAL",
+        "note": "until you can make a mind helmet"
+      },
+      "items": [
+        {
+          "item": "MIND_BAR"
+        },
+        {
+          "item": "BEATEN_BOOK"
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Enter the Elemental Workshop.",
+        "Make a mind helm."
+      ],
+      "notes": [
+        "You normally complete this during Elemental Workshop II."
+      ],
+      "location": "Elemental Workshop, Seers' Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Mind_helmet"
+    },
+    {
+      "id": "kandarin_medium_10",
+      "tier": "MEDIUM",
+      "text": "Kill a Fire Giant inside Baxtorian Waterfall.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 21
+      },
+      "requires": {
+        "quest": "WATERFALL_QUEST",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        }
+      ],
+      "steps": [
+        "Enter the waterfall dungeon.",
+        "Kill a Fire giant."
+      ],
+      "notes": [
+        "Bring Glarial's amulet too if you haven't finished Waterfall Quest."
+      ],
+      "location": "Waterfall Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Fire_Giant"
+    },
+    {
+      "id": "kandarin_medium_11",
+      "tier": "MEDIUM",
+      "text": "Complete a wave of Barbarian Assault.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 22
+      },
+      "requires": {
+        "check": "Barbarian Assault tutorial finished"
+      },
+      "steps": [
+        "Finish Captain Cain's tutorial if you haven't.",
+        "Complete a wave of Barbarian Assault."
+      ],
+      "location": "Barbarian Assault",
+      "wiki": "https://oldschool.runescape.wiki/w/Barbarian_Assault",
+      "unverified": [
+        "The tutorial isn't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "kandarin_medium_12",
+      "tier": "MEDIUM",
+      "text": "Steal from the chest in Hemenster.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 23
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 47
+      },
+      "items": [
+        {
+          "item": "LOCKPICK"
+        }
+      ],
+      "steps": [
+        "Pick the lock of the chest in Hemenster, in the building between the range and the anvil."
+      ],
+      "location": "Hemenster",
+      "wiki": "https://oldschool.runescape.wiki/w/Chest_(steel_arrowtips)"
+    },
+    {
+      "id": "kandarin_medium_13",
+      "tier": "MEDIUM",
+      "text": "Travel to McGrubor's Wood by Fairy Ring.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 24
+      },
+      "requires": {
+        "quest": "FAIRYTALE_II__CURE_A_QUEEN",
+        "state": "STARTED"
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Take a fairy ring to McGrubor's Woods (ALS)."
+      ],
+      "notes": [
+        "You don't need the staff after the Lumbridge & Draynor elite diary."
+      ],
+      "location": "McGrubor's Wood, fairy ring ALS",
+      "wiki": "https://oldschool.runescape.wiki/w/McGrubor%27s_Wood"
+    },
+    {
+      "id": "kandarin_medium_14",
+      "tier": "MEDIUM",
+      "text": "Mine some coal near the coal trucks.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 25
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 30
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine coal near the Coal Trucks."
+      ],
+      "location": "Coal trucks, west of McGrubor's Wood",
+      "wiki": "https://oldschool.runescape.wiki/w/coal"
+    },
+    {
+      "id": "kandarin_hard_01",
+      "tier": "HARD",
+      "text": "Catch a Leaping Sturgeon.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BARBARIAN_FISHING",
+            "min": 3,
+            "label": "Barbarian Fishing training"
+          },
+          {
+            "skill": "FISHING",
+            "level": 70
+          },
+          {
+            "skill": "AGILITY",
+            "level": 45
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 45
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BARBARIAN_FISHING_ROD"
+        },
+        {
+          "item": "FEATHER",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Catch a leaping Sturgeon south of Barbarian Assault."
+      ],
+      "location": "Otto's Grotto",
+      "wiki": "https://oldschool.runescape.wiki/w/Leaping_Sturgeon"
+    },
+    {
+      "id": "kandarin_hard_02",
+      "tier": "HARD",
+      "text": "Complete a lap of the Seers' Village agility course.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 27
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 60
+      },
+      "steps": [
+        "Complete a lap of the Seers' village Rooftop course."
+      ],
+      "location": "Seers' Village rooftop course",
+      "wiki": "https://oldschool.runescape.wiki/w/Seers%27_Village_Rooftop_Course"
+    },
+    {
+      "id": "kandarin_hard_03",
+      "tier": "HARD",
+      "text": "Create a Yew Longbow from scratch around Seers' Village.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 28
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FLETCHING",
+            "level": 70
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 60
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "BOW_STRING"
+        },
+        {
+          "item": "KNIFE"
+        }
+      ],
+      "steps": [
+        "Chop a yew tree in Seers' Village.",
+        "Use the knife on the logs to make an unstrung yew longbow.",
+        "String it."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Seers' Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Yew_Longbow",
+      "unverified": [
+        "RuneLite also lists 10 Crafting, which you only need for spinning your own bow string."
+      ]
+    },
+    {
+      "id": "kandarin_hard_04",
+      "tier": "HARD",
+      "text": "Enter the Seers' Village courthouse with piety turned on.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 29
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "KINGS_RANSOM",
+            "state": "FINISHED"
+          },
+          {
+            "var": "KNIGHT_WAVES",
+            "min": 8,
+            "label": "Knight Waves training"
+          },
+          {
+            "skill": "PRAYER",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 70,
+            "boostable": false
+          }
+        ]
+      },
+      "steps": [
+        "Activate piety then enter the Seers' Village courthouse."
+      ],
+      "location": "Seers' Village courthouse",
+      "wiki": "https://oldschool.runescape.wiki/w/Seers%27_Village_courthouse"
+    },
+    {
+      "id": "kandarin_hard_05",
+      "tier": "HARD",
+      "text": "Charge a Water Orb.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 30
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 56
+      },
+      "items": [
+        {
+          "item": "WATER_RUNES",
+          "qty": 30
+        },
+        {
+          "item": "COSMIC_RUNE",
+          "qty": 3
+        },
+        {
+          "item": "UNPOWERED_ORB"
+        },
+        {
+          "item": "DUSTY_KEY",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Go through Taverley Dungeon to the ladder at the far end. You need a dusty key, or 70 Agility for the shortcut.",
+        "Climb up and cast Charge Water Orb on the obelisk."
+      ],
+      "notes": [
+        "Bring protection from dragonfire."
+      ],
+      "location": "Water obelisk, Taverley Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Water_Orb"
+    },
+    {
+      "id": "kandarin_hard_06",
+      "tier": "HARD",
+      "text": "Burn some Maple logs with a bow in Seers' Village.",
+      "done": {
+        "var": "KANDARIN_1",
+        "bit": 31
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BARBARIAN_FIREMAKING",
+            "min": 3,
+            "label": "Barbarian Firemaking training"
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 65
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MAPLE_LOGS"
+        },
+        {
+          "item": "ANY_BOW"
+        }
+      ],
+      "steps": [
+        "Go to Seers' Village.",
+        "Use a bow on the maple logs to light them."
+      ],
+      "notes": [
+        "The twisted, cursed, dark, crystal, ogre, rain, starter and signed oak bows don't work."
+      ],
+      "location": "Seers' Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Maple_logs"
+    },
+    {
+      "id": "kandarin_hard_07",
+      "tier": "HARD",
+      "text": "Kill a Shadow Hound in the Shadow dungeon.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 0
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 53
+          },
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "RING_OF_VISIBILITY"
+        }
+      ],
+      "steps": [
+        "Climb down the shadow ladder south of Glarial's Tomb.",
+        "Kill a shadow hound."
+      ],
+      "location": "Shadow Dungeon, south of Glarial's Tomb",
+      "wiki": "https://oldschool.runescape.wiki/w/Shadow_Hound"
+    },
+    {
+      "id": "kandarin_hard_08",
+      "tier": "HARD",
+      "text": "Kill a Mithril Dragon.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 1
+      },
+      "requires": {
+        "var": "BARBARIAN_FIREMAKING",
+        "min": 3,
+        "label": "Barbarian Firemaking training"
+      },
+      "items": [
+        {
+          "item": "DRAGONFIRE_PROTECTION"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Jump into the whirlpool south of Barbarian Assault.",
+        "Go down the stairs, then up the stairs in the east of the cavern.",
+        "Kill a mithril dragon."
+      ],
+      "notes": [
+        "The dragon fought during Dragon Slayer II doesn't count."
+      ],
+      "location": "Ancient Cavern",
+      "wiki": "https://oldschool.runescape.wiki/w/Mithril_Dragon"
+    },
+    {
+      "id": "kandarin_hard_09",
+      "tier": "HARD",
+      "text": "Purchase and equip a granite body from Barbarian Assault.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 2
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "STRENGTH",
+            "level": 50,
+            "boostable": false
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 50
+          },
+          {
+            "check": "Penance Queen killed at least once"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 95000
+        }
+      ],
+      "steps": [
+        "Kill the Penance Queen in Barbarian Assault.",
+        "Buy a granite body from Commander Connad.",
+        "Equip it."
+      ],
+      "notes": [
+        "Making progress on another task between buying and equipping resets this one."
+      ],
+      "location": "Barbarian Assault",
+      "wiki": "https://oldschool.runescape.wiki/w/granite_body",
+      "unverified": [
+        "The Penance Queen kill isn't checked, so this never shows as Can do now.",
+        "Quest Helper says 50 Strength can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "kandarin_hard_10",
+      "tier": "HARD",
+      "text": "Have the Seers' estate agent decorate your house with Fancy Stone.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 3
+      },
+      "requires": {
+        "skill": "CONSTRUCTION",
+        "level": 50,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 25000
+        }
+      ],
+      "steps": [
+        "Talk to the estate agent in Seers' Village.",
+        "Have your house redecorated to Fancy Stone, and finish the dialogue."
+      ],
+      "notes": [
+        "If your house is already Fancy Stone, change it to something else and back, for 5,000 coins more."
+      ],
+      "location": "Seers' Village estate agent",
+      "wiki": "https://oldschool.runescape.wiki/w/Estate_agent"
+    },
+    {
+      "id": "kandarin_hard_11",
+      "tier": "HARD",
+      "text": "Smith an Adamant spear at Otto's Grotto.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BARBARIAN_SPEARS",
+            "min": 3,
+            "label": "Barbarian Spear training"
+          },
+          {
+            "skill": "SMITHING",
+            "level": 75
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "YEW_LOGS"
+        },
+        {
+          "item": "ADAMANTITE_BAR"
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Smith an adamant spear on the barbarian anvil south of Barbarian Assault."
+      ],
+      "location": "Otto's Grotto",
+      "wiki": "https://oldschool.runescape.wiki/w/Adamant_spear",
+      "unverified": [
+        "RuneLite also lists Tai Bwo Wannai Trio. That may be needed for the barbarian training itself."
+      ]
+    },
+    {
+      "id": "kandarin_elite_01",
+      "tier": "ELITE",
+      "text": "Read the Blackboard at Barbarian Assault after reaching level 5 in every role.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BA_ATTACKER",
+            "min": 5,
+            "label": "Attacker role level"
+          },
+          {
+            "var": "BA_DEFENDER",
+            "min": 5,
+            "label": "Defender role level"
+          },
+          {
+            "var": "BA_COLLECTOR",
+            "min": 5,
+            "label": "Collector role level"
+          },
+          {
+            "var": "BA_HEALER",
+            "min": 5,
+            "label": "Healer role level"
+          }
+        ]
+      },
+      "steps": [
+        "Buy level 5 in every role with honour points. That is 1,400 points for each role.",
+        "Read a blackboard at Barbarian Assault."
+      ],
+      "location": "Barbarian Assault",
+      "wiki": "https://oldschool.runescape.wiki/w/Blackboard_(Barbarian_Assault)"
+    },
+    {
+      "id": "kandarin_elite_02",
+      "tier": "ELITE",
+      "text": "Pick some Dwarf weed from the herb patch at Catherby.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 6
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 79
+      },
+      "items": [
+        {
+          "item": "DWARF_WEED_SEED"
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        },
+        {
+          "item": "COMPOST",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a dwarf weed seed in the herb patch near Catherby.",
+        "Harvest it when it has grown."
+      ],
+      "location": "Herb patch near Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Dwarf_weed"
+    },
+    {
+      "id": "kandarin_elite_03",
+      "tier": "ELITE",
+      "text": "Fish and Cook 5 Sharks in Catherby using the Cooking gauntlets.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 76
+          },
+          {
+            "skill": "COOKING",
+            "level": 80
+          },
+          {
+            "quest": "FAMILY_CREST",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "HARPOON"
+        },
+        {
+          "item": "COOKING_GAUNTLETS"
+        }
+      ],
+      "steps": [
+        "Catch five raw sharks in Catherby.",
+        "Wear the cooking gauntlets and cook all five on the range between the bank and the archery shop."
+      ],
+      "notes": [
+        "The range in the building north of that one doesn't count. Extra fish from Rada's blessing don't count either."
+      ],
+      "location": "Catherby",
+      "wiki": "https://oldschool.runescape.wiki/w/Shark"
+    },
+    {
+      "id": "kandarin_elite_04",
+      "tier": "ELITE",
+      "text": "Mix a Stamina Mix on top of the Seers' Village bank.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 8
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BARBARIAN_HERBLORE",
+            "min": 3,
+            "label": "Barbarian Herblore training"
+          },
+          {
+            "skill": "HERBLORE",
+            "level": 86
+          },
+          {
+            "skill": "AGILITY",
+            "level": 60
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "STAMINA_POTIONS"
+        },
+        {
+          "item": "CAVIAR"
+        }
+      ],
+      "steps": [
+        "Start the Seers' Village rooftop course to get on top of the bank.",
+        "Mix the caviar into a two-dose stamina potion."
+      ],
+      "location": "Seers' Village bank roof",
+      "wiki": "https://oldschool.runescape.wiki/w/Stamina_Mix"
+    },
+    {
+      "id": "kandarin_elite_05",
+      "tier": "ELITE",
+      "text": "Smith a Rune Hasta at Otto's Grotto.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 9
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BARBARIAN_HASTAE",
+            "min": 3,
+            "label": "Barbarian Hasta training"
+          },
+          {
+            "skill": "SMITHING",
+            "level": 90
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MAGIC_LOGS"
+        },
+        {
+          "item": "RUNITE_BAR"
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Smith a rune hasta on the barbarian anvil near Otto."
+      ],
+      "location": "Otto's Grotto",
+      "wiki": "https://oldschool.runescape.wiki/w/Rune_Hasta"
+    },
+    {
+      "id": "kandarin_elite_06",
+      "tier": "ELITE",
+      "text": "Construct a Pyre ship from Magic Logs.",
+      "journalText": "Construct a Pyre ship from Magic Logs.(Requires Chewed Bones.)",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 10
+      },
+      "requires": {
+        "all": [
+          {
+            "var": "BARBARIAN_PYRE",
+            "min": 3,
+            "label": "Barbarian Pyre Ship training"
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 85
+          },
+          {
+            "skill": "CRAFTING",
+            "level": 85
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        },
+        {
+          "item": "MAGIC_LOGS"
+        },
+        {
+          "item": "CHEWED_BONES"
+        }
+      ],
+      "steps": [
+        "Construct a pyre ship from magic logs."
+      ],
+      "notes": [
+        "Mangled bones don't count."
+      ],
+      "location": "Near Otto's Grotto",
+      "wiki": "https://oldschool.runescape.wiki/w/Pyre_ship",
+      "unverified": [
+        "The wiki asks for Barbarian Firemaking. This checks the pyre ship part of the training."
+      ]
+    },
+    {
+      "id": "kandarin_elite_07",
+      "tier": "ELITE",
+      "text": "Teleport to Catherby.",
+      "done": {
+        "var": "KANDARIN_2",
+        "bit": 11
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 87
+          },
+          {
+            "quest": "LUNAR_DIPLOMACY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "WATER_RUNES",
+          "qty": 10
+        },
+        {
+          "item": "LAW_RUNE",
+          "qty": 3
+        },
+        {
+          "item": "ASTRAL_RUNE",
+          "qty": 3
+        }
+      ],
+      "steps": [
+        "Switch to the Lunar spellbook.",
+        "Cast Catherby Teleport. The group version also counts."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Catherby"
+    }
+  ]
+}

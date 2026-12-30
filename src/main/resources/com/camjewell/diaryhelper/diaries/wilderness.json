@@ -1,0 +1,1137 @@
+{
+  "region": "WILDERNESS",
+  "name": "Wilderness",
+  "journalTitle": "Wilderness Area Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Wilderness_Diary",
+  "tasks": [
+    {
+      "id": "wilderness_easy_01",
+      "tier": "EASY",
+      "text": "Cast Low Alchemy at the Fountain of Rune.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 21
+      },
+      "steps": [
+        "Go to the Fountain of Rune with any item you can alchemise. You don't need runes there.",
+        "Switch to the standard spellbook and cast Low Level Alchemy."
+      ],
+      "location": "Fountain of Rune, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Low_Level_Alchemy"
+    },
+    {
+      "id": "wilderness_easy_02",
+      "tier": "EASY",
+      "text": "Enter the Wilderness from the Ardougne or Edgeville lever.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 2
+      },
+      "steps": [
+        "Bank anything you don't want to lose: the lever leads to deep Wilderness.",
+        "Pull the lever in Edgeville or west of East Ardougne castle."
+      ],
+      "location": "Edgeville or East Ardougne lever",
+      "wiki": "https://oldschool.runescape.wiki/w/Wilderness"
+    },
+    {
+      "id": "wilderness_easy_03",
+      "tier": "EASY",
+      "text": "Pray at the Chaos Altar in the Western Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 3
+      },
+      "steps": [
+        "Pray at the Chaos Altar."
+      ],
+      "location": "West Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Chaos_Temple_(church)"
+    },
+    {
+      "id": "wilderness_easy_04",
+      "tier": "EASY",
+      "text": "Enter the Chaos Runecrafting temple.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 4
+      },
+      "items": [
+        {
+          "item": "ACCESS_TO_THE_CHAOS_ALTAR"
+        }
+      ],
+      "steps": [
+        "Enter the chaos altar north of Edgeville with a chaos talisman/tiara, or enter it through the Abyss."
+      ],
+      "notes": [
+        "Going in through the Tunnel of Chaos or Guardians of the Rift doesn't count."
+      ],
+      "location": "Chaos Altar, north of Edgeville",
+      "wiki": "https://oldschool.runescape.wiki/w/Chaos_Altar"
+    },
+    {
+      "id": "wilderness_easy_05",
+      "tier": "EASY",
+      "text": "Kill a Mammoth in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 5
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill a Mammoth in the Wilderness."
+      ],
+      "location": "South-east of Ferox Enclave",
+      "wiki": "https://oldschool.runescape.wiki/w/Mammoth"
+    },
+    {
+      "id": "wilderness_easy_06",
+      "tier": "EASY",
+      "text": "Kill an Earth Warrior in the Wilderness beneath Edgeville.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 6
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Enter the Edgeville dungeon.",
+        "Kill an Earth warrior in the north of the Edgeville Wilderness Dungeon."
+      ],
+      "location": "Edgeville Dungeon, Wilderness part",
+      "wiki": "https://oldschool.runescape.wiki/w/Earth_Warrior"
+    },
+    {
+      "id": "wilderness_easy_07",
+      "tier": "EASY",
+      "text": "Restore some prayer points at the demonic ruins.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 7
+      },
+      "steps": [
+        "Stand in the Demonic Ruins until the ruins automatically restore a prayer point for you. You must be at less than your max prayer points."
+      ],
+      "location": "Demonic Ruins, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/prayer_point"
+    },
+    {
+      "id": "wilderness_easy_08",
+      "tier": "EASY",
+      "text": "Enter the King Black Dragon's lair.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 8
+      },
+      "steps": [
+        "Climb down the ladder that leads to the King Black Dragon Lair.",
+        "Pull the lever to enter the King Black Dragon lair."
+      ],
+      "location": "Lava Maze",
+      "wiki": "https://oldschool.runescape.wiki/w/King_Black_Dragon_Lair"
+    },
+    {
+      "id": "wilderness_easy_09",
+      "tier": "EASY",
+      "text": "Collect 5 Red spiders' eggs from the Wilderness",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 9
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Edgeville dungeon.",
+        "Pickup 5 red spider eggs in the Edgeville Wilderness Dungeon."
+      ],
+      "notes": [
+        "You can also drop and pick up your own eggs five times in the Wilderness."
+      ],
+      "location": "Edgeville Dungeon, Wilderness part",
+      "wiki": "https://oldschool.runescape.wiki/w/Red_spiders%27_eggs"
+    },
+    {
+      "id": "wilderness_easy_10",
+      "tier": "EASY",
+      "text": "Mine some Iron ore in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 10
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine iron in the Wilderness."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Iron_ore"
+    },
+    {
+      "id": "wilderness_easy_11",
+      "tier": "EASY",
+      "text": "Have the Mage of Zamorak teleport you to the Abyss.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 11
+      },
+      "requires": {
+        "quest": "ENTER_THE_ABYSS",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Talk to the Mage of Zamorak in the Wilderness and have him teleport you to the Abyss."
+      ],
+      "notes": [
+        "The teleport from Varrock during Temple of the Eye doesn't count."
+      ],
+      "location": "Wilderness, north of Edgeville",
+      "wiki": "https://oldschool.runescape.wiki/w/Mage_of_Zamorak"
+    },
+    {
+      "id": "wilderness_easy_12",
+      "tier": "EASY",
+      "text": "Equip any team cape in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 12
+      },
+      "items": [
+        {
+          "item": "ANY_TEAM_CAPE"
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness with a team cape in your inventory.",
+        "Equip it there."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/team_cape"
+    },
+    {
+      "id": "wilderness_medium_01",
+      "tier": "MEDIUM",
+      "text": "Mine some Mithril ore in the wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 13
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 55
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine mithril in the Wilderness."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Mithril_ore"
+    },
+    {
+      "id": "wilderness_medium_02",
+      "tier": "MEDIUM",
+      "text": "Chop some yew logs from a fallen Ent.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 61,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "MITHRIL_AXE_OR_BETTER"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Kill an Ent in the wilderness and cut yew logs from its trunk after killing it."
+      ],
+      "location": "Near the elder chaos druids' temple",
+      "wiki": "https://oldschool.runescape.wiki/w/yew_logs"
+    },
+    {
+      "id": "wilderness_medium_03",
+      "tier": "MEDIUM",
+      "text": "Enter the Wilderness Godwars Dungeon.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 15
+      },
+      "requires": {
+        "any": [
+          {
+            "skill": "AGILITY",
+            "level": 60
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 60
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness God Wars Dungeon.",
+        "Go through the crevice with Agility, or the western entrance with Strength."
+      ],
+      "notes": [
+        "With 50 or 68 Slayer you can do the bloodveld and spiritual warrior tasks here too."
+      ],
+      "location": "Wilderness God Wars Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon"
+    },
+    {
+      "id": "wilderness_medium_04",
+      "tier": "MEDIUM",
+      "text": "Complete a lap of the Wilderness Agility course.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 16
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 52
+      },
+      "steps": [
+        "Complete a lap of the Wilderness Agility Course."
+      ],
+      "location": "Wilderness agility course",
+      "wiki": "https://oldschool.runescape.wiki/w/Wilderness_Agility_course"
+    },
+    {
+      "id": "wilderness_medium_05",
+      "tier": "MEDIUM",
+      "text": "Kill a Green Dragon.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 18
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        },
+        {
+          "item": "DRAGONFIRE_PROTECTION"
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness Slayer Cave.",
+        "Kill a Green dragon in the Wilderness Slayer Cave."
+      ],
+      "location": "Wilderness Slayer Cave",
+      "wiki": "https://oldschool.runescape.wiki/w/Green_Dragon"
+    },
+    {
+      "id": "wilderness_medium_06",
+      "tier": "MEDIUM",
+      "text": "Kill an Ankou in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 19
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness Slayer Cave.",
+        "Kill an Ankou in the Wilderness Slayer Cave."
+      ],
+      "location": "Wilderness Slayer Cave",
+      "wiki": "https://oldschool.runescape.wiki/w/Ankou"
+    },
+    {
+      "id": "wilderness_medium_07",
+      "tier": "MEDIUM",
+      "text": "Charge an Earth Orb.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 20
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 60
+      },
+      "items": [
+        {
+          "item": "UNPOWERED_ORB"
+        },
+        {
+          "item": "EARTH_RUNE",
+          "qty": 30
+        },
+        {
+          "item": "COSMIC_RUNE",
+          "qty": 3
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Go to the Obelisk of Earth in the Wilderness part of the Edgeville Dungeon.",
+        "Cast Charge Earth Orb on it."
+      ],
+      "location": "Obelisk of Earth, Edgeville Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Charge_Earth_Orb"
+    },
+    {
+      "id": "wilderness_medium_08",
+      "tier": "MEDIUM",
+      "text": "Kill a Bloodveld in the Wilderness Godwars Dungeon.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 21
+      },
+      "requires": {
+        "all": [
+          {
+            "any": [
+              {
+                "skill": "AGILITY",
+                "level": 60
+              },
+              {
+                "skill": "STRENGTH",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "skill": "SLAYER",
+            "level": 50
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness God Wars Dungeon with 60 Agility or Strength.",
+        "Kill a bloodveld."
+      ],
+      "location": "Wilderness God Wars Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Bloodveld"
+    },
+    {
+      "id": "wilderness_medium_09",
+      "tier": "MEDIUM",
+      "text": "Talk to the Emblem Trader in Edgeville about emblems.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 22
+      },
+      "steps": [
+        "Speak with the Emblem Trader."
+      ],
+      "location": "Edgeville",
+      "wiki": "https://oldschool.runescape.wiki/w/Emblem_Trader"
+    },
+    {
+      "id": "wilderness_medium_10",
+      "tier": "MEDIUM",
+      "text": "Smith a Golden helmet in the Resource Area.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 23
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "BETWEEN_A_ROCK",
+            "state": "PARTIAL",
+            "note": "until you can smith a gold helmet"
+          },
+          {
+            "skill": "SMITHING",
+            "level": 50
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "GOLD_BAR",
+          "qty": 3
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "COINS",
+          "qty": 7500
+        }
+      ],
+      "steps": [
+        "Make sure you have no gold helmet in your bank or inventory.",
+        "Pay to enter the Resource Area.",
+        "Smith a gold helmet at the anvil."
+      ],
+      "notes": [
+        "With 75 Smithing you can bring 2 adamantite bars for a hard task too."
+      ],
+      "location": "Resource Area, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Gold_helmet"
+    },
+    {
+      "id": "wilderness_medium_11",
+      "tier": "MEDIUM",
+      "text": "Open the Muddy Chest in the lava maze.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 24
+      },
+      "items": [
+        {
+          "item": "MUDDY_KEY"
+        },
+        {
+          "item": "KNIFE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Go to the Lava Maze with a muddy key. Cut through the webs with a knife or slashing weapon, or use the 82 Agility stepping stones.",
+        "Open the muddy chest."
+      ],
+      "location": "Lava Maze",
+      "wiki": "https://oldschool.runescape.wiki/w/Muddy_Chest"
+    },
+    {
+      "id": "wilderness_hard_01",
+      "tier": "HARD",
+      "text": "Cast any of the 3 God spells against another player in the Wilderness.",
+      "journalText": "Cast one of the 3 God spells against another player in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 25
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "MAGE_ARENA_I",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "MAGIC",
+            "level": 60,
+            "boostable": false
+          },
+          {
+            "check": "God spells unlocked outside the Mage Arena, or cast this inside the arena"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_GOD_STAFF"
+        }
+      ],
+      "steps": [
+        "Wield a god staff and take runes for its spell.",
+        "Hit another player in the Wilderness with it. A splash doesn't count."
+      ],
+      "notes": [
+        "You have to cast a god spell 100 times in the Mage Arena before you can use it elsewhere."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/God_spells",
+      "unverified": [
+        "Quest Helper says 60 Magic can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "wilderness_hard_02",
+      "tier": "HARD",
+      "text": "Charge an Air Orb.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 26
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 66
+      },
+      "items": [
+        {
+          "item": "UNPOWERED_ORB"
+        },
+        {
+          "item": "AIR_RUNE",
+          "qty": 30
+        },
+        {
+          "item": "COSMIC_RUNE",
+          "qty": 3
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Go through the Edgeville Dungeon and climb the ladder to the Obelisk of Air.",
+        "Cast Charge Air Orb on it."
+      ],
+      "location": "Obelisk of Air, Edgeville Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Charge_Air_Orb"
+    },
+    {
+      "id": "wilderness_hard_03",
+      "tier": "HARD",
+      "text": "Catch a Black Salamander in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 27
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 67
+      },
+      "items": [
+        {
+          "item": "SMALL_FISHING_NET"
+        },
+        {
+          "item": "ROPE"
+        }
+      ],
+      "steps": [
+        "Set a trap and catch a Black salamander in the Wilderness."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Black_salamander_(Hunter)"
+    },
+    {
+      "id": "wilderness_hard_04",
+      "tier": "HARD",
+      "text": "Smith an Adamant scimitar in the Resource Area.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 28
+      },
+      "requires": {
+        "skill": "SMITHING",
+        "level": 75
+      },
+      "items": [
+        {
+          "item": "ADAMANTITE_BAR",
+          "qty": 2
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "COINS",
+          "qty": 7500
+        }
+      ],
+      "steps": [
+        "Pay to enter the Resource Area.",
+        "Smith an adamant scimitar at the anvil."
+      ],
+      "notes": [
+        "Entry costs 6,000 to 7,500 coins, depending on your completed diaries."
+      ],
+      "location": "Resource Area, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Adamant_scimitar"
+    },
+    {
+      "id": "wilderness_hard_05",
+      "tier": "HARD",
+      "text": "Kill a Lava Dragon.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 29
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill a lava dragon on Lava Dragon Isle.",
+        "Bury its bones there."
+      ],
+      "location": "Lava Dragon Isle",
+      "wiki": "https://oldschool.runescape.wiki/w/Lava_Dragon"
+    },
+    {
+      "id": "wilderness_hard_06",
+      "tier": "HARD",
+      "text": "Kill the Chaos Elemental.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 30
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill the Chaos Elemental."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Chaos_Elemental"
+    },
+    {
+      "id": "wilderness_hard_07",
+      "tier": "HARD",
+      "text": "Kill the Crazy Arc., Chaos Fanatic & Scorpia.",
+      "done": {
+        "var": "WILDERNESS_1",
+        "bit": 31
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill the Crazy archaeologist, the Chaos Fanatic and Scorpia, in any order."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Crazy_archaeologist"
+    },
+    {
+      "id": "wilderness_hard_08",
+      "tier": "HARD",
+      "text": "Take the agility shortcut from Trollheim into the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 0
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 64
+          },
+          {
+            "any": [
+              {
+                "quest": "TROLL_STRONGHOLD",
+                "state": "PARTIAL",
+                "note": "far enough to reach Trollheim"
+              },
+              {
+                "check": "Easy Combat Achievements finished, for Ghommal's hilt 1"
+              }
+            ]
+          }
+        ]
+      },
+      "steps": [
+        "Take the agility shortcut from Trollheim to the Wilderness."
+      ],
+      "notes": [
+        "Don't mix it up with the rocky shortcut further north. It only goes into the Wilderness."
+      ],
+      "location": "Trollheim",
+      "wiki": "https://oldschool.runescape.wiki/w/Rocks_(Wilderness,_Trollheim)",
+      "unverified": [
+        "RuneLite lists Death Plateau instead of Troll Stronghold."
+      ]
+    },
+    {
+      "id": "wilderness_hard_09",
+      "tier": "HARD",
+      "text": "Kill a Spiritual warrior in the Wilderness Godwars Dungeon.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "any": [
+              {
+                "skill": "AGILITY",
+                "level": 60
+              },
+              {
+                "skill": "STRENGTH",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "skill": "SLAYER",
+            "level": 68
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness God Wars Dungeon with 60 Agility or Strength.",
+        "Kill a spiritual warrior."
+      ],
+      "notes": [
+        "With 83 Slayer you can kill a spiritual mage for an elite task too."
+      ],
+      "location": "Wilderness God Wars Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Spiritual_warrior"
+    },
+    {
+      "id": "wilderness_hard_10",
+      "tier": "HARD",
+      "text": "Fish some Raw Lava Eel in the Wilderness.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 2
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 53
+          },
+          {
+            "skill": "HERBLORE",
+            "level": 25
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "OILY_FISHING_ROD"
+        },
+        {
+          "item": "FISHING_BAIT"
+        },
+        {
+          "item": "KNIFE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Fish a raw lava eel in the Lava Maze."
+      ],
+      "location": "Lava Maze",
+      "wiki": "https://oldschool.runescape.wiki/w/Raw_Lava_Eel",
+      "unverified": [
+        "Only the wiki lists 25 Herblore, which is for making the oily fishing rod."
+      ]
+    },
+    {
+      "id": "wilderness_elite_01",
+      "tier": "ELITE",
+      "text": "Kill Callisto, Venenatis & Vet'ion.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 3
+      },
+      "requires": {
+        "any": [
+          {
+            "var": "WILDERNESS_MEDIUM_DONE",
+            "min": 1,
+            "label": "Medium Wilderness diary"
+          },
+          {
+            "var": "WILDERNESS_HARD_DONE",
+            "min": 1,
+            "label": "Hard Wilderness diary"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill Callisto, Venenatis and Vet'ion, in any order. Artio, Spindel and Calvar'ion count instead of them."
+      ],
+      "notes": [
+        "The weaker versions need the hard diary's rewards claimed. Making progress on another task in between resets this one."
+      ],
+      "location": "Wilderness boss lairs",
+      "wiki": "https://oldschool.runescape.wiki/w/Callisto"
+    },
+    {
+      "id": "wilderness_elite_02",
+      "tier": "ELITE",
+      "text": "Teleport to Ghorrock.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 96
+          },
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "WATER_RUNES",
+          "qty": 8
+        }
+      ],
+      "steps": [
+        "Switch to Ancient Magicks.",
+        "Cast Ghorrock Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Frozen_Waste_Plateau"
+    },
+    {
+      "id": "wilderness_elite_03",
+      "tier": "ELITE",
+      "text": "Fish and Cook a Dark Crab in the Resource Area.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 85
+          },
+          {
+            "skill": "COOKING",
+            "level": 90
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "LOBSTER_POT"
+        },
+        {
+          "item": "DARK_FISH_BAIT"
+        },
+        {
+          "item": "COINS",
+          "qty": 7500
+        }
+      ],
+      "steps": [
+        "Pay to enter the Resource Area.",
+        "Catch a raw dark crab.",
+        "Cook it there. Several are safer, in case you burn one."
+      ],
+      "notes": [
+        "Entry costs 3,750 to 7,500 coins, depending on your completed diaries."
+      ],
+      "location": "Resource Area, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/Raw_dark_crab"
+    },
+    {
+      "id": "wilderness_elite_04",
+      "tier": "ELITE",
+      "text": "Smith a rune scimitar from scratch in the Resource Area.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 8
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 85
+          },
+          {
+            "skill": "SMITHING",
+            "level": 90
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "COAL",
+          "qty": 16
+        },
+        {
+          "item": "COINS",
+          "qty": 7500
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Pay to enter the Resource Area.",
+        "Kill runite golems and mine two runite ores.",
+        "Smelt two runite bars.",
+        "Smith a rune scimitar."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one. Entry costs 3,750 to 7,500 coins."
+      ],
+      "location": "Resource Area, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/rune_scimitar"
+    },
+    {
+      "id": "wilderness_elite_05",
+      "tier": "ELITE",
+      "text": "Steal from the Rogues' chest.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 84
+      },
+      "steps": [
+        "Right-click the chest in Rogues' Castle and search it for traps.",
+        "Escape the rogues, who all attack you."
+      ],
+      "location": "Rogues' Castle",
+      "wiki": "https://oldschool.runescape.wiki/w/Chest_(Rogues%27_Castle)"
+    },
+    {
+      "id": "wilderness_elite_06",
+      "tier": "ELITE",
+      "text": "Slay a spiritual mage inside the wilderness Godwars Dungeon.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 10
+      },
+      "requires": {
+        "all": [
+          {
+            "any": [
+              {
+                "skill": "AGILITY",
+                "level": 60
+              },
+              {
+                "skill": "STRENGTH",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "skill": "SLAYER",
+            "level": 83
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Wilderness God Wars Dungeon with 60 Agility or Strength.",
+        "Kill a spiritual mage."
+      ],
+      "location": "Wilderness God Wars Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/spiritual_mage"
+    },
+    {
+      "id": "wilderness_elite_07",
+      "tier": "ELITE",
+      "text": "Cut and burn some magic logs in the Resource Area.",
+      "done": {
+        "var": "WILDERNESS_2",
+        "bit": 11
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 75
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 75
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        },
+        {
+          "item": "COINS",
+          "qty": 7500
+        }
+      ],
+      "steps": [
+        "Pay to enter the Resource Area.",
+        "Chop a magic tree.",
+        "Burn the logs there."
+      ],
+      "notes": [
+        "Logs burnt by an infernal axe don't count. Making progress on another task in between resets this one. Entry costs 3,750 to 7,500 coins."
+      ],
+      "location": "Resource Area, deep Wilderness",
+      "wiki": "https://oldschool.runescape.wiki/w/magic_logs"
+    }
+  ]
+}

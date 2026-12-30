@@ -1,0 +1,1343 @@
+{
+  "region": "WESTERN",
+  "name": "Western Provinces",
+  "journalTitle": "Western Area Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Western_Provinces_Diary",
+  "tasks": [
+    {
+      "id": "western_easy_01",
+      "tier": "EASY",
+      "text": "Catch a Copper Longtail.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 9
+      },
+      "items": [
+        {
+          "item": "BIRD_SNARE"
+        }
+      ],
+      "steps": [
+        "Catch a copper longtail."
+      ],
+      "location": "Piscatoris hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Copper_Longtail"
+    },
+    {
+      "id": "western_easy_02",
+      "tier": "EASY",
+      "text": "Complete a novice game of Pest Control.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 2
+      },
+      "requires": {
+        "combat": 40
+      },
+      "steps": [
+        "Travel to the Void Knights' Outpost from Port Sarim, or with the Pest Control minigame teleport.",
+        "Finish a novice game and earn commendation points."
+      ],
+      "location": "Void Knights' Outpost",
+      "wiki": "https://oldschool.runescape.wiki/w/Pest_Control"
+    },
+    {
+      "id": "western_easy_03",
+      "tier": "EASY",
+      "text": "Mine some Iron Ore near Piscatoris.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 3
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine some iron ore near Piscatoris."
+      ],
+      "location": "Piscatoris mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Iron_Ore"
+    },
+    {
+      "id": "western_easy_04",
+      "tier": "EASY",
+      "text": "Complete a lap of the Gnome agility course.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 4
+      },
+      "steps": [
+        "Complete a lap of the Gnome Agility Course."
+      ],
+      "location": "Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Gnome_Stronghold_Agility_Course"
+    },
+    {
+      "id": "western_easy_05",
+      "tier": "EASY",
+      "text": "Score a goal in a Gnomeball match.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 5
+      },
+      "steps": [
+        "Score a goal in a Gnome Ball match. Talk to the Referee to start the match."
+      ],
+      "location": "Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Gnome_Ball"
+    },
+    {
+      "id": "western_easy_06",
+      "tier": "EASY",
+      "text": "Claim any Chompy bird hat from Rantz.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 6
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "BIG_CHOMPY_BIRD_HUNTING",
+            "state": "FINISHED"
+          },
+          {
+            "check": "30 chompy bird kills (right-click an ogre bow to see your total)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "OGRE_BELLOWS"
+        },
+        {
+          "item": "OGRE_BOW"
+        },
+        {
+          "item": "OGRE_OR_BRUTAL_ARROWS"
+        }
+      ],
+      "steps": [
+        "Kill 30 chompy birds.",
+        "Talk to Rantz with an ogre bow in your inventory and claim a hat."
+      ],
+      "location": "Rantz, Feldip Hills",
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
+      "unverified": [
+        "Chompy kills aren't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "western_easy_07",
+      "tier": "EASY",
+      "text": "Teleport to Pest Control using the Minigame Teleport.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 7
+      },
+      "requires": {
+        "combat": 40
+      },
+      "steps": [
+        "Teleport to Pest Control using the minigame teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Pest_Control"
+    },
+    {
+      "id": "western_easy_08",
+      "tier": "EASY",
+      "text": "Collect a swamp toad at the Gnome Stronghold.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 8
+      },
+      "steps": [
+        "Collect a swamp toad at the Gnome Stronghold."
+      ],
+      "location": "North-west of the Grand Tree",
+      "wiki": "https://oldschool.runescape.wiki/w/Swamp_toad_(item)"
+    },
+    {
+      "id": "western_easy_09",
+      "tier": "EASY",
+      "text": "Have Brimstail teleport you to the Essence Mine.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 9
+      },
+      "requires": {
+        "quest": "RUNE_MYSTERIES",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Enter Brimstail's cave.",
+        "Have Brimstail teleport you to the Essence mine."
+      ],
+      "location": "Brimstail's cave, Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Brimstail"
+    },
+    {
+      "id": "western_easy_10",
+      "tier": "EASY",
+      "text": "Fletch an Oak Shortbow in the Gnome Stronghold.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 10
+      },
+      "requires": {
+        "skill": "FLETCHING",
+        "level": 20
+      },
+      "items": [
+        {
+          "item": "OAK_SHORTBOW_U"
+        },
+        {
+          "item": "BOW_STRING"
+        }
+      ],
+      "steps": [
+        "Enter the Gnome Stronghold.",
+        "Fletch an oak shortbow in the Gnome Stronghold."
+      ],
+      "location": "Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Oak_Shortbow"
+    },
+    {
+      "id": "western_easy_11",
+      "tier": "EASY",
+      "text": "Kill a Terrorbird in the Terrorbird enclosure.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 11
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill a terrorbird in the terrorbird enclosure."
+      ],
+      "location": "South-west Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Terrorbird"
+    },
+    {
+      "id": "western_medium_01",
+      "tier": "MEDIUM",
+      "text": "Take the agility shortcut from the Grand Tree to Otto's Grotto.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 12
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 37
+          },
+          {
+            "quest": "TREE_GNOME_VILLAGE",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "THE_GRAND_TREE",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "steps": [
+        "Take the agility shortcut from the Grand Tree to Otto's Grotto."
+      ],
+      "location": "Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Rocks_(Tree_Gnome_Stronghold)"
+    },
+    {
+      "id": "western_medium_02",
+      "tier": "MEDIUM",
+      "text": "Travel to the Gnome Stronghold by Spirit Tree.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 13
+      },
+      "requires": {
+        "quest": "TREE_GNOME_VILLAGE",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Travel to the Gnome Stronghold by spirit tree."
+      ],
+      "location": "Any spirit tree",
+      "wiki": "https://oldschool.runescape.wiki/w/Tree_Gnome_Stronghold"
+    },
+    {
+      "id": "western_medium_03",
+      "tier": "MEDIUM",
+      "text": "Trap a Spined Larupia.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 31
+      },
+      "items": [
+        {
+          "item": "TEASING_STICK"
+        },
+        {
+          "item": "KNIFE"
+        },
+        {
+          "item": "LOGS"
+        }
+      ],
+      "steps": [
+        "Place logs over a pit in the Feldip hunter area, and poke a larupia with a teasing stick. Jump over the pits until the larupia falls in and loot it."
+      ],
+      "location": "Feldip Hills hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Spined_Larupia"
+    },
+    {
+      "id": "western_medium_04",
+      "tier": "MEDIUM",
+      "text": "Fish some Bass on Ape Atoll.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 15
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "MONKEY_MADNESS_I",
+            "state": "PARTIAL",
+            "note": "until you can reach Ape Atoll"
+          },
+          {
+            "skill": "FISHING",
+            "level": 46
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BIG_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Travel to Ape Atoll.",
+        "Fish some bass on Ape Atoll."
+      ],
+      "location": "Ape Atoll",
+      "wiki": "https://oldschool.runescape.wiki/w/Raw_bass"
+    },
+    {
+      "id": "western_medium_05",
+      "tier": "MEDIUM",
+      "text": "Chop and burn some teak logs on Ape Atoll.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 16
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "MONKEY_MADNESS_I",
+            "state": "PARTIAL",
+            "note": "until you can reach Ape Atoll"
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 35
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 35
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Travel to Ape Atoll.",
+        "Chop some teak logs on Ape Atoll.",
+        "Burn some teak logs on Ape Atoll."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one. With 50 Woodcutting and Firemaking you can do the mahogany task here too."
+      ],
+      "location": "Ape Atoll",
+      "wiki": "https://oldschool.runescape.wiki/w/teak_logs"
+    },
+    {
+      "id": "western_medium_06",
+      "tier": "MEDIUM",
+      "text": "Complete an intermediate game of Pest Control.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 17
+      },
+      "requires": {
+        "combat": 70
+      },
+      "steps": [
+        "Travel to the Void Knights' Outpost from Port Sarim, or with the Pest Control minigame teleport.",
+        "Finish an intermediate game and earn commendation points."
+      ],
+      "location": "Void Knights' Outpost",
+      "wiki": "https://oldschool.runescape.wiki/w/Pest_Control"
+    },
+    {
+      "id": "western_medium_07",
+      "tier": "MEDIUM",
+      "text": "Travel to the Feldip Hills by Gnome Glider.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 18
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "THE_GRAND_TREE",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "ONE_SMALL_FAVOUR",
+            "state": "PARTIAL",
+            "note": "until the Feldip Hills glider is repaired"
+          }
+        ]
+      },
+      "steps": [
+        "Travel to the Feldip Hills by Gnome Glider."
+      ],
+      "location": "Any gnome glider",
+      "wiki": "https://oldschool.runescape.wiki/w/Feldip_Hills"
+    },
+    {
+      "id": "western_medium_08",
+      "tier": "MEDIUM",
+      "text": "Claim a Chompy bird hat from Rantz after registering at least 125 kills.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 19
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "BIG_CHOMPY_BIRD_HUNTING",
+            "state": "FINISHED"
+          },
+          {
+            "check": "125 chompy bird kills (right-click an ogre bow to see your total)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "OGRE_BELLOWS"
+        },
+        {
+          "item": "OGRE_BOW"
+        },
+        {
+          "item": "OGRE_OR_BRUTAL_ARROWS"
+        }
+      ],
+      "steps": [
+        "Kill 125 chompy birds.",
+        "Talk to Rantz with an ogre bow in your inventory and claim a hat."
+      ],
+      "location": "Rantz, Feldip Hills",
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
+      "unverified": [
+        "Chompy kills aren't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "western_medium_09",
+      "tier": "MEDIUM",
+      "text": "Travel from Eagles' Peak to the Feldip Hills by Eagle.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 20
+      },
+      "requires": {
+        "quest": "EAGLES_PEAK",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        }
+      ],
+      "steps": [
+        "Enter the cave at the top of Eagles' Peak. Fairy ring AKQ is close.",
+        "Use a rope on the jungle eagle."
+      ],
+      "location": "Eagles' Peak",
+      "wiki": "https://oldschool.runescape.wiki/w/Eagles%27_Peak_(mountain)"
+    },
+    {
+      "id": "western_medium_10",
+      "tier": "MEDIUM",
+      "text": "Make a Chocolate Bomb at the Grand Tree.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 21
+      },
+      "requires": {
+        "skill": "COOKING",
+        "level": 42
+      },
+      "items": [
+        {
+          "item": "GNOMEBOWL_MOULD"
+        },
+        {
+          "item": "GIANNE_DOUGH"
+        },
+        {
+          "item": "CHOCOLATE_BAR",
+          "qty": 4
+        },
+        {
+          "item": "EQUA_LEAVES"
+        },
+        {
+          "item": "POT_OF_CREAM",
+          "qty": 2
+        },
+        {
+          "item": "CHOCOLATE_DUST"
+        }
+      ],
+      "steps": [
+        "Buy the ingredients at Grand Tree Groceries.",
+        "Make a chocolate bomb from them in the Grand Tree."
+      ],
+      "location": "Grand Tree, upstairs",
+      "wiki": "https://oldschool.runescape.wiki/w/Chocolate_Bomb"
+    },
+    {
+      "id": "western_medium_11",
+      "tier": "MEDIUM",
+      "text": "Complete a delivery for the Gnome Restaurant.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 22
+      },
+      "requires": {
+        "all": [
+          {
+            "check": "Gnome Restaurant training finished"
+          },
+          {
+            "skill": "COOKING",
+            "level": 29
+          }
+        ]
+      },
+      "steps": [
+        "Finish Aluft Gianne snr.'s training if you haven't.",
+        "Take an order and deliver it."
+      ],
+      "notes": [
+        "The Cooking level depends on the order. It ranges from 29 to 42."
+      ],
+      "location": "Grand Tree, upstairs",
+      "wiki": "https://oldschool.runescape.wiki/w/Gnome_Restaurant",
+      "unverified": [
+        "The training isn't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "western_medium_12",
+      "tier": "MEDIUM",
+      "text": "Turn your small crystal seed into a Crystal saw.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 23
+      },
+      "requires": {
+        "quest": "THE_EYES_OF_GLOUPHRIE",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "CRYSTAL_SAW_SEED"
+        }
+      ],
+      "steps": [
+        "Enter Brimstail's cave.",
+        "Use the crystal saw seed on the singing bowl there."
+      ],
+      "location": "Brimstail's cave, Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Crystal_saw_seed"
+    },
+    {
+      "id": "western_medium_13",
+      "tier": "MEDIUM",
+      "text": "Mine some Gold ore underneath the Grand Tree.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 24
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 40
+          },
+          {
+            "quest": "THE_GRAND_TREE",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Open the trapdoor to enter the underground of the Grand Tree.",
+        "Mine some gold ore underneath the Grand Tree."
+      ],
+      "location": "Under the Grand Tree",
+      "wiki": "https://oldschool.runescape.wiki/w/Gold_ore"
+    },
+    {
+      "id": "western_hard_01",
+      "tier": "HARD",
+      "text": "Kill an Elf with a Crystal bow.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 25
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "RANGED",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "quest": "ROVING_ELVES",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "CRYSTAL_BOW"
+        }
+      ],
+      "steps": [
+        "Kill an elf with a crystal bow."
+      ],
+      "location": "Tirannwn",
+      "wiki": "https://oldschool.runescape.wiki/w/Elf",
+      "unverified": [
+        "RuneLite also lists 56 Agility, which Roving Elves' path needs."
+      ]
+    },
+    {
+      "id": "western_hard_02",
+      "tier": "HARD",
+      "text": "Catch and cook a Monkfish in Piscatoris.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FISHING",
+            "level": 62
+          },
+          {
+            "skill": "COOKING",
+            "level": 62
+          },
+          {
+            "quest": "SWAN_SONG",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Catch a raw monkfish at the Piscatoris Fishing Colony.",
+        "Cook it there. Several are safer, in case you burn one."
+      ],
+      "location": "Piscatoris Fishing Colony",
+      "wiki": "https://oldschool.runescape.wiki/w/Monkfish"
+    },
+    {
+      "id": "western_hard_03",
+      "tier": "HARD",
+      "text": "Complete a Veteran game of Pest Control.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 27
+      },
+      "requires": {
+        "combat": 100
+      },
+      "steps": [
+        "Travel to the Void Knights' Outpost from Port Sarim, or with the Pest Control minigame teleport.",
+        "Finish a veteran game and earn commendation points."
+      ],
+      "location": "Void Knights' Outpost",
+      "wiki": "https://oldschool.runescape.wiki/w/Pest_Control"
+    },
+    {
+      "id": "western_hard_04",
+      "tier": "HARD",
+      "text": "Catch a Dashing Kebbit.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 28
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 69
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 500
+        }
+      ],
+      "steps": [
+        "Take off your gloves and weapon.",
+        "Rent a falcon from Matthias for 500 coins.",
+        "Catch a dashing kebbit."
+      ],
+      "location": "Piscatoris falconry area",
+      "wiki": "https://oldschool.runescape.wiki/w/Dashing_Kebbit"
+    },
+    {
+      "id": "western_hard_05",
+      "tier": "HARD",
+      "text": "Complete a lap of the Ape Atoll agility course.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 29
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "MONKEY_MADNESS_I",
+            "state": "PARTIAL",
+            "note": "until you can reach Ape Atoll"
+          },
+          {
+            "skill": "AGILITY",
+            "level": 48
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "NINJA_GREEGREE"
+        }
+      ],
+      "steps": [
+        "Travel to Ape Atoll.",
+        "Complete a lap of the Ape Atoll Agility Course."
+      ],
+      "location": "Ape Atoll",
+      "wiki": "https://oldschool.runescape.wiki/w/Ape_Atoll_agility_course"
+    },
+    {
+      "id": "western_hard_06",
+      "tier": "HARD",
+      "text": "Chop and burn some Mahogany logs on Ape Atoll.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 30
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "MONKEY_MADNESS_I",
+            "state": "PARTIAL",
+            "note": "until you can reach Ape Atoll"
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 50
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 50
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Travel to Ape Atoll.",
+        "Chop some mahogany logs on Ape Atoll.",
+        "Burn some mahogany logs on Ape Atoll."
+      ],
+      "notes": [
+        "Logs burnt by an infernal axe don't count, and neither do felling axes."
+      ],
+      "location": "Ape Atoll",
+      "wiki": "https://oldschool.runescape.wiki/w/Mahogany_logs"
+    },
+    {
+      "id": "western_hard_07",
+      "tier": "HARD",
+      "text": "Mine some Adamantite ore in Tirannwn.",
+      "done": {
+        "var": "WESTERN_1",
+        "bit": 31
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 70
+          },
+          {
+            "quest": "REGICIDE",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine some adamantite ore in Tirannwn."
+      ],
+      "location": "Isafdar mine or Trahaearn mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Adamantite_ore"
+    },
+    {
+      "id": "western_hard_08",
+      "tier": "HARD",
+      "text": "Check the health of your Palm tree in Lletya.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 0
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FARMING",
+            "level": 68
+          },
+          {
+            "quest": "MOURNINGS_END_PART_I",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "PALM_TREE_SAPLING"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        },
+        {
+          "item": "PAPAYA_FRUIT",
+          "qty": 15,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a palm sapling in the Lletya fruit tree patch.",
+        "Check its health when it has grown."
+      ],
+      "location": "Lletya",
+      "wiki": "https://oldschool.runescape.wiki/w/Palm_tree"
+    },
+    {
+      "id": "western_hard_09",
+      "tier": "HARD",
+      "text": "Claim a Chompy bird hat from Rantz after registering at least 300 kills.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "BIG_CHOMPY_BIRD_HUNTING",
+            "state": "FINISHED"
+          },
+          {
+            "check": "300 chompy bird kills (right-click an ogre bow to see your total)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "OGRE_BELLOWS"
+        },
+        {
+          "item": "OGRE_BOW"
+        },
+        {
+          "item": "OGRE_OR_BRUTAL_ARROWS"
+        }
+      ],
+      "steps": [
+        "Kill 300 chompy birds.",
+        "Talk to Rantz with an ogre bow in your inventory and claim a hat."
+      ],
+      "location": "Rantz, Feldip Hills",
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
+      "unverified": [
+        "Chompy kills aren't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "western_hard_10",
+      "tier": "HARD",
+      "text": "Build an Isafdar painting in your POH Quest hall.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 2
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CONSTRUCTION",
+            "level": 65,
+            "house": true,
+            "saw": true
+          },
+          {
+            "quest": "ROVING_ELVES",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ISAFDAR_PAINTING"
+        },
+        {
+          "item": "MAHOGANY_PLANK",
+          "qty": 3
+        },
+        {
+          "item": "SAW"
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "COINS",
+          "qty": 25000,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Buy an Isafdar painting from Sir Renitee for 2,000 coins.",
+        "Build it in a Quest Hall in your house. A new Quest Hall costs 25,000 coins."
+      ],
+      "location": "Your house",
+      "wiki": "https://oldschool.runescape.wiki/w/Isafdar_(painting)"
+    },
+    {
+      "id": "western_hard_11",
+      "tier": "HARD",
+      "text": "Kill Zulrah.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 3
+      },
+      "requires": {
+        "quest": "REGICIDE",
+        "state": "STARTED"
+      },
+      "steps": [
+        "Kill Zulrah."
+      ],
+      "location": "Zul-Andra",
+      "wiki": "https://oldschool.runescape.wiki/w/Zulrah"
+    },
+    {
+      "id": "western_hard_12",
+      "tier": "HARD",
+      "text": "Teleport to Ape Atoll.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "RECIPE_FOR_DISASTER__KING_AWOWOGEI",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "MAGIC",
+            "level": 64
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "FIRE_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "WATER_RUNES",
+          "qty": 2
+        },
+        {
+          "item": "BANANA"
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Ape Atoll Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Ape_Atoll"
+    },
+    {
+      "id": "western_hard_13",
+      "tier": "HARD",
+      "text": "Pickpocket a Gnome.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 5
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 75
+      },
+      "steps": [
+        "Pickpocket a gnome."
+      ],
+      "location": "Tree Gnome Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Gnome"
+    },
+    {
+      "id": "western_elite_01",
+      "tier": "ELITE",
+      "text": "Fletch a Magic Longbow in Tirannwn.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 6
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FLETCHING",
+            "level": 85
+          },
+          {
+            "quest": "REGICIDE",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MAGIC_LONGBOW_U"
+        },
+        {
+          "item": "BOW_STRING"
+        }
+      ],
+      "steps": [
+        "Go anywhere in Tirannwn.",
+        "String the magic longbow."
+      ],
+      "location": "Isafdar, Lletya or Prifddinas",
+      "wiki": "https://oldschool.runescape.wiki/w/Magic_Longbow",
+      "unverified": [
+        "RuneLite lists Mourning's End Part I. The wiki only asks for Regicide to be started."
+      ]
+    },
+    {
+      "id": "western_elite_02",
+      "tier": "ELITE",
+      "text": "Kill the Thermonuclear Smoke Devil.",
+      "journalText": "Kill the Thermonuclear Smoke devil (Does not require task).",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 7
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 93,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "MOUTH_PROTECTION"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Smoke Devil Dungeon.",
+        "Enter the boss area of the Thermonuclear smoke devil.",
+        "Defeat the Thermonuclear smoke devil. You are allowed one kill off-task for the diary."
+      ],
+      "notes": [
+        "The first kill doesn't need a Slayer task. Stay in the room until its death animation ends."
+      ],
+      "location": "Smoke Devil Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Thermonuclear_Smoke_Devil"
+    },
+    {
+      "id": "western_elite_03",
+      "tier": "ELITE",
+      "text": "Have Prissy Scilla protect your Magic tree.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 8
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 75
+      },
+      "items": [
+        {
+          "item": "MAGIC_SAPLING"
+        },
+        {
+          "item": "COCONUTS",
+          "qty": 25
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a magic sapling in the patch next to Prissy Scilla.",
+        "Pay her 25 coconuts to protect it."
+      ],
+      "location": "Tree patch next to Prissy Scilla",
+      "wiki": "https://oldschool.runescape.wiki/w/Prissy_Scilla"
+    },
+    {
+      "id": "western_elite_04",
+      "tier": "ELITE",
+      "text": "Use the Elven overpass advanced cliffside shortcut.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 9
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 85
+          },
+          {
+            "quest": "UNDERGROUND_PASS",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "steps": [
+        "Use the advanced elven overpass cliffside shortcut."
+      ],
+      "location": "Elven overpass, Tirannwn",
+      "wiki": "https://oldschool.runescape.wiki/w/Rocks_(Tirannwn)"
+    },
+    {
+      "id": "western_elite_05",
+      "tier": "ELITE",
+      "text": "Equip any complete void set.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 12
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "PRAYER",
+            "level": 22,
+            "boostable": false
+          },
+          {
+            "skill": "ATTACK",
+            "level": 42,
+            "boostable": false
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 42,
+            "boostable": false
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 42,
+            "boostable": false
+          },
+          {
+            "skill": "HITPOINTS",
+            "level": 42,
+            "boostable": false
+          },
+          {
+            "skill": "RANGED",
+            "level": 42,
+            "boostable": false
+          },
+          {
+            "skill": "MAGIC",
+            "level": 42,
+            "boostable": false
+          },
+          {
+            "combat": 40
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_VOID_KNIGHT_HELM"
+        },
+        {
+          "item": "VOID_KNIGHT_TOP"
+        },
+        {
+          "item": "VOID_KNIGHT_ROBE"
+        },
+        {
+          "item": "VOID_KNIGHT_GLOVES"
+        }
+      ],
+      "steps": [
+        "Earn a void helm, top, robe and gloves from Pest Control.",
+        "Wear all four together."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Void_Knight_equipment",
+      "unverified": [
+        "Quest Helper says 22 Prayer can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 42 Attack can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 42 Strength can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 42 Defence can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 42 Hitpoints can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 42 Ranged can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 42 Magic can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "western_elite_06",
+      "tier": "ELITE",
+      "text": "Claim a Chompy bird hat from Rantz after registering at least 1,000 kills.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 13
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "BIG_CHOMPY_BIRD_HUNTING",
+            "state": "FINISHED"
+          },
+          {
+            "check": "1,000 chompy bird kills (right-click an ogre bow to see your total)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "OGRE_BELLOWS"
+        },
+        {
+          "item": "OGRE_BOW"
+        },
+        {
+          "item": "OGRE_OR_BRUTAL_ARROWS"
+        }
+      ],
+      "steps": [
+        "Kill 1,000 chompy birds.",
+        "Talk to Rantz with an ogre bow in your inventory and claim a hat."
+      ],
+      "location": "Rantz, Feldip Hills",
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
+      "unverified": [
+        "Chompy kills aren't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "western_elite_07",
+      "tier": "ELITE",
+      "text": "Pickpocket an Elf.",
+      "done": {
+        "var": "WESTERN_2",
+        "bit": 14
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 85
+          },
+          {
+            "quest": "MOURNINGS_END_PART_I",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "steps": [
+        "Pickpocket an elf."
+      ],
+      "location": "Lletya or Prifddinas",
+      "wiki": "https://oldschool.runescape.wiki/w/Elf_(thieving)"
+    }
+  ]
+}

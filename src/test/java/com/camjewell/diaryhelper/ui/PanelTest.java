@@ -1,0 +1,192 @@
+package com.camjewell.diaryhelper.ui;
+
+import com.camjewell.diaryhelper.Fixtures;
+import com.camjewell.diaryhelper.data.DiaryRegion;
+import com.camjewell.diaryhelper.data.Tier;
+import com.camjewell.diaryhelper.logic.Boost;
+import com.camjewell.diaryhelper.logic.BoostPool;
+import com.camjewell.diaryhelper.logic.DiaryView;
+import com.camjewell.diaryhelper.logic.TaskQuery;
+import java.awt.Component;
+import java.awt.Container;
+import java.awt.Graphics2D;
+import java.awt.image.BufferedImage;
+import java.io.File;
+import java.io.IOException;
+import java.io.UncheckedIOException;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.stream.Collectors;
+import javax.imageio.ImageIO;
+import javax.swing.JPanel;
+import javax.swing.SwingUtilities;
+import net.runelite.api.QuestState;
+import net.runelite.api.Skill;
+import net.runelite.client.ui.PluginPanel;
+import net.runelite.client.ui.laf.RuneLiteLAF;
+import net.runelite.http.api.RuneLiteAPI;
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertTrue;
+import org.junit.Test;
+
+/**
+ * Draws every view off screen with all tasks. The pictures end up in build/panel.
+ */
+public class PanelTest
+{
+	private static final List<DiaryRegion> REGIONS = Fixtures.bundled();
+
+	private final Map<String, String> saved = new HashMap<>();
+
+	private static DiaryView view()
+	{
+		Set<String> done = REGIONS.stream().flatMap(region -> region.getTasks().stream())
+			.filter(task -> task.getTier() == Tier.EASY).map(task -> task.getId()).collect(Collectors.toSet());
+		return Fixtures.view(Fixtures.account(60, QuestState.IN_PROGRESS), new BoostPool(List.of(Boost.values())), done,
+			REGIONS);
+	}
+
+	private PanelState state()
+	{
+		return new PanelState(saved::get, saved::put, RuneLiteAPI.GSON);
+	}
+
+	private void draw(String name, PanelState state, DiaryView view) throws Exception
+	{
+		SwingUtilities.invokeAndWait(() ->
+		{
+			RuneLiteLAF.setup();
+			DiaryHelperPanel panel = new DiaryHelperPanel(state);
+			panel.show(view);
+			long start = System.nanoTime();
+			panel.onActivate();
+			long millis = (System.nanoTime() - start) / 1_000_000;
+			int height = Math.max(1, panel.getPreferredSize().height);
+			panel.setSize(PluginPanel.PANEL_WIDTH, height);
+			layout(panel);
+			System.out.println(name + ": " + millis + " ms, " + height + " px");
+			checkWidths(name, panel);
+
+			BufferedImage image = new BufferedImage(PluginPanel.PANEL_WIDTH, Math.min(height, 3000),
+				BufferedImage.TYPE_INT_RGB);
+			Graphics2D graphics = image.createGraphics();
+			panel.printAll(graphics);
+			graphics.dispose();
+			File folder = new File("build/panel");
+			folder.mkdirs();
+			try
+			{
+				ImageIO.write(image, "png", new File(folder, name + ".png"));
+			}
+			catch (IOException e)
+			{
+				throw new UncheckedIOException(e);
+			}
+			panel.close();
+		});
+	}
+
+	private static void layout(Component component)
+	{
+		component.doLayout();
+		if (component instanceof Container)
+		{
+			for (Component child : ((Container) component).getComponents())
+			{
+				layout(child);
+			}
+		}
+	}
+
+	private static void checkWidths(String name, Container container)
+	{
+		for (Component child : container.getComponents())
+		{
+			if (!child.isVisible())
+			{
+				continue;
+			}
+			assertTrue(name + ": " + child, child.getX() >= 0 && child.getX() + child.getWidth() <= container.getWidth());
+			if (child instanceof JPanel)
+			{
+				checkWidths(name, (Container) child);
+			}
+		}
+	}
+
+	@Test
+	public void overview() throws Exception
+	{
+		draw("overview", state(), view());
+	}
+
+	@Test
+	public void loggedOutAndNotSynced() throws Exception
+	{
+		DiaryView view = DiaryView.create(REGIONS, null, Map.of(), BoostPool.none(), false);
+		draw("not-synced", state(), view);
+		PanelState state = state();
+		state.setTab(PanelState.Tab.SKILLS);
+		draw("skills-not-synced", state, view);
+		state.setTab(PanelState.Tab.TASKS);
+		draw("tasks-not-synced", state, view);
+	}
+
+	@Test
+	public void everyRegionFullyExpanded() throws Exception
+	{
+		for (DiaryRegion region : REGIONS)
+		{
+			saved.clear();
+			PanelState state = state();
+			state.setRegionId(region.getId());
+			for (Tier tier : Tier.values())
+			{
+				state.toggle(region.getId() + ":" + tier.name());
+				state.toggle(region.getId() + ":" + tier.name() + ":SUMMARY");
+			}
+			region.getTasks().forEach(task -> state.toggle(task.getId()));
+			draw("region-" + region.getId(), state, view());
+		}
+	}
+
+	@Test
+	public void tasksWithFilters() throws Exception
+	{
+		PanelState state = state();
+		state.setTab(PanelState.Tab.TASKS);
+		state.toggle("TASKS:FILTERS");
+		draw("tasks", state, view());
+	}
+
+	@Test
+	public void skills() throws Exception
+	{
+		PanelState state = state();
+		state.setTab(PanelState.Tab.SKILLS);
+		draw("skills", state, view());
+	}
+
+	@Test
+	public void remembersEverything()
+	{
+		PanelState state = state();
+		state.setTab(PanelState.Tab.TASKS);
+		state.setRegionId("varrock");
+		state.toggle("varrock:EASY");
+		TaskQuery query = state.getQuery();
+		query.setSkill(Skill.MAGIC);
+		query.setHideCompleted(false);
+		state.saveQuery();
+
+		PanelState loaded = state();
+		assertEquals(PanelState.Tab.TASKS, loaded.getTab());
+		assertEquals("varrock", loaded.getRegionId());
+		assertTrue(loaded.isExpanded("varrock:EASY"));
+		assertEquals(query, loaded.getQuery());
+		saved.put("panelQuery", "{not json");
+		assertEquals(new TaskQuery(), state().getQuery());
+	}
+}

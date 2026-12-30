@@ -1,0 +1,1189 @@
+{
+  "region": "FREMENNIK",
+  "name": "Fremennik",
+  "journalTitle": "Fremennik Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Fremennik_Diary",
+  "tasks": [
+    {
+      "id": "fremennik_easy_01",
+      "tier": "EASY",
+      "text": "Catch a Cerulean twitch.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 11
+      },
+      "items": [
+        {
+          "item": "BIRD_SNARE"
+        }
+      ],
+      "steps": [
+        "Catch a Cerulean Twitch in the Rellekka Hunter area."
+      ],
+      "location": "Rellekka hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Cerulean_twitch"
+    },
+    {
+      "id": "fremennik_easy_02",
+      "tier": "EASY",
+      "text": "Change your boots at Yrsa's Shoe Store.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 2
+      },
+      "requires": {
+        "quest": "THE_FREMENNIK_TRIALS",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 500,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Talk to Yrsa in Rellekka and buy a makeover for 500 coins, or just browse her clothing store."
+      ],
+      "location": "Rellekka",
+      "wiki": "https://oldschool.runescape.wiki/w/Yrsa",
+      "unverified": [
+        "The separate shoe store was removed in an update. The wiki says either option still completes the task."
+      ]
+    },
+    {
+      "id": "fremennik_easy_03",
+      "tier": "EASY",
+      "text": "Kill 5 Rock crabs.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 3
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill 5 Rock crabs."
+      ],
+      "notes": [
+        "Giant rock crabs and rock lobsters don't count."
+      ],
+      "location": "Rellekka coast",
+      "wiki": "https://oldschool.runescape.wiki/w/Rock_crab"
+    },
+    {
+      "id": "fremennik_easy_04",
+      "tier": "EASY",
+      "text": "Craft a tiara from scratch in Rellekka.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CRAFTING",
+            "level": 23
+          },
+          {
+            "skill": "MINING",
+            "level": 20
+          },
+          {
+            "skill": "SMITHING",
+            "level": 20
+          },
+          {
+            "quest": "THE_FREMENNIK_TRIALS",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "TIARA_MOULD"
+        }
+      ],
+      "steps": [
+        "Mine silver in the Rellekka mine.",
+        "Smelt it into a bar at the furnace in the westernmost building.",
+        "Make a tiara at the same furnace."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Rellekka",
+      "wiki": "https://oldschool.runescape.wiki/w/tiara"
+    },
+    {
+      "id": "fremennik_easy_05",
+      "tier": "EASY",
+      "text": "Browse the Stonemasons shop.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 5
+      },
+      "requires": {
+        "quest": "THE_GIANT_DWARF",
+        "state": "STARTED"
+      },
+      "steps": [
+        "Travel to Keldagrim through the tunnel near Rellekka, or by minecart from the Grand Exchange.",
+        "Trade with the stonemason in western Keldagrim."
+      ],
+      "location": "Western Keldagrim",
+      "wiki": "https://oldschool.runescape.wiki/w/Stonemason"
+    },
+    {
+      "id": "fremennik_easy_06",
+      "tier": "EASY",
+      "text": "Collect 5 Snape grass on Waterbirth Island.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 6
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 1000,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Take the boat to Waterbirth Island with Jarvald in Rellekka, or use a Waterbirth teleport tablet.",
+        "Pick up five snape grass. You can drop and pick up the same one."
+      ],
+      "notes": [
+        "The boat costs 1,000 coins until you have finished The Fremennik Trials."
+      ],
+      "location": "Waterbirth Island",
+      "wiki": "https://oldschool.runescape.wiki/w/Snape_grass"
+    },
+    {
+      "id": "fremennik_easy_07",
+      "tier": "EASY",
+      "text": "Steal from the Keldagrim crafting or baker's stall.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 5
+          },
+          {
+            "quest": "THE_GIANT_DWARF",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "steps": [
+        "Travel to Keldagrim through the tunnel near Rellekka, or by minecart from the Grand Exchange.",
+        "Steal from the baker's or crafting stall."
+      ],
+      "location": "Keldagrim, east of the palace",
+      "wiki": "https://oldschool.runescape.wiki/w/Keldagrim"
+    },
+    {
+      "id": "fremennik_easy_08",
+      "tier": "EASY",
+      "text": "Fill a bucket with water at the Rellekka well.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 8
+      },
+      "items": [
+        {
+          "item": "BUCKET"
+        }
+      ],
+      "steps": [
+        "Fill a bucket at the Rellekka well."
+      ],
+      "location": "Rellekka",
+      "wiki": "https://oldschool.runescape.wiki/w/bucket"
+    },
+    {
+      "id": "fremennik_easy_09",
+      "tier": "EASY",
+      "text": "Enter the Troll Stronghold.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 9
+      },
+      "requires": {
+        "any": [
+          {
+            "quest": "TROLL_STRONGHOLD",
+            "state": "PARTIAL",
+            "note": "far enough to enter the stronghold"
+          },
+          {
+            "check": "Easy Combat Achievements finished, for Ghommal's hilt 1"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "CLIMBING_BOOTS",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Troll Stronghold."
+      ],
+      "location": "Troll Stronghold",
+      "wiki": "https://oldschool.runescape.wiki/w/Troll_Stronghold_(location)",
+      "unverified": [
+        "RuneLite lists Death Plateau instead of Troll Stronghold."
+      ]
+    },
+    {
+      "id": "fremennik_easy_10",
+      "tier": "EASY",
+      "text": "Chop and burn some oak logs in the Fremennik Province.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 10
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 15
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 15
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Chop an oak near the Rellekka house portal.",
+        "Burn the logs there."
+      ],
+      "location": "Fremennik Province",
+      "wiki": "https://oldschool.runescape.wiki/w/oak_logs"
+    },
+    {
+      "id": "fremennik_medium_01",
+      "tier": "MEDIUM",
+      "text": "Slay a Brine rat.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 11
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SLAYER",
+            "level": 47
+          },
+          {
+            "quest": "OLAFS_QUEST",
+            "state": "PARTIAL"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SPADE"
+        }
+      ],
+      "steps": [
+        "Use a spade to enter the Brine Rat Cavern.",
+        "Kill a brine rat then roll the boulder and exit the cave."
+      ],
+      "location": "Brine Rat Cavern",
+      "wiki": "https://oldschool.runescape.wiki/w/Brine_rat"
+    },
+    {
+      "id": "fremennik_medium_02",
+      "tier": "MEDIUM",
+      "text": "Travel to the Snowy Hunter Area via Eagle.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 12
+      },
+      "requires": {
+        "quest": "EAGLES_PEAK",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        }
+      ],
+      "steps": [
+        "Enter the cave at the top of Eagles' Peak. Fairy ring AKQ is close.",
+        "Use a rope on the polar eagle."
+      ],
+      "location": "Eagles' Peak",
+      "wiki": "https://oldschool.runescape.wiki/w/Snowy_Hunter_Area"
+    },
+    {
+      "id": "fremennik_medium_03",
+      "tier": "MEDIUM",
+      "text": "Mine some coal in Rellekka.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 13
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 30
+          },
+          {
+            "quest": "THE_FREMENNIK_TRIALS",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Mine some coal."
+      ],
+      "location": "Rellekka mine",
+      "wiki": "https://oldschool.runescape.wiki/w/coal"
+    },
+    {
+      "id": "fremennik_medium_04",
+      "tier": "MEDIUM",
+      "text": "Steal from the Rellekka Fish stalls.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 14
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 42
+          },
+          {
+            "quest": "THE_FREMENNIK_TRIALS",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "steps": [
+        "Steal from the Rellekka fish stall."
+      ],
+      "location": "Rellekka",
+      "wiki": "https://oldschool.runescape.wiki/w/Rellekka"
+    },
+    {
+      "id": "fremennik_medium_05",
+      "tier": "MEDIUM",
+      "text": "Travel to Miscellania by Fairy ring.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 15
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "FAIRYTALE_II__CURE_A_QUEEN",
+            "state": "STARTED"
+          },
+          {
+            "quest": "THE_FREMENNIK_TRIALS",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "DRAMEN_OR_LUNAR_STAFF"
+        }
+      ],
+      "steps": [
+        "Take a fairy ring to CIP."
+      ],
+      "notes": [
+        "You don't need the staff after the Lumbridge & Draynor elite diary."
+      ],
+      "location": "Miscellania, fairy ring CIP",
+      "wiki": "https://oldschool.runescape.wiki/w/Miscellania"
+    },
+    {
+      "id": "fremennik_medium_06",
+      "tier": "MEDIUM",
+      "text": "Catch a Snowy knight.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 17
+      },
+      "requires": {
+        "any": [
+          {
+            "skill": "HUNTER",
+            "level": 45
+          },
+          {
+            "all": [
+              {
+                "skill": "HUNTER",
+                "level": 35
+              },
+              {
+                "gear": [
+                  "BUTTERFLY_NET"
+                ],
+                "count": 1,
+                "label": "butterfly net"
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BUTTERFLY_NET",
+          "optional": true
+        },
+        {
+          "item": "BUTTERFLY_JAR",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Find a snowy knight butterfly in the Rellekka hunter area.",
+        "Catch it with a net, or with your bare hands at 45 Hunter."
+      ],
+      "location": "Rellekka hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Snowy_knight",
+      "unverified": [
+        "RuneLite lists only 35 Hunter. The wiki says 45 without a net."
+      ]
+    },
+    {
+      "id": "fremennik_medium_07",
+      "tier": "MEDIUM",
+      "text": "Pick up your Pet Rock from your POH Menagerie.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 18
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "THE_FREMENNIK_TRIALS",
+            "state": "PARTIAL",
+            "note": "until you can get a pet rock"
+          },
+          {
+            "skill": "CONSTRUCTION",
+            "level": 37,
+            "house": true
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "PET_ROCK"
+        },
+        {
+          "item": "COINS",
+          "qty": 30000,
+          "optional": true
+        },
+        {
+          "item": "OAK_PLANKS",
+          "qty": 4,
+          "optional": true
+        },
+        {
+          "item": "SAW",
+          "optional": true
+        },
+        {
+          "item": "HAMMER",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Build a menagerie with a pet house if you don't have one.",
+        "Leave building mode and use the pet rock on the pet house.",
+        "Pick the pet rock up off the ground."
+      ],
+      "location": "Your house",
+      "wiki": "https://oldschool.runescape.wiki/w/Pet_Rock"
+    },
+    {
+      "id": "fremennik_medium_08",
+      "tier": "MEDIUM",
+      "text": "Visit the Lighthouse from Waterbirth island.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 19
+      },
+      "requires": {
+        "quest": "HORROR_FROM_THE_DEEP",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "PET_ROCK"
+        },
+        {
+          "item": "RUNE_THROWNAXE"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        },
+        {
+          "item": "PRAYER_POTIONS",
+          "optional": true
+        },
+        {
+          "item": "STAMINA_POTIONS",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Travel to Waterbirth Island and enter the dungeon.",
+        "Get past the two-player door and the door-supports with a pet rock and a rune thrownaxe special attack, another player, or the 85 Agility shortcut.",
+        "Work your way down to the fifth sublevel.",
+        "Leave through the exit to the Lighthouse."
+      ],
+      "notes": [
+        "43 Prayer for protection prayers is recommended."
+      ],
+      "location": "Waterbirth Island Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Lighthouse",
+      "unverified": [
+        "RuneLite also lists The Fremennik Trials."
+      ]
+    },
+    {
+      "id": "fremennik_medium_09",
+      "tier": "MEDIUM",
+      "text": "Mine some gold at the Arzinian mine.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 20
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "BETWEEN_A_ROCK",
+            "state": "PARTIAL",
+            "note": "until you can enter the mine"
+          },
+          {
+            "skill": "MINING",
+            "level": 40
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 30
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "GOLD_HELMET"
+        },
+        {
+          "item": "COINS",
+          "qty": 2,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Travel to Keldagrim and take the ferry across the river.",
+        "Wear the gold helmet and talk to Dondakan to enter the mine.",
+        "Mine some gold. Take the helmet off to leave."
+      ],
+      "notes": [
+        "You normally complete this during Between a Rock..."
+      ],
+      "location": "Arzinian Mine, Keldagrim",
+      "wiki": "https://oldschool.runescape.wiki/w/gold",
+      "unverified": [
+        "Only the wiki lists 30 Defence."
+      ]
+    },
+    {
+      "id": "fremennik_hard_01",
+      "tier": "HARD",
+      "text": "Teleport to Trollheim.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 21
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 61
+          },
+          {
+            "quest": "EADGARS_RUSE",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FIRE_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Trollheim Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Trollheim"
+    },
+    {
+      "id": "fremennik_hard_02",
+      "tier": "HARD",
+      "text": "Catch a Sabre-toothed Kyatt.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 23
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 55
+      },
+      "items": [
+        {
+          "item": "TEASING_STICK"
+        },
+        {
+          "item": "LOGS"
+        },
+        {
+          "item": "KNIFE"
+        }
+      ],
+      "steps": [
+        "Place logs over a pit in the hunter area, and poke a kyatt with a teasing stick. Jump over the pits until the kyatt falls in and loot it."
+      ],
+      "location": "Rellekka hunter area",
+      "wiki": "https://oldschool.runescape.wiki/w/Sabre-toothed_Kyatt"
+    },
+    {
+      "id": "fremennik_hard_03",
+      "tier": "HARD",
+      "text": "Mix a super defence potion in the Fremennik Province.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 24
+      },
+      "requires": {
+        "skill": "HERBLORE",
+        "level": 66
+      },
+      "items": [
+        {
+          "item": "CADANTINE_POTION_UNF"
+        },
+        {
+          "item": "WHITE_BERRIES"
+        }
+      ],
+      "steps": [
+        "Stand in or right next to Rellekka.",
+        "Mix the white berries into the unfinished cadantine potion."
+      ],
+      "location": "Rellekka",
+      "wiki": "https://oldschool.runescape.wiki/w/Super_defence"
+    },
+    {
+      "id": "fremennik_hard_04",
+      "tier": "HARD",
+      "text": "Steal from the Keldagrim Gem Stall.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 25
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "THIEVING",
+            "level": 75
+          },
+          {
+            "quest": "THE_GIANT_DWARF",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "steps": [
+        "Travel to Keldagrim through the tunnel near Rellekka, or by minecart from the Grand Exchange.",
+        "Steal from the gem stall."
+      ],
+      "location": "Keldagrim",
+      "wiki": "https://oldschool.runescape.wiki/w/Green_Gemstone_Gems"
+    },
+    {
+      "id": "fremennik_hard_05",
+      "tier": "HARD",
+      "text": "Craft a Neitiznot shield on Neitiznot.",
+      "journalText": "Craft a Fremennik shield on Neitiznot.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 56
+          },
+          {
+            "quest": "THE_FREMENNIK_ISLES",
+            "state": "PARTIAL"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ARCTIC_PINE_LOGS",
+          "qty": 2
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "ROPE"
+        },
+        {
+          "item": "BRONZE_NAILS"
+        }
+      ],
+      "steps": [
+        "Travel to Neitiznot with Maria Gunnars in Rellekka.",
+        "Make the shield at the woodcutting stump."
+      ],
+      "location": "Neitiznot",
+      "wiki": "https://oldschool.runescape.wiki/w/Neitiznot_shield"
+    },
+    {
+      "id": "fremennik_hard_06",
+      "tier": "HARD",
+      "text": "Mine 5 Adamantite ores on Jatizso.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 27
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 70
+          },
+          {
+            "quest": "THE_FREMENNIK_ISLES",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Speak with Mord Gunnars to go to Jatizso.",
+        "Go down the staircase.",
+        "Mine 5 Adamantite ores."
+      ],
+      "location": "Jatizso",
+      "wiki": "https://oldschool.runescape.wiki/w/Adamantite_ore"
+    },
+    {
+      "id": "fremennik_hard_07",
+      "tier": "HARD",
+      "text": "Obtain 100% support from your kingdom subjects.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 28
+      },
+      "requires": {
+        "quest": "THRONE_OF_MISCELLANIA",
+        "state": "PARTIAL",
+        "note": "until you rule the kingdom"
+      },
+      "items": [
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Travel to Miscellania.",
+        "Do jobs for your subjects, such as raking the herb and flax patches, until your approval is 100%."
+      ],
+      "location": "Miscellania",
+      "wiki": "https://oldschool.runescape.wiki/w/Managing_Miscellania"
+    },
+    {
+      "id": "fremennik_hard_08",
+      "tier": "HARD",
+      "text": "Teleport to Waterbirth Island.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 29
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 72
+          },
+          {
+            "quest": "LUNAR_DIPLOMACY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "WATER_RUNES"
+        },
+        {
+          "item": "ASTRAL_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "LAW_RUNE"
+        }
+      ],
+      "steps": [
+        "Switch to the Lunar spellbook.",
+        "Cast Waterbirth Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Waterbirth_Island"
+    },
+    {
+      "id": "fremennik_hard_09",
+      "tier": "HARD",
+      "text": "Obtain the Blast Furnace Foreman's permission to use the Blast Furnace for free.",
+      "journalText": "Obtain the Blast Furnace Foreman's permission to use the Blast Furnace for free.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 30
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "THE_GIANT_DWARF",
+            "state": "STARTED"
+          },
+          {
+            "skill": "SMITHING",
+            "level": 60,
+            "boostable": false
+          }
+        ]
+      },
+      "steps": [
+        "Travel to the Blast Furnace in Keldagrim.",
+        "Talk to the foreman, ask to use the furnace, and tell him you have level 60."
+      ],
+      "notes": [
+        "If you pick the wrong options he may charge you instead."
+      ],
+      "location": "Blast Furnace, Keldagrim",
+      "wiki": "https://oldschool.runescape.wiki/w/Blast_Furnace_Foreman"
+    },
+    {
+      "id": "fremennik_elite_01",
+      "tier": "ELITE",
+      "text": "Kill each of the Dagannoth Kings.",
+      "done": {
+        "var": "FREMENNIK_1",
+        "bit": 31
+      },
+      "items": [
+        {
+          "item": "PET_ROCK"
+        },
+        {
+          "item": "RUNE_THROWNAXE"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        },
+        {
+          "item": "PRAYER_POTIONS",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Travel to Waterbirth Island and enter the dungeon.",
+        "Get past the two-player door and the door-supports with a pet rock and a rune thrownaxe special attack, another player, or the 85 Agility shortcut.",
+        "Work your way down to the kings' lair.",
+        "Kill Dagannoth Rex, Prime and Supreme."
+      ],
+      "notes": [
+        "Making progress on another task in between resets this one."
+      ],
+      "location": "Waterbirth Island Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Dagannoth_Kings"
+    },
+    {
+      "id": "fremennik_elite_02",
+      "tier": "ELITE",
+      "text": "Craft 56 astral runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "FREMENNIK_2",
+        "bit": 0
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 82
+          },
+          {
+            "quest": "LUNAR_DIPLOMACY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE",
+          "qty": 28
+        }
+      ],
+      "steps": [
+        "Travel to Lunar Isle with a full inventory of essence.",
+        "Craft all the astral runes at the altar with one click."
+      ],
+      "notes": [
+        "Extracts don't count. Raiments of the Eye let you bring less essence."
+      ],
+      "location": "Astral Altar, Lunar Isle",
+      "wiki": "https://oldschool.runescape.wiki/w/astral_rune"
+    },
+    {
+      "id": "fremennik_elite_03",
+      "tier": "ELITE",
+      "text": "Create a dragonstone amulet in the Neitiznot furnace.",
+      "done": {
+        "var": "FREMENNIK_2",
+        "bit": 1
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CRAFTING",
+            "level": 80
+          },
+          {
+            "quest": "THE_FREMENNIK_ISLES",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "CUT_DRAGONSTONE"
+        },
+        {
+          "item": "GOLD_BAR"
+        },
+        {
+          "item": "AMULET_MOULD"
+        }
+      ],
+      "steps": [
+        "Speak with Maria Gunnars to travel to Neitiznot.",
+        "Smelt a dragonstone amulet on the clay forge."
+      ],
+      "notes": [
+        "You don't need to string it."
+      ],
+      "location": "Neitiznot",
+      "wiki": "https://oldschool.runescape.wiki/w/dragonstone_amulet"
+    },
+    {
+      "id": "fremennik_elite_04",
+      "tier": "ELITE",
+      "text": "Complete a lap of the Rellekka agility course.",
+      "done": {
+        "var": "FREMENNIK_2",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 80
+      },
+      "steps": [
+        "Complete a lap of the Rellekka Rooftop course."
+      ],
+      "location": "Rellekka rooftop course",
+      "wiki": "https://oldschool.runescape.wiki/w/Rellekka_Rooftop_Course"
+    },
+    {
+      "id": "fremennik_elite_05",
+      "tier": "ELITE",
+      "text": "Kill the generals of Armadyl, Bandos, Saradomin and Zamorak in the God Wars Dungeon.",
+      "done": {
+        "var": "FREMENNIK_2",
+        "bit": 3
+      },
+      "requires": {
+        "all": [
+          {
+            "any": [
+              {
+                "quest": "TROLL_STRONGHOLD",
+                "state": "PARTIAL",
+                "note": "far enough to reach the God Wars Dungeon"
+              },
+              {
+                "check": "Easy Combat Achievements finished, for Ghommal's hilt 1"
+              }
+            ]
+          },
+          {
+            "skill": "AGILITY",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "skill": "HITPOINTS",
+            "level": 70
+          },
+          {
+            "skill": "RANGED",
+            "level": 70,
+            "boostable": false
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ROPE",
+          "qty": 2,
+          "optional": true
+        },
+        {
+          "item": "CLIMBING_BOOTS",
+          "optional": true
+        },
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "MITH_GRAPPLE"
+        },
+        {
+          "item": "ANY_CROSSBOW"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the God Wars Dungeon. Bring a rope the first time.",
+        "Get enough kills to enter each general's room.",
+        "Kill Kree'arra, General Graardor, Commander Zilyana and K'ril Tsutsaroth."
+      ],
+      "notes": [
+        "The bodyguards don't have to die."
+      ],
+      "location": "God Wars Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Kree%27arra"
+    },
+    {
+      "id": "fremennik_elite_06",
+      "tier": "ELITE",
+      "text": "Slay a Spiritual mage within the Godwars Dungeon.",
+      "done": {
+        "var": "FREMENNIK_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "any": [
+              {
+                "quest": "TROLL_STRONGHOLD",
+                "state": "PARTIAL",
+                "note": "far enough to reach the God Wars Dungeon"
+              },
+              {
+                "check": "Easy Combat Achievements finished, for Ghommal's hilt 1"
+              }
+            ]
+          },
+          {
+            "skill": "SLAYER",
+            "level": 83
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ROPE",
+          "optional": true
+        },
+        {
+          "item": "CLIMBING_BOOTS",
+          "optional": true
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Go down the hole. Bring a rope if this is your first time entering.",
+        "Kill a spiritual mage."
+      ],
+      "location": "God Wars Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Spiritual_mage"
+    }
+  ]
+}

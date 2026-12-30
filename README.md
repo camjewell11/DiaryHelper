@@ -1,0 +1,42 @@
+# Diary Helper
+
+A RuneLite plugin that shows which achievement diary tasks your account can do right now, and what is
+stopping you from doing the rest. It covers all 492 tasks in the 12 diaries.
+
+## The panel
+
+- **Diaries**: progress for every region and tier. Click a region for its tasks, and a task for its
+  requirements, items, steps and wiki link.
+- **Tasks**: search every task by text, region, skill, quest or item, then filter and sort.
+- **Skills**: the next levels that open tasks need, and how many tasks each level makes possible.
+
+| Status | Meaning |
+| --- | --- |
+| Completed | The game says the task is done. |
+| Can do now | Your real levels, quests and unlocks are enough. |
+| Can do with a boost | A boost you selected in the plugin's settings closes the gap. |
+| Missing requirements | Something is missing; the task lists what. |
+| Needs checking | The game doesn't tell the plugin enough, such as how far you are in a quest. |
+
+Items never change a status. They are listed with where they were last seen: worn, in your inventory, or
+in your bank the last time you opened it.
+
+## Settings
+
+**Available boosts** is empty by default, so choose the boosts you have. Boosts of the same skill don't
+add up, except the crystal saw. Spicy stews are random, so they are only shown as a possibility.
+
+## Syncing
+
+Progress syncs when you log in and as you complete tasks, and is saved per account. The plugin sends
+nothing anywhere.
+
+## Credits
+
+- Task requirements and steps are adapted from [Quest Helper](https://github.com/Zoinkwiz/quest-helper)
+  (BSD 2-Clause, see [LICENSE-quest-helper](LICENSE-quest-helper)) and checked against
+  [RuneLite](https://github.com/runelite/runelite)'s Diary Requirements plugin (BSD 2-Clause).
+- Facts are checked against the [Old School RuneScape Wiki](https://oldschool.runescape.wiki)
+  (CC BY-NC-SA 3.0).
+
+Diary Helper itself is under the [BSD 2-Clause License](LICENSE).

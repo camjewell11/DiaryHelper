@@ -1,0 +1,1264 @@
+{
+  "region": "FALADOR",
+  "name": "Falador",
+  "journalTitle": "Falador Area Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Falador_Diary",
+  "tasks": [
+    {
+      "id": "falador_easy_01",
+      "tier": "EASY",
+      "text": "Find out what your family crest is from Sir Renitee",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 0
+      },
+      "requires": {
+        "skill": "CONSTRUCTION",
+        "level": 16
+      },
+      "steps": [
+        "Climb the ladder in The White Knights Castle.",
+        "Speak to Sir Renitee to find out your family crest."
+      ],
+      "location": "White Knights' Castle, Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/Sir_Renitee"
+    },
+    {
+      "id": "falador_easy_02",
+      "tier": "EASY",
+      "text": "Climb over the western Falador wall.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 5
+      },
+      "steps": [
+        "Climb over the Crumbled Wall west of the West Falador Bank."
+      ],
+      "location": "West of Falador west bank",
+      "wiki": "https://oldschool.runescape.wiki/w/Falador"
+    },
+    {
+      "id": "falador_easy_03",
+      "tier": "EASY",
+      "text": "Browse Sarah's farm shop.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 2
+      },
+      "steps": [
+        "Trade Sarah in the Farming Shop south of Falador and browse her goods."
+      ],
+      "location": "Falador farm",
+      "wiki": "https://oldschool.runescape.wiki/w/Sarah%27s_Farming_shop"
+    },
+    {
+      "id": "falador_easy_04",
+      "tier": "EASY",
+      "text": "Get a Haircut or a Shave from the Falador Hairdresser.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 3
+      },
+      "steps": [
+        "Visit the hairdresser in west Falador and get a haircut or a shave."
+      ],
+      "location": "Hairdresser, west Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/Hairdresser"
+    },
+    {
+      "id": "falador_easy_05",
+      "tier": "EASY",
+      "text": "Fill a bucket from the pump north of Falador west bank.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 4
+      },
+      "items": [
+        {
+          "item": "BUCKET"
+        }
+      ],
+      "steps": [
+        "Use the bucket on the Waterpump outside the Hairdressers in west Falador."
+      ],
+      "location": "Outside the hairdresser, west Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/bucket"
+    },
+    {
+      "id": "falador_easy_06",
+      "tier": "EASY",
+      "text": "Kill a duck in Falador Park.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 5
+      },
+      "steps": [
+        "Kill a Duck (Level 1) in the Falador Park."
+      ],
+      "location": "Falador Park",
+      "wiki": "https://oldschool.runescape.wiki/w/duck"
+    },
+    {
+      "id": "falador_easy_07",
+      "tier": "EASY",
+      "text": "Make a mind tiara.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 6
+      },
+      "items": [
+        {
+          "item": "TIARA"
+        },
+        {
+          "item": "MIND_TALISMAN"
+        }
+      ],
+      "steps": [
+        "Use the mind talisman on the mysterious ruins to enter the Mind Altar.",
+        "Use the tiara on the altar."
+      ],
+      "location": "Mind Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/mind_tiara"
+    },
+    {
+      "id": "falador_easy_08",
+      "tier": "EASY",
+      "text": "Take the boat to Entrana.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 7
+      },
+      "steps": [
+        "Bank all weapons and armour.",
+        "Talk to the Monk of Entrana in Port Sarim and take the boat."
+      ],
+      "location": "Port Sarim docks",
+      "wiki": "https://oldschool.runescape.wiki/w/Monk_of_Entrana"
+    },
+    {
+      "id": "falador_easy_09",
+      "tier": "EASY",
+      "text": "Repair a broken strut in the Motherlode Mine.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 8
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Enter the Dwarven Mine, you can get there quickly by going down the stairs near the Party Room.",
+        "Go through the Cave entrance to the Motherlode Mine.",
+        "Repair a broken strut on the Waterwheel in the Motherlode mine. It may take a few minutes for it to break."
+      ],
+      "location": "Motherlode Mine",
+      "wiki": "https://oldschool.runescape.wiki/w/broken_strut"
+    },
+    {
+      "id": "falador_easy_10",
+      "tier": "EASY",
+      "text": "Claim a security book from the Security guard at Port Sarim jail.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 9
+      },
+      "steps": [
+        "Climb up the ladder in the Port Sarim Jail to speak to the Security Guard.",
+        "Speak to the Security Guard in the Port Sarim Jail to get a Security Book."
+      ],
+      "notes": [
+        "Ask the guard about security and finish the dialogue."
+      ],
+      "location": "Port Sarim jail, upstairs",
+      "wiki": "https://oldschool.runescape.wiki/w/security_book"
+    },
+    {
+      "id": "falador_easy_11",
+      "tier": "EASY",
+      "text": "Smith some Blurite Limbs on Doric's anvil.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 10
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 10
+          },
+          {
+            "skill": "SMITHING",
+            "level": 13
+          },
+          {
+            "quest": "THE_KNIGHTS_SWORD",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "DORICS_QUEST",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "HAMMER"
+        },
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Go down the ladder south of Port Sarim. Ice giants and ice warriors there are aggressive.",
+        "Mine blurite ore in the eastern cavern.",
+        "Smelt it into a blurite bar at a furnace.",
+        "Smith blurite limbs on Doric's anvil, north of Falador."
+      ],
+      "notes": [
+        "You can bring a blurite bar instead of mining the ore."
+      ],
+      "location": "Doric's anvil, north of Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/Blurite_Limbs"
+    },
+    {
+      "id": "falador_medium_01",
+      "tier": "MEDIUM",
+      "text": "Light a Bullseye lantern at the Chemist's in Rimmington.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 11
+      },
+      "requires": {
+        "skill": "FIREMAKING",
+        "level": 49
+      },
+      "items": [
+        {
+          "item": "TINDERBOX"
+        },
+        {
+          "item": "BULLSEYE_LANTERN"
+        }
+      ],
+      "steps": [
+        "Go to the Chemist's in Rimmington.",
+        "Use the tinderbox on the bullseye lantern."
+      ],
+      "location": "Chemist's, Rimmington",
+      "wiki": "https://oldschool.runescape.wiki/w/Bullseye_lantern"
+    },
+    {
+      "id": "falador_medium_02",
+      "tier": "MEDIUM",
+      "text": "Telegrab some Wine of Zamorak at the Chaos Temple by the Wilderness.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 12
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 33
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE"
+        },
+        {
+          "item": "AIR_RUNE"
+        }
+      ],
+      "steps": [
+        "Go to the Chaos Temple near the Goblin Village north of Falador.",
+        "Use the Telekinetic Grab Spell on the Wine of Zamorak."
+      ],
+      "notes": [
+        "Stay inside the building until the jug is in your inventory."
+      ],
+      "location": "Chaos Temple north-west of Goblin Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Telegrab"
+    },
+    {
+      "id": "falador_medium_03",
+      "tier": "MEDIUM",
+      "text": "Unlock the Crystal chest in Taverley.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 13
+      },
+      "items": [
+        {
+          "item": "CRYSTAL_KEY"
+        }
+      ],
+      "steps": [
+        "Use the crystal key to unlock the chest in Taverley."
+      ],
+      "location": "Taverley",
+      "wiki": "https://oldschool.runescape.wiki/w/Crystal_chest"
+    },
+    {
+      "id": "falador_medium_04",
+      "tier": "MEDIUM",
+      "text": "Place a Scarecrow in the Falador farm flower patch.",
+      "journalText": "Place a Scarecrow in the Falador farming patch.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 23
+      },
+      "items": [
+        {
+          "item": "BRONZE_SPEAR"
+        },
+        {
+          "item": "EMPTY_SACK"
+        },
+        {
+          "item": "WATERMELON"
+        },
+        {
+          "item": "RAKE"
+        }
+      ],
+      "steps": [
+        "Fill an empty sack at the hay bale. Sarah sells empty sacks.",
+        "Use the hay sack on a bronze spear, then use a watermelon on it.",
+        "Rake the flower patch and place the scarecrow."
+      ],
+      "notes": [
+        "Ironmen need 47 Farming for their own watermelon, or have to be able to kill gryphons."
+      ],
+      "location": "Falador farm",
+      "wiki": "https://oldschool.runescape.wiki/w/Scarecrow"
+    },
+    {
+      "id": "falador_medium_05",
+      "tier": "MEDIUM",
+      "text": "Kill a Mogre at Mudskipper Point.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 15
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SLAYER",
+            "level": 32
+          },
+          {
+            "quest": "SKIPPY_AND_THE_MOGRES",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FISHING_EXPLOSIVE"
+        }
+      ],
+      "steps": [
+        "Go to Mudskipper Point south of Port Sarim and use your fishing explosive to spawn a Mogre.",
+        "Kill the Mogre."
+      ],
+      "location": "Mudskipper Point, south of Port Sarim",
+      "wiki": "https://oldschool.runescape.wiki/w/Mogre"
+    },
+    {
+      "id": "falador_medium_06",
+      "tier": "MEDIUM",
+      "text": "Visit the Port Sarim Rat Pits.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 16
+      },
+      "requires": {
+        "quest": "RATCATCHERS",
+        "state": "PARTIAL"
+      },
+      "steps": [
+        "Climb down the manhole in Port Sarim to visit the Rat Pits."
+      ],
+      "location": "Port Sarim",
+      "wiki": "https://oldschool.runescape.wiki/w/Port_Sarim"
+    },
+    {
+      "id": "falador_medium_07",
+      "tier": "MEDIUM",
+      "text": "Grapple up and then jump off the north Falador wall.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 17
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "AGILITY",
+            "level": 11
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 37
+          },
+          {
+            "skill": "RANGED",
+            "level": 19
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MITH_GRAPPLE"
+        },
+        {
+          "item": "ANY_CROSSBOW"
+        }
+      ],
+      "steps": [
+        "Equip your crossbow and grapple then climb the agility shortcut near the Falador Party Room.",
+        "Climb down the wall to finish the task."
+      ],
+      "location": "North Falador wall",
+      "wiki": "https://oldschool.runescape.wiki/w/Falador"
+    },
+    {
+      "id": "falador_medium_08",
+      "tier": "MEDIUM",
+      "text": "Pickpocket a Falador guard.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 18
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 40
+      },
+      "steps": [
+        "Pickpocket a guard inside of Falador. If this doesn't complete, pickpocket a guard closer to the plinth."
+      ],
+      "notes": [
+        "If it doesn't count, try a guard closer to the plinth."
+      ],
+      "location": "Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/Falador"
+    },
+    {
+      "id": "falador_medium_09",
+      "tier": "MEDIUM",
+      "text": "Pray at the Altar of Guthix in Taverley whilst wearing full Initiate.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 20
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "PRAYER",
+            "level": 10,
+            "boostable": false
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 20,
+            "boostable": false
+          },
+          {
+            "quest": "RECRUITMENT_DRIVE",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "INITIATE_HELM"
+        },
+        {
+          "item": "INITIATE_CHEST"
+        },
+        {
+          "item": "INITIATE_LEGS"
+        }
+      ],
+      "steps": [
+        "Buy initiate armour from Sir Tiffy Cashien if you don't have it. A full set is 20,000 coins.",
+        "Wear the full set and pray at the Altar of Guthix in Taverley."
+      ],
+      "location": "Taverley",
+      "wiki": "https://oldschool.runescape.wiki/w/Stone_circle",
+      "unverified": [
+        "Quest Helper says 10 Prayer can't be boosted here. The wiki doesn't say.",
+        "Quest Helper says 20 Defence can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "falador_medium_10",
+      "tier": "MEDIUM",
+      "text": "Mine some Gold ore at the Crafting Guild.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 21
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "CRAFTING",
+            "level": 40
+          },
+          {
+            "skill": "MINING",
+            "level": 40
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "BROWN_APRON"
+        }
+      ],
+      "steps": [
+        "Wear a brown apron, golden apron or Crafting cape to enter the Crafting Guild.",
+        "Mine a gold ore."
+      ],
+      "location": "Crafting Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Gold_ore"
+    },
+    {
+      "id": "falador_medium_11",
+      "tier": "MEDIUM",
+      "text": "Squeeze through the crevice in the Dwarven mines.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 22
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 42
+      },
+      "steps": [
+        "Go to the Dwarven Mine.",
+        "Squeeze through the crevice in the Dwarven Mine."
+      ],
+      "location": "Dwarven Mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Dwarven_mine"
+    },
+    {
+      "id": "falador_medium_12",
+      "tier": "MEDIUM",
+      "text": "Chop and burn some Willow logs in Taverley.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 23
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 30
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 30
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Chop a willow tree in Taverley, south-east along the lake.",
+        "Burn the logs there."
+      ],
+      "notes": [
+        "Willow trees you planted yourself don't count."
+      ],
+      "location": "Taverley",
+      "wiki": "https://oldschool.runescape.wiki/w/Willow_logs"
+    },
+    {
+      "id": "falador_medium_13",
+      "tier": "MEDIUM",
+      "text": "Craft a fruit basket on the Falador Farm loom.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 24
+      },
+      "requires": {
+        "skill": "CRAFTING",
+        "level": 36
+      },
+      "items": [
+        {
+          "item": "WILLOW_BRANCHES",
+          "qty": 6
+        }
+      ],
+      "steps": [
+        "Use Sarah's Loom in the Falador Farm to make a basket."
+      ],
+      "notes": [
+        "Ironmen also need 30 Farming to get their own willow branches."
+      ],
+      "location": "Falador farm",
+      "wiki": "https://oldschool.runescape.wiki/w/basket"
+    },
+    {
+      "id": "falador_medium_14",
+      "tier": "MEDIUM",
+      "text": "Teleport to Falador.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 25
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 37
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE"
+        },
+        {
+          "item": "AIR_RUNE",
+          "qty": 3
+        },
+        {
+          "item": "WATER_RUNES"
+        }
+      ],
+      "steps": [
+        "Cast Falador Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Falador"
+    },
+    {
+      "id": "falador_hard_01",
+      "tier": "HARD",
+      "text": "Craft 140 Mind runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 26
+      },
+      "requires": {
+        "any": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 56
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 42
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 3,
+                "label": "Raiments of the Eye pieces"
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ACCESS_TO_THE_MIND_ALTAR"
+        },
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE",
+          "qty": 28
+        }
+      ],
+      "steps": [
+        "Bring a full inventory of essence and access to the Mind Altar.",
+        "Craft all the mind runes with one click."
+      ],
+      "notes": [
+        "Extracts and mind cores don't count."
+      ],
+      "location": "Mind Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/Mind_rune"
+    },
+    {
+      "id": "falador_hard_02",
+      "tier": "HARD",
+      "text": "Change your family crest to the Saradomin symbol.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 27
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "PRAYER",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "skill": "CONSTRUCTION",
+            "level": 16
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 10000
+        }
+      ],
+      "steps": [
+        "Talk to Sir Renitee upstairs in the White Knights' Castle.",
+        "Change your family crest to the Saradomin symbol for 5,000 coins."
+      ],
+      "notes": [
+        "If your crest is already Saradomin, change it to another and back, for 5,000 coins more."
+      ],
+      "location": "White Knights' Castle, Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/heraldic_crest"
+    },
+    {
+      "id": "falador_hard_03",
+      "tier": "HARD",
+      "text": "Kill the Giant Mole beneath Falador Park.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 28
+      },
+      "items": [
+        {
+          "item": "LIGHT_SOURCE"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Use a spade on one of the Mole Hills in Falador Park.",
+        "Kill the Giant Mole."
+      ],
+      "location": "Falador Park",
+      "wiki": "https://oldschool.runescape.wiki/w/Giant_Mole"
+    },
+    {
+      "id": "falador_hard_04",
+      "tier": "HARD",
+      "text": "Kill a Skeletal Wyvern in the Asgarnia Ice Dungeon.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 29
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 72
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        },
+        {
+          "item": "WYVERN_PROTECTION"
+        }
+      ],
+      "steps": [
+        "Go down the ladder south of Port Sarim.",
+        "Enter the Icy Cavern at the back of the dungeon.",
+        "Kill a Skeletal Wyvern."
+      ],
+      "location": "Asgarnian Ice Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Skeletal_Wyvern"
+    },
+    {
+      "id": "falador_hard_05",
+      "tier": "HARD",
+      "text": "Complete a lap of the Falador rooftop agility course.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 30
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 50
+      },
+      "steps": [
+        "Complete a lap of the Falador Agility Course."
+      ],
+      "location": "Falador rooftop course",
+      "wiki": "https://oldschool.runescape.wiki/w/Falador_Rooftop_Course"
+    },
+    {
+      "id": "falador_hard_06",
+      "tier": "HARD",
+      "text": "Enter the mining guild while wearing a Prospector helmet.",
+      "journalText": "Enter the mining guild wearing a Prospector helmet.",
+      "done": {
+        "var": "FALADOR_1",
+        "bit": 31
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 60
+      },
+      "items": [
+        {
+          "item": "PROSPECTOR_HELM"
+        }
+      ],
+      "steps": [
+        "Go to the Mining Guild entrance.",
+        "Wear your prospector helmet and enter."
+      ],
+      "location": "Mining Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/mining_guild"
+    },
+    {
+      "id": "falador_hard_07",
+      "tier": "HARD",
+      "text": "Kill the Blue Dragon under the Heroes' Guild.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 0
+      },
+      "requires": {
+        "quest": "HEROES_QUEST",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        },
+        {
+          "item": "DRAGONFIRE_PROTECTION"
+        }
+      ],
+      "steps": [
+        "Go to the Heroes' Guild, south of Burthorpe.",
+        "Climb down the ladder.",
+        "Kill the blue dragon."
+      ],
+      "location": "Heroes' Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Blue_Dragon"
+    },
+    {
+      "id": "falador_hard_08",
+      "tier": "HARD",
+      "text": "Crack a wall safe within Rogues' Den.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 50
+      },
+      "steps": [
+        "Go to the Rogues' Den in Burthorpe.",
+        "Crack the Wall Safe inside of the Rogues' Den."
+      ],
+      "notes": [
+        "Safes inside the maze don't count."
+      ],
+      "location": "Rogues' Den, Burthorpe",
+      "wiki": "https://oldschool.runescape.wiki/w/Wall_safe_(lobby)"
+    },
+    {
+      "id": "falador_hard_09",
+      "tier": "HARD",
+      "text": "Recharge your prayer in the Port Sarim church while wearing full Proselyte.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 2
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "DEFENCE",
+            "level": 30,
+            "boostable": false
+          },
+          {
+            "skill": "PRAYER",
+            "level": 20
+          },
+          {
+            "quest": "THE_SLUG_MENACE",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "PROSELYTE_HELMET"
+        },
+        {
+          "item": "PROSELYTE_CHEST"
+        },
+        {
+          "item": "PROSELYTE_LEGS"
+        }
+      ],
+      "steps": [
+        "Buy proselyte armour from Sir Tiffy Cashien if you don't have it. A full set is 28,000 coins.",
+        "Wear the full set and pray at the altar in Port Sarim church."
+      ],
+      "location": "Port Sarim church",
+      "wiki": "https://oldschool.runescape.wiki/w/prayer",
+      "unverified": [
+        "Quest Helper says 30 Defence can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "falador_hard_10",
+      "tier": "HARD",
+      "text": "Enter the Warriors' Guild.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 3
+      },
+      "requires": {
+        "any": [
+          {
+            "skills": [
+              "ATTACK",
+              "STRENGTH"
+            ],
+            "total": 130
+          },
+          {
+            "skill": "ATTACK",
+            "level": 99,
+            "boostable": false
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 99,
+            "boostable": false
+          }
+        ]
+      },
+      "steps": [
+        "Enter the Warriors' Guild. A combat bracelet or games necklace gets you close."
+      ],
+      "location": "Warriors' Guild, Burthorpe",
+      "wiki": "https://oldschool.runescape.wiki/w/Warriors%27_Guild"
+    },
+    {
+      "id": "falador_hard_11",
+      "tier": "HARD",
+      "text": "Equip a dwarven helmet within the dwarven mines.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "DEFENCE",
+            "level": 50,
+            "boostable": false
+          },
+          {
+            "quest": "GRIM_TALES",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "DWARVEN_HELMET"
+        }
+      ],
+      "steps": [
+        "Go to the Dwarven Mine.",
+        "Equip the Dwarven Helmet."
+      ],
+      "location": "Dwarven Mine",
+      "wiki": "https://oldschool.runescape.wiki/w/dwarven_helmet",
+      "unverified": [
+        "Quest Helper says 50 Defence can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "falador_elite_01",
+      "tier": "ELITE",
+      "text": "Craft 252 Air Runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 5
+      },
+      "requires": {
+        "any": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 88
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 77
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 2,
+                "label": "Raiments of the Eye pieces"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 66
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 3,
+                "label": "Raiments of the Eye pieces"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 55
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 4,
+                "label": "Raiments of the Eye pieces"
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ACCESS_TO_THE_AIR_ALTAR"
+        },
+        {
+          "item": "PURE_OR_DAEYALT_ESSENCE",
+          "qty": 28
+        }
+      ],
+      "steps": [
+        "Bring a full inventory of essence and access to the Air Altar.",
+        "Craft all the air runes with one click."
+      ],
+      "notes": [
+        "Extracts don't count."
+      ],
+      "location": "Air Altar",
+      "wiki": "https://oldschool.runescape.wiki/w/Air_rune",
+      "unverified": [
+        "The wiki also allows 77 Runecraft with one Raiments piece and a lit abyssal lantern. That option isn't checked."
+      ]
+    },
+    {
+      "id": "falador_elite_02",
+      "tier": "ELITE",
+      "text": "Purchase a White 2h Sword from Sir Vyvin.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 6
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "WANTED",
+            "state": "FINISHED"
+          },
+          {
+            "check": "White Knight Master rank (1,300 Black Knight kill score)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 1920
+        }
+      ],
+      "steps": [
+        "Reach the rank of White Knight Master by killing Black Knights.",
+        "Buy a white 2h sword from Sir Vyvin in the White Knights' Castle."
+      ],
+      "notes": [
+        "Selling him the sword and buying it back without the rank doesn't count."
+      ],
+      "location": "White Knights' Castle, Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/white_2h_sword",
+      "unverified": [
+        "The White Knight rank isn't checked, so this never shows as Can do now."
+      ]
+    },
+    {
+      "id": "falador_elite_03",
+      "tier": "ELITE",
+      "text": "Find at least 3 magic roots at once when digging up your magic tree in Falador.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FARMING",
+            "level": 91
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 75
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "MAGIC_SAPLING"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a magic sapling in Falador Park.",
+        "Check its health when it has grown, then chop it down yourself.",
+        "Dig up the stump to get at least three magic roots at once."
+      ],
+      "location": "Falador Park tree patch",
+      "wiki": "https://oldschool.runescape.wiki/w/magic_roots"
+    },
+    {
+      "id": "falador_elite_04",
+      "tier": "ELITE",
+      "text": "Perform a skillcape or quest cape emote at the top of Falador Castle.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 8
+      },
+      "requires": {
+        "any": [
+          {
+            "anySkill": 99
+          },
+          {
+            "allQuests": true
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_SKILL_CAPE_OR_QUEST_CAPE"
+        }
+      ],
+      "steps": [
+        "Climb to the very top of the White Knights' Castle.",
+        "Wear a skillcape or the quest cape and perform its emote."
+      ],
+      "notes": [
+        "Joke skillcapes and the max cape don't count."
+      ],
+      "location": "Top of the White Knights' Castle, Falador",
+      "wiki": "https://oldschool.runescape.wiki/w/Cape_of_Accomplishment"
+    },
+    {
+      "id": "falador_elite_05",
+      "tier": "ELITE",
+      "text": "Jump over the strange floor in Taverley dungeon.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 80
+      },
+      "steps": [
+        "Go to the Taverley dungeon.",
+        "Cross the Strange Floor to complete the task!"
+      ],
+      "notes": [
+        "You must take no damage, so it may need several tries."
+      ],
+      "location": "Taverley Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Strange_floor_(Taverley_Dungeon)"
+    },
+    {
+      "id": "falador_elite_06",
+      "tier": "ELITE",
+      "text": "Mix a Saradomin brew in Falador east bank.",
+      "done": {
+        "var": "FALADOR_2",
+        "bit": 10
+      },
+      "requires": {
+        "skill": "HERBLORE",
+        "level": 81
+      },
+      "items": [
+        {
+          "item": "TOADFLAX_POTION_UNF"
+        },
+        {
+          "item": "CRUSHED_NEST"
+        }
+      ],
+      "steps": [
+        "Stand in the Falador east bank.",
+        "Mix the crushed nest into the unfinished toadflax potion."
+      ],
+      "location": "Falador east bank",
+      "wiki": "https://oldschool.runescape.wiki/w/Saradomin_brew"
+    }
+  ]
+}

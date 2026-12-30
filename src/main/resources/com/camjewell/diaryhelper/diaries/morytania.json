@@ -1,0 +1,1244 @@
+{
+  "region": "MORYTANIA",
+  "name": "Morytania",
+  "journalTitle": "Morytania Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Morytania_Diary",
+  "tasks": [
+    {
+      "id": "morytania_easy_01",
+      "tier": "EASY",
+      "text": "Craft any Snelm from scratch in Morytania.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "CRAFTING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "BLAMISH_SNAIL_SHELL"
+        },
+        {
+          "item": "CHISEL"
+        }
+      ],
+      "steps": [
+        "Leave Mort Myre Swamp but stay in Morytania.",
+        "Use a chisel on a blamish shell to make a snelm."
+      ],
+      "location": "Morytania, outside Mort Myre Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/Snelm"
+    },
+    {
+      "id": "morytania_easy_02",
+      "tier": "EASY",
+      "text": "Cook a thin Snail on the Port Phasmatys range.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 2
+      },
+      "requires": {
+        "skill": "COOKING",
+        "level": 12
+      },
+      "items": [
+        {
+          "item": "THIN_SNAIL"
+        },
+        {
+          "item": "ECTOTOKEN",
+          "qty": 2,
+          "optional": true
+        },
+        {
+          "item": "GHOSTSPEAK_AMULET",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter Port Phasmatys. It costs 2 ecto-tokens and needs a ghostspeak amulet, unless you have finished Ghosts Ahoy. A charter ship also gets you in.",
+        "Cook a thin snail on the range."
+      ],
+      "location": "Port Phasmatys range",
+      "wiki": "https://oldschool.runescape.wiki/w/thin_Snail"
+    },
+    {
+      "id": "morytania_easy_03",
+      "tier": "EASY",
+      "text": "Get a slayer task from the Slayer Master in Canifis.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 3
+      },
+      "requires": {
+        "combat": 20
+      },
+      "steps": [
+        "Get a slayer task from Mazchna."
+      ],
+      "location": "Canifis",
+      "wiki": "https://oldschool.runescape.wiki/w/slayer_task"
+    },
+    {
+      "id": "morytania_easy_04",
+      "tier": "EASY",
+      "text": "Kill a Banshee in the Slayer Tower.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 4
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "EAR_PROTECTION"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Kill a banshee."
+      ],
+      "location": "Slayer Tower",
+      "wiki": "https://oldschool.runescape.wiki/w/Banshee"
+    },
+    {
+      "id": "morytania_easy_05",
+      "tier": "EASY",
+      "text": "Have Sbott in Canifis tan something for you.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 5
+      },
+      "items": [
+        {
+          "item": "TANNABLE_HIDE"
+        },
+        {
+          "item": "COINS",
+          "qty": 45
+        }
+      ],
+      "steps": [
+        "Tan a hide using Sbott's services."
+      ],
+      "location": "Canifis",
+      "wiki": "https://oldschool.runescape.wiki/w/Sbott"
+    },
+    {
+      "id": "morytania_easy_06",
+      "tier": "EASY",
+      "text": "Enter Mort Myre Swamp.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 6
+      },
+      "steps": [
+        "Enter the Mort Myre Swamp."
+      ],
+      "location": "Mort Myre Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/Mort_Myre_Swamp"
+    },
+    {
+      "id": "morytania_easy_07",
+      "tier": "EASY",
+      "text": "Kill a Ghoul.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 7
+      },
+      "items": [
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Kill a ghoul in Morytania."
+      ],
+      "location": "Morytania",
+      "wiki": "https://oldschool.runescape.wiki/w/Ghoul"
+    },
+    {
+      "id": "morytania_easy_08",
+      "tier": "EASY",
+      "text": "Place a Scarecrow in the Morytania flower patch.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 8
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 23
+      },
+      "items": [
+        {
+          "item": "BRONZE_SPEAR"
+        },
+        {
+          "item": "WATERMELON"
+        },
+        {
+          "item": "HAY_SACK"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Fill an empty sack at a hay bale.",
+        "Use the hay sack on a bronze spear, then use a watermelon on it.",
+        "Rake the flower patch west of Port Phasmatys and place the scarecrow."
+      ],
+      "notes": [
+        "Ironmen need 47 Farming for their own watermelon, or have to be able to kill gryphons."
+      ],
+      "location": "Flower patch west of Port Phasmatys",
+      "wiki": "https://oldschool.runescape.wiki/w/Scarecrow"
+    },
+    {
+      "id": "morytania_easy_09",
+      "tier": "EASY",
+      "text": "Offer some bonemeal at the Ectofuntus.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 9
+      },
+      "items": [
+        {
+          "item": "BONES"
+        },
+        {
+          "item": "POT"
+        },
+        {
+          "item": "BUCKET"
+        }
+      ],
+      "steps": [
+        "Go down into the Ectofuntus and fill the bucket with slime.",
+        "Go to the top floor and grind the bones into bonemeal.",
+        "Worship the Ectofuntus."
+      ],
+      "location": "Ectofuntus",
+      "wiki": "https://oldschool.runescape.wiki/w/bonemeal"
+    },
+    {
+      "id": "morytania_easy_10",
+      "tier": "EASY",
+      "text": "Kill a werewolf in its human form using the Wolfbane Dagger.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 10
+      },
+      "items": [
+        {
+          "item": "WOLFBANE_DAGGER"
+        },
+        {
+          "item": "FOOD"
+        }
+      ],
+      "steps": [
+        "Wield Wolfbane.",
+        "Attack and kill a citizen of Canifis with it."
+      ],
+      "location": "Canifis",
+      "wiki": "https://oldschool.runescape.wiki/w/werewolf",
+      "unverified": [
+        "RuneLite also lists Priest in Peril, which gives you Wolfbane and access to Morytania."
+      ]
+    },
+    {
+      "id": "morytania_easy_11",
+      "tier": "EASY",
+      "text": "Restore your prayer points at the nature altar.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 11
+      },
+      "requires": {
+        "quest": "NATURE_SPIRIT",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Enter the grotto in Mort Myre Swamp.",
+        "Pray at the altar while missing at least one prayer point."
+      ],
+      "notes": [
+        "With Piety on, this also completes a hard task."
+      ],
+      "location": "Nature Grotto, Mort Myre Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/prayer_points"
+    },
+    {
+      "id": "morytania_medium_01",
+      "tier": "MEDIUM",
+      "text": "Catch a swamp lizard.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 12
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 29
+      },
+      "items": [
+        {
+          "item": "ROPE"
+        },
+        {
+          "item": "SMALL_FISHING_NET"
+        }
+      ],
+      "steps": [
+        "Catch a swamp lizard."
+      ],
+      "location": "Morytania",
+      "wiki": "https://oldschool.runescape.wiki/w/Swamp_lizard_(Hunter)"
+    },
+    {
+      "id": "morytania_medium_02",
+      "tier": "MEDIUM",
+      "text": "Complete a lap of the Canifis agility course.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 13
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 40
+      },
+      "steps": [
+        "Complete a lap of the Canifis Rooftop Course."
+      ],
+      "location": "Canifis rooftop course",
+      "wiki": "https://oldschool.runescape.wiki/w/Canifis_Rooftop_Course"
+    },
+    {
+      "id": "morytania_medium_03",
+      "tier": "MEDIUM",
+      "text": "Obtain some Bark from a Hollow tree.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 45
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Chop some bark off the hollow tree south of Port Phasmatys."
+      ],
+      "location": "South of Port Phasmatys",
+      "wiki": "https://oldschool.runescape.wiki/w/bark"
+    },
+    {
+      "id": "morytania_medium_04",
+      "tier": "MEDIUM",
+      "text": "Travel to Dragontooth Isle.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 15
+      },
+      "items": [
+        {
+          "item": "ECTOTOKEN",
+          "qty": 25
+        },
+        {
+          "item": "GHOSTSPEAK_AMULET"
+        }
+      ],
+      "steps": [
+        "Talk to the Ghost captain at Port Phasmatys to travel to Dragontooth Island."
+      ],
+      "notes": [
+        "Ghosts Ahoy completes this. The boat costs 10 ecto-tokens with a ring of charos(a)."
+      ],
+      "location": "Port Phasmatys",
+      "wiki": "https://oldschool.runescape.wiki/w/Dragontooth_Island"
+    },
+    {
+      "id": "morytania_medium_05",
+      "tier": "MEDIUM",
+      "text": "Kill a Terror Dog.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 16
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SLAYER",
+            "level": 40
+          },
+          {
+            "quest": "LAIR_OF_TARN_RAZORLOR",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Go to Tarn's Lair, through the Abandoned Mine or with a Slayer ring.",
+        "Work your way to the terror dogs and kill one."
+      ],
+      "location": "Tarn's Lair",
+      "wiki": "https://oldschool.runescape.wiki/w/terror_dog"
+    },
+    {
+      "id": "morytania_medium_06",
+      "tier": "MEDIUM",
+      "text": "Complete a game of trouble brewing.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 17
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "COOKING",
+            "level": 40,
+            "boostable": false
+          },
+          {
+            "quest": "CABIN_FEVER",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "steps": [
+        "Talk to Bill Teach in Port Phasmatys to reach Mos Le'Harmless.",
+        "Empty your inventory and take off your helmet.",
+        "Finish a game of Trouble Brewing. You don't need to win, but there has to be an opponent."
+      ],
+      "location": "Mos Le'Harmless",
+      "wiki": "https://oldschool.runescape.wiki/w/trouble_brewing",
+      "unverified": [
+        "Quest Helper says 40 Cooking can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "morytania_medium_07",
+      "tier": "MEDIUM",
+      "text": "Board the Swampy boat at the Hollows.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 18
+      },
+      "requires": {
+        "quest": "NATURE_SPIRIT",
+        "state": "STARTED"
+      },
+      "steps": [
+        "Board the Swamp boaty at the Hollows."
+      ],
+      "location": "The Hollows, Mort Myre Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/Swamp_Boaty"
+    },
+    {
+      "id": "morytania_medium_08",
+      "tier": "MEDIUM",
+      "text": "Make a batch of cannonballs at the Port Phasmatys furnace.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 19
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SMITHING",
+            "level": 35
+          },
+          {
+            "quest": "DWARF_CANNON",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "AMMO_MOULD"
+        },
+        {
+          "item": "STEEL_BAR"
+        }
+      ],
+      "steps": [
+        "Make a batch of cannonballs at Port Phasmatys."
+      ],
+      "location": "Port Phasmatys furnace",
+      "wiki": "https://oldschool.runescape.wiki/w/cannonball"
+    },
+    {
+      "id": "morytania_medium_09",
+      "tier": "MEDIUM",
+      "text": "Kill a Fever Spider on Braindeath Island.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 20
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SLAYER",
+            "level": 42
+          },
+          {
+            "quest": "RUM_DEAL",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SLAYER_GLOVES",
+          "optional": true
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Talk to Pirate Pete to travel to Braindeath Island.",
+        "Climb down the ladder.",
+        "Kill a Fever spider."
+      ],
+      "notes": [
+        "You normally complete this during Rum Deal."
+      ],
+      "location": "Braindeath Island",
+      "wiki": "https://oldschool.runescape.wiki/w/Fever_Spider"
+    },
+    {
+      "id": "morytania_medium_10",
+      "tier": "MEDIUM",
+      "text": "Use an ectophial to return to Port Phasmatys.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 21
+      },
+      "requires": {
+        "quest": "GHOSTS_AHOY",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "ECTOPHIAL"
+        }
+      ],
+      "steps": [
+        "Use your Ectophial to teleport to Port Phasmatys."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/ectophial"
+    },
+    {
+      "id": "morytania_medium_11",
+      "tier": "MEDIUM",
+      "text": "Mix a Guthix Balance potion while in Morytania.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 22
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "IN_AID_OF_THE_MYREQUE",
+            "state": "PARTIAL",
+            "note": "until you have learnt to mix it"
+          },
+          {
+            "skill": "HERBLORE",
+            "level": 22
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "RESTORE_POTION"
+        },
+        {
+          "item": "GARLIC"
+        },
+        {
+          "item": "SILVER_DUST"
+        }
+      ],
+      "steps": [
+        "Stand anywhere in Morytania.",
+        "Add the garlic and the silver dust to a restore potion."
+      ],
+      "notes": [
+        "Make silver dust by grinding a silver bar at the Ectofuntus."
+      ],
+      "location": "Morytania",
+      "wiki": "https://oldschool.runescape.wiki/w/Guthix_Balance"
+    },
+    {
+      "id": "morytania_hard_01",
+      "tier": "HARD",
+      "text": "Enter the Kharyrll Portal in your POH.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 23
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 66
+          },
+          {
+            "skill": "CONSTRUCTION",
+            "level": 50,
+            "house": true
+          },
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "HAMMER",
+          "optional": true
+        },
+        {
+          "item": "SAW",
+          "optional": true
+        },
+        {
+          "item": "LIMESTONE_BRICK",
+          "qty": 2,
+          "optional": true
+        },
+        {
+          "item": "TEAK_PLANK",
+          "qty": 3,
+          "optional": true
+        },
+        {
+          "item": "COINS",
+          "qty": 100000,
+          "optional": true
+        },
+        {
+          "item": "LAW_RUNE",
+          "qty": 200,
+          "optional": true
+        },
+        {
+          "item": "BLOOD_RUNES",
+          "qty": 100,
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Build a portal chamber and a Kharyrll portal, or a portal nexus with Kharyrll.",
+        "Enter it."
+      ],
+      "notes": [
+        "Adding Kharyrll to a portal nexus costs 2,000 law runes and 1,000 blood runes instead."
+      ],
+      "location": "Your house",
+      "wiki": "https://oldschool.runescape.wiki/w/Kharyrll_Portal"
+    },
+    {
+      "id": "morytania_hard_02",
+      "tier": "HARD",
+      "text": "Climb up the advanced spike chain within Slayer Tower.",
+      "journalText": "Climb the advanced spike chain within Slayer Tower.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 24
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 71
+      },
+      "items": [
+        {
+          "item": "NOSE_PROTECTION",
+          "optional": true
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Climb to the first floor of the Slayer Tower.",
+        "Climb the advanced spike chain near the infernal mages."
+      ],
+      "notes": [
+        "You must not take damage. Go down and try again if you do."
+      ],
+      "location": "Slayer Tower, first floor",
+      "wiki": "https://oldschool.runescape.wiki/w/Spikey_chain_(Slayer_Tower)"
+    },
+    {
+      "id": "morytania_hard_03",
+      "tier": "HARD",
+      "text": "Harvest some Watermelon from the Allotment patch on Harmony Island.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 25
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FARMING",
+            "level": 47
+          },
+          {
+            "quest": "THE_GREAT_BRAIN_ROBBERY",
+            "state": "STARTED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "WATERMELON_SEEDS",
+          "qty": 3
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Travel from Port Phasmatys to Mos Le'Harmless, then talk to Brother Tranquility to reach Harmony Island.",
+        "Plant watermelon seeds in the allotment.",
+        "Harvest them when they have grown."
+      ],
+      "location": "Harmony Island",
+      "wiki": "https://oldschool.runescape.wiki/w/Watermelon"
+    },
+    {
+      "id": "morytania_hard_04",
+      "tier": "HARD",
+      "text": "Chop and burn some mahogany logs on Mos Le'Harmless.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 50
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 50
+          },
+          {
+            "quest": "CABIN_FEVER",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        },
+        {
+          "item": "WITCHWOOD_ICON",
+          "optional": true
+        },
+        {
+          "item": "LIGHT_SOURCE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Travel from Port Phasmatys to Mos Le'Harmless and enter its cave.",
+        "Take the staircase in the north-east up to the island with mahogany trees.",
+        "Chop a mahogany tree and burn the logs there."
+      ],
+      "location": "Island reached from the Mos Le'Harmless Caves",
+      "wiki": "https://oldschool.runescape.wiki/w/mahogany_logs"
+    },
+    {
+      "id": "morytania_hard_05",
+      "tier": "HARD",
+      "text": "Complete a temple trek with a hard companion.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 27
+      },
+      "requires": {
+        "quest": "IN_AID_OF_THE_MYREQUE",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Start a Temple Trek with a hard companion.",
+        "Escort them to the end. Route 1 lets you avoid the combat events."
+      ],
+      "notes": [
+        "The reverse route, Burgh de Rott Ramble, counts too. It unlocks with Darkness of Hallowvale."
+      ],
+      "location": "Burgh de Rott",
+      "wiki": "https://oldschool.runescape.wiki/w/Temple_Trekking"
+    },
+    {
+      "id": "morytania_hard_06",
+      "tier": "HARD",
+      "text": "Kill a Cave Horror.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 28
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "SLAYER",
+            "level": 58
+          },
+          {
+            "quest": "CABIN_FEVER",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "WITCHWOOD_ICON"
+        },
+        {
+          "item": "LIGHT_SOURCE"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Cross the gangplank to Bill Teach's ship.",
+        "Talk to Bill Teach to travel to Mos Le'Harmless.",
+        "Enter the Mos Le'Harmless Cave.",
+        "Kill a Cave horror."
+      ],
+      "location": "Mos Le'Harmless Caves",
+      "wiki": "https://oldschool.runescape.wiki/w/cave_horror"
+    },
+    {
+      "id": "morytania_hard_07",
+      "tier": "HARD",
+      "text": "Harvest some Bittercap Mushrooms from the patch in Canifis.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 29
+      },
+      "requires": {
+        "skill": "FARMING",
+        "level": 53
+      },
+      "items": [
+        {
+          "item": "MUSHROOM_SPORES"
+        },
+        {
+          "item": "SEED_DIBBER"
+        },
+        {
+          "item": "SPADE",
+          "optional": true
+        },
+        {
+          "item": "RAKE",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Plant a mushroom spore in the patch by Canifis.",
+        "Pick the mushrooms when they have grown."
+      ],
+      "location": "Mushroom patch, west of Canifis",
+      "wiki": "https://oldschool.runescape.wiki/w/Mushroom"
+    },
+    {
+      "id": "morytania_hard_08",
+      "tier": "HARD",
+      "text": "Pray at the Altar of Nature with Piety activated.",
+      "done": {
+        "var": "MORYTANIA_1",
+        "bit": 30
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "NATURE_SPIRIT",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "KINGS_RANSOM",
+            "state": "FINISHED"
+          },
+          {
+            "var": "KNIGHT_WAVES",
+            "min": 8,
+            "label": "Knight Waves training"
+          },
+          {
+            "skill": "PRAYER",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "skill": "DEFENCE",
+            "level": 70,
+            "boostable": false
+          }
+        ]
+      },
+      "steps": [
+        "Enter the grotto in Mort Myre Swamp.",
+        "Turn on Piety and pray at the altar."
+      ],
+      "location": "Nature Grotto, Mort Myre Swamp",
+      "wiki": "https://oldschool.runescape.wiki/w/Nature_Grotto"
+    },
+    {
+      "id": "morytania_hard_09",
+      "tier": "HARD",
+      "text": "Use the shortcut to get to the bridge over the Salve.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 1
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 65
+      },
+      "steps": [
+        "Use the shortcut down to the bridge over the Salve. Going up doesn't count."
+      ],
+      "location": "River Salve",
+      "wiki": "https://oldschool.runescape.wiki/w/River_Salve"
+    },
+    {
+      "id": "morytania_hard_10",
+      "tier": "HARD",
+      "text": "Mine some Mithril ore in the Abandoned Mine.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 2
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MINING",
+            "level": 55
+          },
+          {
+            "quest": "HAUNTED_MINE",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        },
+        {
+          "item": "CRYSTAL_MINE_KEY",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Enter the Abandoned Mine through the cart tunnel at the south.",
+        "Mine mithril ore."
+      ],
+      "notes": [
+        "The crystal-mine key gives access to rocks right next to the secret entrance."
+      ],
+      "location": "Abandoned Mine",
+      "wiki": "https://oldschool.runescape.wiki/w/Mithril_ore"
+    },
+    {
+      "id": "morytania_elite_01",
+      "tier": "ELITE",
+      "text": "Catch a shark in Burgh de Rott with your bare hands.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 3
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "IN_AID_OF_THE_MYREQUE",
+            "state": "PARTIAL",
+            "note": "until you can enter Burgh de Rott"
+          },
+          {
+            "var": "BARBARIAN_HARPOONING",
+            "min": 3,
+            "label": "Barbarian barehanded fishing training"
+          },
+          {
+            "skill": "FISHING",
+            "level": 96
+          },
+          {
+            "skill": "STRENGTH",
+            "level": 76
+          }
+        ]
+      },
+      "steps": [
+        "Bank any harpoon.",
+        "Catch a shark in Burgh de Rott with your bare hands."
+      ],
+      "location": "Burgh de Rott",
+      "wiki": "https://oldschool.runescape.wiki/w/shark"
+    },
+    {
+      "id": "morytania_elite_02",
+      "tier": "ELITE",
+      "text": "Cremate any Shade remains on a Magic or Redwood pyre.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FIREMAKING",
+            "level": 80
+          },
+          {
+            "quest": "SHADES_OF_MORTTON",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MAGIC_OR_REDWOOD_PYRE_LOGS"
+        },
+        {
+          "item": "SHADE_REMAINS"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Place the pyre logs and shade remains on the funeral pyre and light them with a tinderbox."
+      ],
+      "location": "Mort'ton",
+      "wiki": "https://oldschool.runescape.wiki/w/Shade_remains"
+    },
+    {
+      "id": "morytania_elite_03",
+      "tier": "ELITE",
+      "text": "Fertilize the Morytania herb patch using Lunar Magic.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 5
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "MAGIC",
+            "level": 83
+          },
+          {
+            "quest": "LUNAR_DIPLOMACY",
+            "state": "FINISHED"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "EARTH_RUNE",
+          "qty": 15
+        },
+        {
+          "item": "ASTRAL_RUNE",
+          "qty": 3
+        },
+        {
+          "item": "NATURE_RUNE",
+          "qty": 2
+        }
+      ],
+      "steps": [
+        "Switch to the Lunar spellbook.",
+        "Cast Fertile Soil on the herb patch."
+      ],
+      "location": "Herb patch west of Port Phasmatys",
+      "wiki": "https://oldschool.runescape.wiki/w/Morytania"
+    },
+    {
+      "id": "morytania_elite_04",
+      "tier": "ELITE",
+      "text": "Craft a Black dragonhide body in Canifis bank.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 6
+      },
+      "requires": {
+        "skill": "CRAFTING",
+        "level": 84
+      },
+      "items": [
+        {
+          "item": "BLACK_DRAGON_LEATHER",
+          "qty": 3
+        },
+        {
+          "item": "NEEDLE"
+        },
+        {
+          "item": "THREAD"
+        }
+      ],
+      "steps": [
+        "Stand in the Canifis bank.",
+        "Craft a black dragonhide body."
+      ],
+      "notes": [
+        "A costume needle replaces the needle and thread."
+      ],
+      "location": "Canifis bank",
+      "wiki": "https://oldschool.runescape.wiki/w/Black_d%27hide_body"
+    },
+    {
+      "id": "morytania_elite_05",
+      "tier": "ELITE",
+      "text": "Kill an Abyssal demon in the Slayer Tower.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 7
+      },
+      "requires": {
+        "skill": "SLAYER",
+        "level": 85
+      },
+      "items": [
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Climb to the top floor of the Slayer Tower.",
+        "Kill an abyssal demon."
+      ],
+      "notes": [
+        "The ones on the top floor don't need a Slayer task. The ones in the basement do."
+      ],
+      "location": "Slayer Tower, top floor",
+      "wiki": "https://oldschool.runescape.wiki/w/Abyssal_demon"
+    },
+    {
+      "id": "morytania_elite_06",
+      "tier": "ELITE",
+      "text": "Loot the Barrows chest while wearing any complete barrows set.",
+      "done": {
+        "var": "MORYTANIA_2",
+        "bit": 8
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "DEFENCE",
+            "level": 70,
+            "boostable": false
+          },
+          {
+            "any": [
+              {
+                "all": [
+                  {
+                    "skill": "ATTACK",
+                    "level": 70,
+                    "boostable": false
+                  },
+                  {
+                    "skill": "MAGIC",
+                    "level": 70,
+                    "boostable": false
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "skill": "ATTACK",
+                    "level": 70,
+                    "boostable": false
+                  },
+                  {
+                    "skill": "STRENGTH",
+                    "level": 70,
+                    "boostable": false
+                  }
+                ]
+              },
+              {
+                "skill": "ATTACK",
+                "level": 70,
+                "boostable": false
+              },
+              {
+                "skill": "RANGED",
+                "level": 70,
+                "boostable": false
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "FOOD",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Wear any complete barrows set, including its weapon.",
+        "Fight through the brothers' tunnels and loot the chest."
+      ],
+      "notes": [
+        "Guthan's and Verac's need 70 Attack, Karil's 70 Ranged, Ahrim's 70 Attack and Magic, Dharok's and Torag's 70 Attack and Strength."
+      ],
+      "location": "Barrows",
+      "wiki": "https://oldschool.runescape.wiki/w/Barrows_chest"
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+  "region": "VARROCK",
+  "name": "Varrock",
+  "journalTitle": "Varrock Tasks",
+  "wiki": "https://oldschool.runescape.wiki/w/Varrock_Diary",
+  "tasks": [
+    {
+      "id": "varrock_easy_01",
+      "tier": "EASY",
+      "text": "Browse Thessalia's store.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 1
+      },
+      "steps": [
+        "Go to Thessalia's clothes shop, south-west of Varrock Square.",
+        "Trade Thessalia to open the shop."
+      ],
+      "location": "Thessalia's Fine Clothes, Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Thessalia%27s_Fine_Clothes"
+    },
+    {
+      "id": "varrock_easy_02",
+      "tier": "EASY",
+      "text": "Have Aubury teleport you to the Essence mine.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 2
+      },
+      "requires": {
+        "quest": "RUNE_MYSTERIES",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Go to Aubury's rune shop in south-east Varrock.",
+        "Right-click Aubury and choose the teleport option."
+      ],
+      "location": "Aubury's Rune Shop, Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Aubury"
+    },
+    {
+      "id": "varrock_easy_03",
+      "tier": "EASY",
+      "text": "Mine some Iron in the south-east mining patch near Varrock.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 3
+      },
+      "requires": {
+        "skill": "MINING",
+        "level": 15
+      },
+      "items": [
+        {
+          "item": "ANY_PICKAXE"
+        }
+      ],
+      "steps": [
+        "Go to the mine south-east of Varrock.",
+        "Mine an iron rock until you get an ore."
+      ],
+      "location": "South-east Varrock mine",
+      "wiki": "https://oldschool.runescape.wiki/w/South-east_Varrock_mine"
+    },
+    {
+      "id": "varrock_easy_04",
+      "tier": "EASY",
+      "text": "Make a normal plank at the Sawmill.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 4
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 100
+        },
+        {
+          "item": "LOGS",
+          "note": "The dying tree here gives logs and counts for another easy task."
+        }
+      ],
+      "steps": [
+        "Bring logs to the Lumber Yard north-east of Varrock.",
+        "Have the Sawmill operator turn them into a plank."
+      ],
+      "location": "Lumber Yard, north-east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Sawmill"
+    },
+    {
+      "id": "varrock_easy_05",
+      "tier": "EASY",
+      "text": "Enter the second level of the Stronghold of Security.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 5
+      },
+      "steps": [
+        "Climb down the hole in the centre of Barbarian Village.",
+        "Work through the first floor, answering the security questions at the doors. Bring food at low combat levels.",
+        "Climb down the ladder to the second floor."
+      ],
+      "location": "Stronghold of Security, Barbarian Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Stronghold_of_Security"
+    },
+    {
+      "id": "varrock_easy_06",
+      "tier": "EASY",
+      "text": "Jump over the fence south of Varrock.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 6
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 13
+      },
+      "steps": [
+        "Go to the fence on the path south of Varrock.",
+        "Jump over it."
+      ],
+      "location": "South of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Fence_(Varrock)"
+    },
+    {
+      "id": "varrock_easy_07",
+      "tier": "EASY",
+      "text": "Chop down a dying tree in the Lumber Yard.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 7
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "COINS",
+          "qty": 100,
+          "optional": true,
+          "note": "To make the logs into a plank for another easy task."
+        }
+      ],
+      "steps": [
+        "Go to the Lumber Yard north-east of Varrock.",
+        "Chop one of the dying trees."
+      ],
+      "location": "Lumber Yard, north-east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Dying_tree"
+    },
+    {
+      "id": "varrock_easy_08",
+      "tier": "EASY",
+      "text": "Buy a newspaper.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 8
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Talk to Benny in Varrock Square.",
+        "Ask for a newspaper and pay 50 coins."
+      ],
+      "location": "Varrock Square",
+      "wiki": "https://oldschool.runescape.wiki/w/Newspaper"
+    },
+    {
+      "id": "varrock_easy_09",
+      "tier": "EASY",
+      "text": "Give a dog a bone!",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 9
+      },
+      "items": [
+        {
+          "item": "BONES"
+        }
+      ],
+      "steps": [
+        "Find a stray dog wandering around Varrock. Hop worlds if there isn't one nearby.",
+        "Use the bones on it."
+      ],
+      "notes": [
+        "It doesn't count if you do it during the investigation part of Children of the Sun."
+      ],
+      "location": "Varrock streets",
+      "wiki": "https://oldschool.runescape.wiki/w/Stray_dog"
+    },
+    {
+      "id": "varrock_easy_10",
+      "tier": "EASY",
+      "text": "Spin a bowl on the pottery wheel and fire it in the oven in Barb Village.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 10
+      },
+      "requires": {
+        "skill": "CRAFTING",
+        "level": 8
+      },
+      "items": [
+        {
+          "item": "SOFT_CLAY"
+        }
+      ],
+      "steps": [
+        "Take soft clay to the pottery house in Barbarian Village.",
+        "Use the wheel to make an unfired bowl.",
+        "Fire that bowl in the oven in the same room, without leaving in between."
+      ],
+      "location": "Barbarian Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Bowl"
+    },
+    {
+      "id": "varrock_easy_11",
+      "tier": "EASY",
+      "text": "Speak to Haig Halen after obtaining at least 50 Kudos.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 11
+      },
+      "requires": {
+        "var": "KUDOS",
+        "min": 50,
+        "label": "Kudos"
+      },
+      "steps": [
+        "Earn 50 kudos from Varrock Museum activities, quests and fossils.",
+        "Talk to Curator Haig Halen on the museum's ground floor."
+      ],
+      "location": "Varrock Museum",
+      "wiki": "https://oldschool.runescape.wiki/w/Kudos"
+    },
+    {
+      "id": "varrock_easy_12",
+      "tier": "EASY",
+      "text": "Craft some Earth runes from Essence.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 12
+      },
+      "requires": {
+        "skill": "RUNECRAFT",
+        "level": 9
+      },
+      "items": [
+        {
+          "item": "ESSENCE"
+        },
+        {
+          "item": "EARTH_ALTAR_ACCESS",
+          "note": "You can also reach the altar through the Abyss."
+        }
+      ],
+      "steps": [
+        "Bring essence to the earth altar north-east of Varrock.",
+        "Enter the altar and craft the runes."
+      ],
+      "location": "Earth Altar, north-east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Earth_Altar",
+      "unverified": [
+        "Quest Helper lists Rune Mysteries as a requirement for this tier; the wiki and RuneLite only list it for the Aubury task."
+      ]
+    },
+    {
+      "id": "varrock_easy_13",
+      "tier": "EASY",
+      "text": "Catch some trout in the River Lum at Barbarian Village.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 13
+      },
+      "requires": {
+        "skill": "FISHING",
+        "level": 20
+      },
+      "items": [
+        {
+          "item": "FLY_FISHING_ROD"
+        },
+        {
+          "item": "FEATHER",
+          "qty": 10,
+          "note": "One per fish; 10 is a safe amount."
+        }
+      ],
+      "steps": [
+        "Go to the fishing spots on the river east of Barbarian Village.",
+        "Lure until you catch a trout."
+      ],
+      "location": "Barbarian Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Trout"
+    },
+    {
+      "id": "varrock_easy_14",
+      "tier": "EASY",
+      "text": "Steal from the Tea stall in Varrock.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 14
+      },
+      "requires": {
+        "skill": "THIEVING",
+        "level": 5
+      },
+      "steps": [
+        "Go to the tea stall in eastern Varrock.",
+        "Steal from it."
+      ],
+      "location": "Eastern Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Tea_stall"
+    },
+    {
+      "id": "varrock_medium_01",
+      "tier": "MEDIUM",
+      "text": "Have the Apothecary in Varrock make you a strength potion.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 15
+      },
+      "items": [
+        {
+          "item": "LIMPWURT_ROOT"
+        },
+        {
+          "item": "RED_SPIDERS_EGGS"
+        },
+        {
+          "item": "COINS",
+          "qty": 5
+        }
+      ],
+      "steps": [
+        "Take the ingredients to the Apothecary in south-west Varrock.",
+        "Ask for a strength potion."
+      ],
+      "location": "Apothecary, Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Apothecary"
+    },
+    {
+      "id": "varrock_medium_02",
+      "tier": "MEDIUM",
+      "text": "Enter the Champions' Guild.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 16
+      },
+      "requires": {
+        "questPoints": 32
+      },
+      "steps": [
+        "Go to the Champions' Guild, south-west of Varrock.",
+        "Walk in through the front door."
+      ],
+      "location": "Champions' Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Champions%27_Guild"
+    },
+    {
+      "id": "varrock_medium_03",
+      "tier": "MEDIUM",
+      "text": "Select a colour for your kitten.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 18
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "GERTRUDES_CAT",
+            "state": "FINISHED"
+          },
+          {
+            "quest": "GARDEN_OF_TRANQUILLITY",
+            "state": "PARTIAL",
+            "note": "far enough to have the Ring of charos(a)"
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 100
+        },
+        {
+          "item": "RING_OF_CHAROS_A",
+          "note": "Must be worn."
+        }
+      ],
+      "steps": [
+        "Make sure you don't have a cat or kitten already: shoo it away or store it in your house's menagerie.",
+        "Wear the Ring of charos(a) and talk to Gertrude, west of Varrock.",
+        "Ask for another kitten and use the charm option to pick its colour."
+      ],
+      "location": "Gertrude's house, west of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Kitten",
+      "unverified": [
+        "The exact Garden of Tranquillity stage isn't confirmed, so a quest in progress shows as Needs checking."
+      ]
+    },
+    {
+      "id": "varrock_medium_04",
+      "tier": "MEDIUM",
+      "text": "Use the spirit tree north of Varrock.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 19
+      },
+      "requires": {
+        "quest": "TREE_GNOME_VILLAGE",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Go to the spirit tree in the north-east corner of the Grand Exchange.",
+        "Travel with it to any destination."
+      ],
+      "location": "Grand Exchange",
+      "wiki": "https://oldschool.runescape.wiki/w/Spirit_tree"
+    },
+    {
+      "id": "varrock_medium_05",
+      "tier": "MEDIUM",
+      "text": "Perform the 4 emotes from the Stronghold of Security.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 20
+      },
+      "requires": {
+        "any": [
+          {
+            "all": [
+              {
+                "var": "EMOTE_FLAP",
+                "min": 1,
+                "label": "Flap emote"
+              },
+              {
+                "var": "EMOTE_SLAP_HEAD",
+                "min": 1,
+                "label": "Slap Head emote"
+              },
+              {
+                "var": "EMOTE_IDEA",
+                "min": 1,
+                "label": "Idea emote"
+              },
+              {
+                "var": "EMOTE_STAMP",
+                "min": 1,
+                "label": "Stamp emote"
+              }
+            ]
+          },
+          {
+            "check": "Jagex Account, or the older RuneScape Authenticator (needed to unlock the emotes)"
+          }
+        ]
+      },
+      "steps": [
+        "If you don't have the emotes, claim the reward on each of the four floors of the Stronghold of Security.",
+        "Perform Flap, Slap Head, Idea and Stamp."
+      ],
+      "location": "Stronghold of Security, Barbarian Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Stronghold_of_Security",
+      "unverified": [
+        "The client can't tell the plugin whether you have a Jagex Account or authenticator, so this shows as Needs checking until all four emotes are unlocked."
+      ]
+    },
+    {
+      "id": "varrock_medium_06",
+      "tier": "MEDIUM",
+      "text": "Enter the Tolna dungeon after completing A Soul's Bane.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 21
+      },
+      "requires": {
+        "quest": "A_SOULS_BANE",
+        "state": "FINISHED"
+      },
+      "steps": [
+        "Go to the rift east of Varrock.",
+        "Climb down into it."
+      ],
+      "location": "Tolna's rift, east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Tolna%27s_rift"
+    },
+    {
+      "id": "varrock_medium_07",
+      "tier": "MEDIUM",
+      "text": "Teleport to the digsite using a Digsite pendant.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 22
+      },
+      "requires": {
+        "quest": "THE_DIG_SITE",
+        "state": "FINISHED"
+      },
+      "items": [
+        {
+          "item": "DIGSITE_PENDANT",
+          "note": "A mounted pendant in any player-owned house also works."
+        }
+      ],
+      "steps": [
+        "Rub the pendant and choose the Digsite."
+      ],
+      "notes": [
+        "Making your own first pendant needs 49 Magic, the clean necklace and Lvl-3 Enchant."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Digsite_pendant"
+    },
+    {
+      "id": "varrock_medium_08",
+      "tier": "MEDIUM",
+      "text": "Cast the teleport to Varrock spell.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 23
+      },
+      "requires": {
+        "skill": "MAGIC",
+        "level": 25
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE"
+        },
+        {
+          "item": "AIR_RUNE",
+          "qty": 3,
+          "note": "Or an air staff."
+        },
+        {
+          "item": "FIRE_RUNE",
+          "note": "Or a fire staff."
+        }
+      ],
+      "steps": [
+        "Switch to the standard spellbook.",
+        "Cast Varrock Teleport. A teleport tablet is not the spell."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Varrock_Teleport"
+    },
+    {
+      "id": "varrock_medium_09",
+      "tier": "MEDIUM",
+      "text": "Get a Slayer task from Vannaka.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 24
+      },
+      "requires": {
+        "combat": 40
+      },
+      "steps": [
+        "Finish or cancel your current Slayer task.",
+        "Go to Vannaka in Edgeville Dungeon and ask for an assignment."
+      ],
+      "location": "Edgeville Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Vannaka"
+    },
+    {
+      "id": "varrock_medium_10",
+      "tier": "MEDIUM",
+      "text": "Make 20 Mahogany Planks in one go.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 25
+      },
+      "items": [
+        {
+          "item": "MAHOGANY_LOGS",
+          "qty": 20
+        },
+        {
+          "item": "COINS",
+          "qty": 30000
+        }
+      ],
+      "steps": [
+        "Take all 20 logs and the coins to the Sawmill operator.",
+        "Convert all 20 in a single purchase."
+      ],
+      "location": "Lumber Yard, north-east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Mahogany_plank"
+    },
+    {
+      "id": "varrock_medium_11",
+      "tier": "MEDIUM",
+      "text": "Pick a White tree fruit.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 26
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "GARDEN_OF_TRANQUILLITY",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "FARMING",
+            "level": 25,
+            "boostable": false
+          }
+        ]
+      },
+      "steps": [
+        "Go to the garden on the east side of Varrock Palace.",
+        "Pick a fruit from the white tree."
+      ],
+      "location": "Varrock Palace garden",
+      "wiki": "https://oldschool.runescape.wiki/w/White_tree_fruit",
+      "unverified": [
+        "Quest Helper says 25 Farming can't be boosted here. The wiki doesn't say."
+      ]
+    },
+    {
+      "id": "varrock_medium_12",
+      "tier": "MEDIUM",
+      "text": "Use the balloon to travel from Varrock.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 27
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "ENLIGHTENED_JOURNEY",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 40
+          },
+          {
+            "skill": "FARMING",
+            "level": 30
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "BALLOON_LOGS",
+          "note": "The type depends on the destination."
+        },
+        {
+          "item": "WILLOW_LOGS",
+          "qty": 11,
+          "optional": true,
+          "note": "Only if you haven't unlocked the Varrock balloon; you first fly to it from Entrana."
+        }
+      ],
+      "steps": [
+        "If the Varrock balloon isn't unlocked, talk to Augustine on Entrana and fly to Varrock.",
+        "Use the balloon basket east of Varrock, near the Lumber Yard, and pick any destination."
+      ],
+      "location": "East of Varrock, near the Lumber Yard",
+      "wiki": "https://oldschool.runescape.wiki/w/Balloon_transport_system",
+      "unverified": [
+        "30 Farming is listed by the wiki and Quest Helper but not by RuneLite.",
+        "To unlock the Varrock balloon the wiki says 10 willow logs and Quest Helper says 11; the higher number is shown."
+      ]
+    },
+    {
+      "id": "varrock_medium_13",
+      "tier": "MEDIUM",
+      "text": "Complete a lap of the Varrock Agility course.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 28
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 30
+      },
+      "steps": [
+        "Climb the rough wall just east of Varrock Square.",
+        "Finish a full lap of the rooftop course."
+      ],
+      "location": "Varrock Rooftop Course",
+      "wiki": "https://oldschool.runescape.wiki/w/Varrock_Rooftop_Course"
+    },
+    {
+      "id": "varrock_hard_01",
+      "tier": "HARD",
+      "text": "Trade furs with the Fancy Dress Seller for a spottier cape and equip it.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 29
+      },
+      "requires": {
+        "skill": "HUNTER",
+        "level": 66,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "DASHING_KEBBIT_FUR",
+          "qty": 2,
+          "note": "Catching your own takes 69 Hunter, which can be boosted."
+        },
+        {
+          "item": "COINS",
+          "qty": 800
+        }
+      ],
+      "steps": [
+        "Take the furs and coins to the Fancy Dress Seller in south-east Varrock.",
+        "Have a spottier cape made, then equip it before leaving the shop."
+      ],
+      "location": "Fancy Clothes Store, Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Spottier_cape",
+      "unverified": [
+        "Ironmen effectively need 69 Hunter to get the furs. That is shown as an item note and isn't part of the status."
+      ]
+    },
+    {
+      "id": "varrock_hard_02",
+      "tier": "HARD",
+      "text": "Speak to Orlando Smith when you have achieved 153 Kudos.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 30
+      },
+      "requires": {
+        "var": "KUDOS",
+        "min": 153,
+        "label": "Kudos"
+      },
+      "steps": [
+        "Earn 153 kudos from museum activities, quests and fossils.",
+        "Go down the stairs in Varrock Museum and talk to Orlando Smith."
+      ],
+      "location": "Varrock Museum basement",
+      "wiki": "https://oldschool.runescape.wiki/w/Kudos"
+    },
+    {
+      "id": "varrock_hard_03",
+      "tier": "HARD",
+      "text": "Make a Waka canoe near Edgeville.",
+      "done": {
+        "var": "VARROCK_1",
+        "bit": 31
+      },
+      "requires": {
+        "skill": "WOODCUTTING",
+        "level": 57
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        }
+      ],
+      "steps": [
+        "Go to the canoe station on the river east of Edgeville.",
+        "Chop the tree, then shape it into a waka."
+      ],
+      "location": "Edgeville canoe station",
+      "wiki": "https://oldschool.runescape.wiki/w/Waka_canoe"
+    },
+    {
+      "id": "varrock_hard_04",
+      "tier": "HARD",
+      "text": "Teleport to Paddewwa.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 0
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "DESERT_TREASURE_I",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "MAGIC",
+            "level": 54
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "LAW_RUNE",
+          "qty": 2
+        },
+        {
+          "item": "AIR_RUNE",
+          "note": "Or an air staff."
+        },
+        {
+          "item": "FIRE_RUNE",
+          "note": "Or a fire staff."
+        }
+      ],
+      "steps": [
+        "Switch to Ancient Magicks.",
+        "Cast Paddewwa Teleport."
+      ],
+      "location": "Anywhere",
+      "wiki": "https://oldschool.runescape.wiki/w/Paddewwa_Teleport"
+    },
+    {
+      "id": "varrock_hard_05",
+      "tier": "HARD",
+      "text": "Teleport to Barbarian Village with a skull sceptre.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 1
+      },
+      "items": [
+        {
+          "item": "SKULL_SCEPTRE",
+          "note": "Built from four parts dropped by monsters in the Stronghold of Security."
+        }
+      ],
+      "steps": [
+        "If you don't have a sceptre, collect a part from each floor of the Stronghold: minotaurs, flesh crawlers, catablepon, then ankou.",
+        "Join the skull halves, join the sceptre halves, then combine the two.",
+        "Invoke the sceptre to teleport."
+      ],
+      "location": "Stronghold of Security, Barbarian Village",
+      "wiki": "https://oldschool.runescape.wiki/w/Skull_sceptre"
+    },
+    {
+      "id": "varrock_hard_06",
+      "tier": "HARD",
+      "text": "Chop some yew logs in Varrock and burn them at the top of the Varrock church.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 2
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "WOODCUTTING",
+            "level": 60
+          },
+          {
+            "skill": "FIREMAKING",
+            "level": 60
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "TINDERBOX"
+        }
+      ],
+      "steps": [
+        "Chop the yew tree beside the church in north-east Varrock. A yew grown in a tree patch doesn't count.",
+        "Climb to the top of the church.",
+        "Light those logs there."
+      ],
+      "notes": [
+        "Making progress on another task between chopping and burning resets this one."
+      ],
+      "location": "Varrock church",
+      "wiki": "https://oldschool.runescape.wiki/w/Varrock_church"
+    },
+    {
+      "id": "varrock_hard_07",
+      "tier": "HARD",
+      "text": "Have the Varrock estate agent decorate your house with Fancy Stone.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 3
+      },
+      "requires": {
+        "skill": "CONSTRUCTION",
+        "level": 50,
+        "boostable": false
+      },
+      "items": [
+        {
+          "item": "COINS",
+          "qty": 25000,
+          "note": "Bring 5,000 more if your house is already Fancy Stone, to change it and back."
+        }
+      ],
+      "steps": [
+        "Talk to the estate agent in Varrock, east of the palace.",
+        "Ask to redecorate and choose Fancy Stone.",
+        "Click through the whole conversation, or it won't count."
+      ],
+      "location": "Varrock estate agent",
+      "wiki": "https://oldschool.runescape.wiki/w/Estate_agent"
+    },
+    {
+      "id": "varrock_hard_08",
+      "tier": "HARD",
+      "text": "Collect at least 2 yew roots from the Tree patch in Varrock Palace.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 4
+      },
+      "requires": {
+        "all": [
+          {
+            "skill": "FARMING",
+            "level": 68
+          },
+          {
+            "skill": "WOODCUTTING",
+            "level": 60
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "YEW_SAPLING"
+        },
+        {
+          "item": "ANY_AXE"
+        },
+        {
+          "item": "SPADE"
+        },
+        {
+          "item": "RAKE",
+          "optional": true,
+          "note": "If the patch has weeds."
+        },
+        {
+          "item": "CACTUS_SPINE",
+          "qty": 10,
+          "optional": true,
+          "note": "Pays the gardener to protect the tree."
+        }
+      ],
+      "steps": [
+        "Plant the yew sapling in the tree patch at Varrock Palace.",
+        "When it has grown, check its health and chop it down.",
+        "Dig up the stump with a spade to get the roots."
+      ],
+      "notes": [
+        "60 Farming is enough to grow the tree, but you need 68 when digging to get more than one root."
+      ],
+      "location": "Varrock Palace tree patch",
+      "wiki": "https://oldschool.runescape.wiki/w/Yew_roots"
+    },
+    {
+      "id": "varrock_hard_09",
+      "tier": "HARD",
+      "text": "Pray at the altar in Varrock palace with Smite active.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 5
+      },
+      "requires": {
+        "skill": "PRAYER",
+        "level": 52,
+        "boostable": false
+      },
+      "steps": [
+        "Go upstairs in Varrock Palace to the altar.",
+        "Turn on Smite, then pray at the altar."
+      ],
+      "location": "Varrock Palace, upstairs",
+      "wiki": "https://oldschool.runescape.wiki/w/Smite"
+    },
+    {
+      "id": "varrock_hard_10",
+      "tier": "HARD",
+      "text": "Squeeze through the obstacle pipe in Edgeville dungeon.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 6
+      },
+      "requires": {
+        "skill": "AGILITY",
+        "level": 51
+      },
+      "steps": [
+        "Enter Edgeville Dungeon.",
+        "Go to the pipe near Vannaka and squeeze through."
+      ],
+      "location": "Edgeville Dungeon",
+      "wiki": "https://oldschool.runescape.wiki/w/Obstacle_pipe_(Edgeville_Dungeon)"
+    },
+    {
+      "id": "varrock_elite_01",
+      "tier": "ELITE",
+      "text": "Create a super combat potion in Varrock west bank.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 7
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "DRUIDIC_RITUAL",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "HERBLORE",
+            "level": 90
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "SUPER_ATTACK_4"
+        },
+        {
+          "item": "SUPER_STRENGTH_4"
+        },
+        {
+          "item": "SUPER_DEFENCE_4"
+        },
+        {
+          "item": "TORSTOL"
+        }
+      ],
+      "steps": [
+        "Stand inside Varrock west bank.",
+        "Combine the three potions and the torstol."
+      ],
+      "location": "Varrock west bank",
+      "wiki": "https://oldschool.runescape.wiki/w/Super_combat_potion"
+    },
+    {
+      "id": "varrock_elite_02",
+      "tier": "ELITE",
+      "text": "Use Lunar magic to make 20 mahogany planks at the Lumberyard.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 8
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "DREAM_MENTOR",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "MAGIC",
+            "level": 86
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "MAHOGANY_LOGS",
+          "qty": 20
+        },
+        {
+          "item": "COINS",
+          "qty": 21000
+        },
+        {
+          "item": "NATURE_RUNE",
+          "qty": 20
+        },
+        {
+          "item": "ASTRAL_RUNE",
+          "qty": 40
+        },
+        {
+          "item": "EARTH_RUNE",
+          "qty": 300,
+          "note": "Or an earth staff."
+        }
+      ],
+      "steps": [
+        "Switch to the Lunar spellbook.",
+        "Go inside the Lumber Yard, past the fence.",
+        "Cast Plank Make until you have made 20 mahogany planks."
+      ],
+      "location": "Lumber Yard, north-east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Plank_Make"
+    },
+    {
+      "id": "varrock_elite_03",
+      "tier": "ELITE",
+      "text": "Bake a summer pie in the Cooking Guild.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 9
+      },
+      "requires": {
+        "skill": "COOKING",
+        "level": 95
+      },
+      "items": [
+        {
+          "item": "RAW_SUMMER_PIE"
+        },
+        {
+          "item": "COOKING_GUILD_ACCESS",
+          "note": "Must be worn to enter."
+        }
+      ],
+      "steps": [
+        "Wear your guild entry item and enter the Cooks' Guild, west of Varrock.",
+        "Bake the pie on a range there. It can burn, so bring spares or use Bake Pie."
+      ],
+      "location": "Cooks' Guild",
+      "wiki": "https://oldschool.runescape.wiki/w/Summer_pie"
+    },
+    {
+      "id": "varrock_elite_04",
+      "tier": "ELITE",
+      "text": "Smith and fletch ten rune darts within Varrock.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 10
+      },
+      "requires": {
+        "all": [
+          {
+            "quest": "THE_TOURIST_TRAP",
+            "state": "FINISHED"
+          },
+          {
+            "skill": "SMITHING",
+            "level": 89
+          },
+          {
+            "skill": "FLETCHING",
+            "level": 81
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "RUNITE_BAR"
+        },
+        {
+          "item": "FEATHER",
+          "qty": 10
+        },
+        {
+          "item": "HAMMER"
+        }
+      ],
+      "steps": [
+        "Smith rune dart tips at the anvil next to Varrock west bank.",
+        "Add the feathers to those tips before leaving."
+      ],
+      "location": "Anvil by Varrock west bank",
+      "wiki": "https://oldschool.runescape.wiki/w/Rune_dart"
+    },
+    {
+      "id": "varrock_elite_05",
+      "tier": "ELITE",
+      "text": "Craft 100 or more earth runes simultaneously from Essence without the use of Extracts.",
+      "done": {
+        "var": "VARROCK_2",
+        "bit": 11
+      },
+      "requires": {
+        "any": [
+          {
+            "skill": "RUNECRAFT",
+            "level": 78
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 52
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 2,
+                "label": "Raiments of the Eye pieces"
+              }
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "item": "ESSENCE",
+          "qty": 28,
+          "note": "25 is enough at 78 Runecraft."
+        },
+        {
+          "item": "EARTH_ALTAR_ACCESS",
+          "note": "You can also reach the altar through the Abyss."
+        }
+      ],
+      "steps": [
+        "Fill your inventory with essence. Don't use runic extracts.",
+        "If you're below 78 Runecraft, wear your Raiments of the Eye.",
+        "Craft everything at the earth altar in one click."
+      ],
+      "location": "Earth Altar, north-east of Varrock",
+      "wiki": "https://oldschool.runescape.wiki/w/Earth_rune",
+      "unverified": [
+        "For the 52 Runecraft route the wiki says two or more Raiments pieces; Quest Helper asks for the full set.",
+        "Quest Helper also lists Rune Mysteries; the wiki and RuneLite don't."
+      ]
+    }
+  ]
+}
