@@ -18,7 +18,11 @@ stopping you from doing the rest. It covers all 492 tasks in the 12 diaries.
 | Missing requirements | Something is missing; the task lists what. |
 | Needs checking | The game doesn't tell the plugin enough, such as how far you are in a quest. |
 
-Items never change a status. They are listed with where they were last seen: worn, in your inventory, or
+A task's details list every boost that is enough for each missing level and where you have it, including
+spicy stews with the spice they need. For the tasks where Raiments of the Eye lower the Runecraft level, the
+pieces you own do count.
+
+Other items never change a status. They are listed with where they were last seen: worn, in your inventory, or
 in your bank the last time you opened it.
 
 ## Settings

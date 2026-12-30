@@ -8,7 +8,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.stream.Collectors;
 import lombok.Data;
-import net.runelite.api.Quest;
 import net.runelite.api.Skill;
 
 /**
@@ -17,17 +16,12 @@ import net.runelite.api.Skill;
 @Data
 public class TaskQuery
 {
-	public static final int MAX_LEVEL = 99;
-
 	private String search = "";
 	/** A region id, or empty for all of them. */
 	private String region = "";
 	private Tier tier;
 	private TaskStatus status;
 	private Skill skill;
-	private int minLevel;
-	private int maxLevel = MAX_LEVEL;
-	private Quest quest;
 	private boolean hideCompleted = true;
 	private TaskSort sort = TaskSort.REGION;
 
@@ -70,20 +64,7 @@ public class TaskQuery
 			&& (status == null || view.getStatus() == status)
 			// Asking for completed tasks wins over hiding them
 			&& (!hideCompleted || status == TaskStatus.COMPLETED || view.getStatus() != TaskStatus.COMPLETED)
-			&& levelMatches(task)
-			&& (quest == null || TaskFacts.find(task, Requirements.QuestProgress.class).stream()
-				.anyMatch(progress -> progress.getQuest() == quest));
-	}
-
-	/** The range is about the chosen skill, or about the highest level needed when there is none. */
-	private boolean levelMatches(DiaryTask task)
-	{
-		if (skill != null)
-		{
-			return TaskFacts.usesSkill(task, skill, minLevel, maxLevel);
-		}
-		int highest = TaskFacts.highestLevel(task);
-		return highest >= minLevel && highest <= maxLevel;
+			&& (skill == null || TaskFacts.usesSkill(task, skill, 0));
 	}
 
 	/** Every word has to be somewhere in the task, its region, or the skills, quests and items it needs. */
@@ -117,8 +98,6 @@ public class TaskQuery
 		count += tier == null ? 0 : 1;
 		count += status == null ? 0 : 1;
 		count += skill == null ? 0 : 1;
-		count += minLevel == 0 && maxLevel == MAX_LEVEL ? 0 : 1;
-		count += quest == null ? 0 : 1;
 		count += hideCompleted ? 1 : 0;
 		return count;
 	}
@@ -129,8 +108,6 @@ public class TaskQuery
 		search = search == null ? "" : search;
 		region = region == null ? "" : region;
 		sort = sort == null ? TaskSort.REGION : sort;
-		minLevel = Math.max(0, Math.min(MAX_LEVEL, minLevel));
-		maxLevel = Math.max(minLevel, Math.min(MAX_LEVEL, maxLevel));
 		return this;
 	}
 }

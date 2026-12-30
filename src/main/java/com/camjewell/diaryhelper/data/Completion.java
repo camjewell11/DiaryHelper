@@ -1,5 +1,6 @@
 package com.camjewell.diaryhelper.data;
 
+import javax.annotation.Nullable;
 import lombok.Value;
 
 /**
@@ -12,6 +13,12 @@ public class Completion
 	/** Bit index, or -1 when {@link #min} is used. */
 	int bit;
 	int min;
+	/**
+	 * The game's count of completed tasks in the tier, or null. Set when some accounts store the task elsewhere:
+	 * ironmen have their own version of the Pollnivneach teleport.
+	 */
+	@Nullable
+	DiaryVar tierCount;
 
 	public boolean isDone(int value)
 	{

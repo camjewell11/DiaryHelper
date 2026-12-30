@@ -124,7 +124,8 @@ public class DiaryLoader
 		check((json.bit == null) != (json.min == null), id, "completion needs either a bit or a minimum");
 		check(json.bit == null || json.bit >= 0 && json.bit < 32, id, "bit out of range");
 		check(json.min == null || json.min > 0, id, "minimum must be positive");
-		return new Completion(json.var, json.bit == null ? -1 : json.bit, json.min == null ? 0 : json.min);
+		return new Completion(json.var, json.bit == null ? -1 : json.bit, json.min == null ? 0 : json.min,
+			json.tierCount);
 	}
 
 	private static List<Requirement> children(List<RequirementJson> list, String id)
@@ -265,6 +266,7 @@ public class DiaryLoader
 		DiaryVar var;
 		Integer bit;
 		Integer min;
+		DiaryVar tierCount;
 	}
 
 	private static class ItemJson

@@ -85,20 +85,10 @@ public class TaskQueryTest
 	}
 
 	@Test
-	public void filtersByQuestSkillAndLevel()
+	public void filtersBySkill()
 	{
-		query.setQuest(Quest.PRIEST_IN_PERIL);
-		expect("quest");
-		query.setQuest(null);
 		query.setSkill(Skill.MAGIC);
 		expect("magic", "either");
-		query.setMinLevel(65);
-		expect("either");
-		// Without a skill, the easiest way to do the task counts
-		query.setSkill(null);
-		query.setMinLevel(52);
-		query.setMaxLevel(58);
-		expect("either");
 	}
 
 	@Test
@@ -119,14 +109,12 @@ public class TaskQueryTest
 	{
 		Gson gson = RuneLiteAPI.GSON;
 		query.setSkill(Skill.MAGIC);
-		query.setQuest(Quest.PRIEST_IN_PERIL);
 		query.setSort(TaskSort.STEPS);
 		assertEquals(query, gson.fromJson(gson.toJson(query), TaskQuery.class).repaired());
 
-		TaskQuery damaged = gson.fromJson("{sort:'GONE',search:null,minLevel:80,maxLevel:10}", TaskQuery.class).repaired();
+		TaskQuery damaged = gson.fromJson("{sort:'GONE',search:null,minLevel:80,quest:'PRIEST_IN_PERIL'}", TaskQuery.class).repaired();
 		assertEquals(TaskSort.REGION, damaged.getSort());
 		assertEquals("", damaged.getSearch());
-		assertEquals(80, damaged.getMaxLevel());
 	}
 
 	@Test

@@ -16,6 +16,8 @@ public enum DiaryVar
 	ARDOUGNE_2(false, VarPlayerID.ARDOUNGE_ACHIEVEMENT_DIARY2),
 	DESERT_1(false, VarPlayerID.DESERT_ACHIEVEMENT_DIARY),
 	DESERT_2(false, VarPlayerID.DESERT_ACHIEVEMENT_DIARY2),
+	/** How many medium tasks the game counts as completed. */
+	DESERT_MED_COUNT(true, VarbitID.DESERT_MED_COUNT),
 	FALADOR_1(false, VarPlayerID.FALADOR_ACHIEVEMENT_DIARY),
 	FALADOR_2(false, VarPlayerID.FALADOR_ACHIEVEMENT_DIARY2),
 	FREMENNIK_1(false, VarPlayerID.FREMENNIK_ACHIEVEMENT_DIARY),

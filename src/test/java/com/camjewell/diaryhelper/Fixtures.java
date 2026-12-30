@@ -48,7 +48,7 @@ public final class Fixtures
 
 	public static DiaryTask task(String id, Tier tier, String text, int steps, Requirement... requirements)
 	{
-		return new DiaryTask(id, tier, text, "", new Completion(DiaryVar.VARROCK_1, 1, 0), List.of(requirements),
+		return new DiaryTask(id, tier, text, "", new Completion(DiaryVar.VARROCK_1, 1, 0, null), List.of(requirements),
 			Collections.<ItemNeed>emptyList(), Collections.nCopies(steps, "Step"), List.of(), "Somewhere", "", List.of());
 	}
 

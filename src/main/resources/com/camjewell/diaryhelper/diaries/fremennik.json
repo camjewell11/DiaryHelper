@@ -967,6 +967,7 @@
       "id": "fremennik_elite_02",
       "tier": "ELITE",
       "text": "Craft 56 astral runes simultaneously from Essence without the use of Extracts.",
+      "journalText": "Craft 56 astral runes from Essence simultaneously from Essence without the use of Extracts.",
       "done": {
         "var": "FREMENNIK_2",
         "bit": 0

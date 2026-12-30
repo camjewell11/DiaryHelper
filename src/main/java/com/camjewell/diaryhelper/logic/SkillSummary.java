@@ -58,7 +58,7 @@ public final class SkillSummary
 				continue;
 			}
 			List<DiaryTask> using = open.stream()
-				.filter(task -> TaskFacts.usesSkill(task, skill, level + 1, TaskQuery.MAX_LEVEL))
+				.filter(task -> TaskFacts.usesSkill(task, skill, level + 1))
 				.collect(Collectors.toList());
 			TreeSet<Integer> levels = new TreeSet<>();
 			using.forEach(task -> TaskFacts.find(task, Requirements.SkillLevel.class).stream()
@@ -74,7 +74,10 @@ public final class SkillSummary
 					break;
 				}
 				long ready = ready(using, account.toBuilder().level(skill, next).build());
-				int tasks = (int) using.stream().filter(task -> TaskFacts.usesSkill(task, skill, next, next)).count();
+				int tasks = (int) using.stream()
+					.filter(task -> TaskFacts.find(task, Requirements.SkillLevel.class).stream()
+						.anyMatch(need -> need.getSkill() == skill && need.getLevel() == next))
+					.count();
 				goals.add(new Goal(next, tasks, (int) (ready - readyBefore)));
 				readyBefore = ready;
 			}

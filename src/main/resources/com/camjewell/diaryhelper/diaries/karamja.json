@@ -782,6 +782,7 @@
       "id": "karamja_hard_02",
       "tier": "HARD",
       "text": "Kill a Ket-Zek in the Fight Caves.",
+      "journalText": "Successfully kill a Ket-Zek in the Fight Caves.",
       "done": {
         "var": "KARAMJA_HARD_FIGHTCAVE",
         "min": 1

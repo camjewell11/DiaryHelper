@@ -11,7 +11,7 @@ import net.runelite.api.Skill;
  */
 public class BoostPool
 {
-	private static final Set<Boost> OWN_HOUSE_ONLY = EnumSet.of(Boost.CUP_OF_TEA, Boost.CUP_OF_TEA_TRIMMED);
+	static final Set<Boost> OWN_HOUSE_ONLY = EnumSet.of(Boost.CUP_OF_TEA, Boost.CUP_OF_TEA_TRIMMED);
 
 	private final Set<Boost> enabled = EnumSet.noneOf(Boost.class);
 

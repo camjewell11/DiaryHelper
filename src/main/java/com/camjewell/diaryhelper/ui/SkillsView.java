@@ -5,7 +5,7 @@ import com.camjewell.diaryhelper.logic.SkillSummary;
 import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.Color;
 import java.util.List;
-import java.util.function.BiConsumer;
+import java.util.function.Consumer;
 import javax.swing.BorderFactory;
 import javax.swing.Box;
 import javax.swing.JPanel;
@@ -25,7 +25,7 @@ final class SkillsView
 	{
 	}
 
-	static void build(JPanel content, DiaryView view, BiConsumer<Skill, Integer> openTasks)
+	static void build(JPanel content, DiaryView view, Consumer<Skill> openTasks)
 	{
 		if (view.getAccount() == null)
 		{
@@ -34,7 +34,7 @@ final class SkillsView
 		}
 		List<SkillSummary.SkillGoals> skills = SkillSummary.of(view, GOALS_PER_SKILL);
 		content.add(Ui.small(skills.isEmpty() ? "No open task needs a higher level."
-			: "Next levels that open tasks need. Click one to see them.", Ui.MUTED, Ui.CONTENT_WIDTH));
+			: "Next levels that open tasks need. Click one to see the skill's tasks.", Ui.MUTED, Ui.CONTENT_WIDTH));
 
 		int width = Ui.CONTENT_WIDTH - 16;
 		for (SkillSummary.SkillGoals skill : skills)
@@ -50,7 +50,7 @@ final class SkillsView
 					+ (goal.getReady() > 0 ? ", " + goal.getReady() + " you could then do" : "");
 				JTextArea line = Ui.small(text,
 					goal.getReady() > 0 ? Ui.color(TaskStatus.CAN_DO) : ColorScheme.LIGHT_GRAY_COLOR, width);
-				Ui.onClick(line, () -> openTasks.accept(skill.getSkill(), goal.getLevel()));
+				Ui.onClick(line, () -> openTasks.accept(skill.getSkill()));
 				card.add(line);
 			}
 			content.add(Box.createVerticalStrut(6));

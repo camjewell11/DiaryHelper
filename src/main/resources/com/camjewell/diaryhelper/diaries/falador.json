@@ -1041,6 +1041,31 @@
             "all": [
               {
                 "skill": "RUNECRAFT",
+                "level": 77
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 1,
+                "label": "Raiments of the Eye piece"
+              },
+              {
+                "gear": [
+                  "LANTERN_BOOSTING"
+                ],
+                "count": 1,
+                "label": "abyssal lantern lit with willow, magic or redwood logs"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
                 "level": 66
               },
               {
@@ -1092,10 +1117,7 @@
         "Extracts don't count."
       ],
       "location": "Air Altar",
-      "wiki": "https://oldschool.runescape.wiki/w/Air_rune",
-      "unverified": [
-        "The wiki also allows 77 Runecraft with one Raiments piece and a lit abyssal lantern. That option isn't checked."
-      ]
+      "wiki": "https://oldschool.runescape.wiki/w/Air_rune"
     },
     {
       "id": "falador_elite_02",

@@ -58,7 +58,7 @@ final class TaskRow
 
 		if (state.isExpanded(task.getId()))
 		{
-			TaskDetails.build(row, task, account, TEXT_WIDTH);
+			TaskDetails.build(row, task, status == TaskStatus.COMPLETED, account, TEXT_WIDTH);
 		}
 		return row;
 	}

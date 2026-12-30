@@ -132,6 +132,28 @@ public class BundledDataTest
 		}
 	}
 
+	private static Set<String> desert(int tasks, int mediumCount)
+	{
+		DiaryRegion desert = REGIONS.stream().filter(region -> region.getName().equals("Desert")).findFirst().get();
+		return desert.completed(var -> var == DiaryVar.DESERT_1 ? tasks
+			: var == DiaryVar.DESERT_MED_COUNT ? mediumCount : 0);
+	}
+
+	@Test
+	public void ironmenCanCompleteThePollnivneachTeleport()
+	{
+		String teleport = "desert_medium_11";
+		int otherMediumTasks = 0b1011_1111_1111 << 12;
+		// Ironmen: the game counts all 12, but the usual bit stays off
+		assertEquals(12, desert(otherMediumTasks, 12).size());
+		assertTrue(desert(otherMediumTasks, 12).contains(teleport));
+		assertFalse(desert(otherMediumTasks, 11).contains(teleport));
+		assertFalse(desert(1 << 12, 1).contains(teleport));
+		assertEquals(Set.of(teleport), desert(0, 1));
+		// Everyone else has the bit
+		assertEquals(Set.of(teleport), desert(1 << 22, 1));
+	}
+
 	@Test
 	public void malformedDataIsRejected()
 	{

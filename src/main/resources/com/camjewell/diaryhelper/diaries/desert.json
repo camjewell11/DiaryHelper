@@ -505,9 +505,11 @@
       "id": "desert_medium_11",
       "tier": "MEDIUM",
       "text": "Teleport to Pollnivneach with a redirected teleport to house tablet.",
+      "journalText": "Enter your player owned house from Pollnivneach.",
       "done": {
         "var": "DESERT_1",
-        "bit": 22
+        "bit": 22,
+        "tierCount": "DESERT_MED_COUNT"
       },
       "requires": {
         "skill": "CONSTRUCTION",

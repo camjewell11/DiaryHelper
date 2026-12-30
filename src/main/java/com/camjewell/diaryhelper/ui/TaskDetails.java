@@ -1,15 +1,22 @@
 package com.camjewell.diaryhelper.ui;
 
+import com.camjewell.diaryhelper.data.DiaryItem;
 import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.data.ItemNeed;
 import com.camjewell.diaryhelper.logic.AccountSnapshot;
+import com.camjewell.diaryhelper.logic.BoostGuide;
 import com.camjewell.diaryhelper.logic.BoostPool;
 import com.camjewell.diaryhelper.logic.ItemCount;
 import com.camjewell.diaryhelper.logic.Outcome;
 import com.camjewell.diaryhelper.logic.Requirement;
+import com.camjewell.diaryhelper.logic.Requirements;
+import com.camjewell.diaryhelper.logic.TaskFacts;
 import java.awt.Color;
+import java.util.EnumSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Set;
 import javax.swing.Box;
 import javax.swing.JPanel;
 import javax.swing.JTextArea;
@@ -25,7 +32,7 @@ final class TaskDetails
 	{
 	}
 
-	static void build(JPanel parent, DiaryTask task, AccountSnapshot account, int width)
+	static void build(JPanel parent, DiaryTask task, boolean completed, AccountSnapshot account, int width)
 	{
 		if (!task.getRequirements().isEmpty())
 		{
@@ -35,12 +42,17 @@ final class TaskDetails
 				parent.add(requirement(requirement, account, width));
 			}
 		}
+		if (!completed && account != null)
+		{
+			boosts(parent, task, account, width);
+			gear(parent, task, account, width);
+		}
 		if (!task.getItems().isEmpty())
 		{
 			heading(parent, "Items", width);
 			for (ItemNeed need : task.getItems())
 			{
-				item(parent, need, account, width);
+				item(parent, "- ", need, account, width);
 			}
 		}
 		heading(parent, "Steps", width);
@@ -68,12 +80,78 @@ final class TaskDetails
 		return Ui.small("- " + requirement.describe(), color, width);
 	}
 
-	private static void item(JPanel parent, ItemNeed need, AccountSnapshot account, int width)
+	/** Every item whose amount shows in the task's details. */
+	static Set<DiaryItem> items(DiaryTask task, AccountSnapshot account)
+	{
+		Set<DiaryItem> items = EnumSet.noneOf(DiaryItem.class);
+		task.getItems().forEach(need -> items.add(need.getItem()));
+		items.addAll(gear(task));
+		BoostGuide.levels(task.getRequirements(), account).forEach(level -> BoostGuide.options(level, account)
+			.forEach(option -> option.getItems().forEach(need -> items.add(need.getItem()))));
+		return items;
+	}
+
+	private static void boosts(JPanel parent, DiaryTask task, AccountSnapshot account, int width)
+	{
+		for (Requirements.SkillLevel level : BoostGuide.levels(task.getRequirements(), account))
+		{
+			List<BoostGuide.Option> options = BoostGuide.options(level, account);
+			if (options.isEmpty())
+			{
+				continue;
+			}
+			int gap = level.getLevel() - account.getLevels().get(level.getSkill());
+			heading(parent, "Boosts for " + level.getLevel() + " " + level.getSkill().getName() + " (needs +" + gap + ")",
+				width);
+			options.forEach(option -> boost(parent, option, account, width));
+		}
+	}
+
+	private static void boost(JPanel parent, BoostGuide.Option option, AccountSnapshot account, int width)
+	{
+		String text = "- " + option.getName() + (option.isRandom() ? ", up to +" : ", +") + option.getAmount();
+		Color color = option.isAvailable() ? Ui.color(Outcome.MET) : Color.WHITE;
+		if (option.getItems().size() == 1)
+		{
+			text += ": " + where(option.getItems().get(0), account);
+		}
+		parent.add(Ui.small(text, color, width));
+		if (option.getItems().size() > 1)
+		{
+			option.getItems().forEach(need -> item(parent, "   ", need, account, width));
+		}
+		if (!option.getNote().isEmpty())
+		{
+			parent.add(Ui.small("   " + option.getNote(), Ui.MUTED, width));
+		}
+	}
+
+	/** The pieces that lower a level, such as the Raiments of the Eye. */
+	private static void gear(JPanel parent, DiaryTask task, AccountSnapshot account, int width)
+	{
+		Set<DiaryItem> gear = gear(task);
+		if (gear.isEmpty())
+		{
+			return;
+		}
+		heading(parent, "Gear that lowers the level", width);
+		gear.forEach(piece -> item(parent, "- ", new ItemNeed(piece, 1, false, ""), account, width));
+	}
+
+	private static Set<DiaryItem> gear(DiaryTask task)
+	{
+		Set<DiaryItem> gear = new LinkedHashSet<>();
+		TaskFacts.find(task, Requirements.OwnedGear.class).forEach(owned -> gear.addAll(owned.getGear()));
+		task.getItems().forEach(need -> gear.remove(need.getItem()));
+		return gear;
+	}
+
+	private static void item(JPanel parent, String bullet, ItemNeed need, AccountSnapshot account, int width)
 	{
 		String name = (need.getQuantity() > 1 ? String.format(Locale.ENGLISH, "%,d x ", need.getQuantity()) : "")
 			+ need.getItem().getDisplayName() + (need.isOptional() ? " (optional)" : "");
 		boolean found = account != null && account.count(need.getItem()).total() >= need.getQuantity();
-		parent.add(Ui.small("- " + name + (account == null ? "" : ": " + where(need, account)),
+		parent.add(Ui.small(bullet + name + (account == null ? "" : ": " + where(need, account)),
 			found ? Ui.color(Outcome.MET) : Color.WHITE, width));
 		if (!need.getNote().isEmpty())
 		{

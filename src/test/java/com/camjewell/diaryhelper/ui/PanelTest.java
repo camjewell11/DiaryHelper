@@ -1,11 +1,14 @@
 package com.camjewell.diaryhelper.ui;
 
 import com.camjewell.diaryhelper.Fixtures;
+import com.camjewell.diaryhelper.data.DiaryItem;
 import com.camjewell.diaryhelper.data.DiaryRegion;
 import com.camjewell.diaryhelper.data.Tier;
+import com.camjewell.diaryhelper.logic.AccountSnapshot;
 import com.camjewell.diaryhelper.logic.Boost;
 import com.camjewell.diaryhelper.logic.BoostPool;
 import com.camjewell.diaryhelper.logic.DiaryView;
+import com.camjewell.diaryhelper.logic.ItemCount;
 import com.camjewell.diaryhelper.logic.TaskQuery;
 import java.awt.Component;
 import java.awt.Container;
@@ -159,6 +162,28 @@ public class PanelTest
 		state.setTab(PanelState.Tab.TASKS);
 		state.toggle("TASKS:FILTERS");
 		draw("tasks", state, view());
+	}
+
+	@Test
+	public void boostsAndGear() throws Exception
+	{
+		AccountSnapshot account = Fixtures.account(75, QuestState.FINISHED).toBuilder()
+			.bankSeen(true)
+			.level(Skill.CONSTRUCTION, 50)
+			.item(DiaryItem.PLAIN_STEW, new ItemCount(0, 0, 4))
+			.item(DiaryItem.ORANGE_SPICE, new ItemCount(3, 0, 6))
+			.item(DiaryItem.EYE_HAT, new ItemCount(0, 1, 0))
+			.build();
+		for (String id : List.of("falador_elite_01", "varrock_elite_05", "varrock_elite_03"))
+		{
+			saved.clear();
+			PanelState state = state();
+			state.setTab(PanelState.Tab.TASKS);
+			state.toggle(id);
+			state.getQuery().setSearch(REGIONS.stream().flatMap(region -> region.getTasks().stream())
+				.filter(task -> task.getId().equals(id)).findFirst().get().getText());
+			draw("boosts-" + id, state, Fixtures.view(account, BoostPool.none(), Set.of(), REGIONS));
+		}
 	}
 
 	@Test

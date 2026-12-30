@@ -3,8 +3,6 @@ package com.camjewell.diaryhelper.ui;
 import com.camjewell.diaryhelper.data.DiaryRegion;
 import com.camjewell.diaryhelper.data.Tier;
 import com.camjewell.diaryhelper.logic.DiaryView;
-import com.camjewell.diaryhelper.logic.Requirements;
-import com.camjewell.diaryhelper.logic.TaskFacts;
 import com.camjewell.diaryhelper.logic.TaskQuery;
 import com.camjewell.diaryhelper.logic.TaskSort;
 import com.camjewell.diaryhelper.logic.TaskStatus;
@@ -26,14 +24,11 @@ import javax.swing.JComboBox;
 import javax.swing.JComponent;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-import javax.swing.JSpinner;
 import javax.swing.JTextArea;
-import javax.swing.SpinnerNumberModel;
 import javax.swing.Timer;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 import lombok.Value;
-import net.runelite.api.Quest;
 import net.runelite.api.Skill;
 import net.runelite.client.ui.ColorScheme;
 import net.runelite.client.ui.FontManager;
@@ -116,12 +111,12 @@ final class TaskListView
 		searchTimer.stop();
 	}
 
-	void showSkill(Skill skill, int level)
+	/** Shows the skill's open tasks, the lowest level first. */
+	void showSkill(Skill skill)
 	{
 		reset();
 		query.setSkill(skill);
-		query.setMinLevel(level);
-		query.setMaxLevel(level);
+		query.setSort(TaskSort.HIGHEST_LEVEL);
 		fill();
 		save();
 	}
@@ -134,9 +129,6 @@ final class TaskListView
 		query.setTier(null);
 		query.setStatus(null);
 		query.setSkill(null);
-		query.setMinLevel(0);
-		query.setMaxLevel(TaskQuery.MAX_LEVEL);
-		query.setQuest(null);
 		query.setHideCompleted(true);
 	}
 
@@ -212,14 +204,6 @@ final class TaskListView
 			query::getStatus, query::setStatus);
 		combo(filters, "Skill", options(Stream.of(Skill.values())
 			.sorted(Comparator.comparing(Skill::getName)), Skill::getName, "Any"), query::getSkill, query::setSkill);
-		filters.add(levels());
-		filters.add(Box.createVerticalStrut(2));
-		combo(filters, "Quest", options(regions.stream()
-			.flatMap(region -> region.getTasks().stream())
-			.flatMap(task -> TaskFacts.find(task.getTask(), Requirements.QuestProgress.class).stream())
-			.map(Requirements.QuestProgress::getQuest)
-			.distinct()
-			.sorted(Comparator.comparing(Quest::getName)), Quest::getName, "Any"), query::getQuest, query::setQuest);
 
 		JCheckBox hide = new JCheckBox("Hide completed");
 		hide.setFont(FontManager.getRunescapeSmallFont());
@@ -241,46 +225,6 @@ final class TaskListView
 			changed();
 		});
 		filters.add(clear);
-	}
-
-	private JPanel levels()
-	{
-		SpinnerNumberModel min = new SpinnerNumberModel(0, 0, TaskQuery.MAX_LEVEL, 1);
-		SpinnerNumberModel max = new SpinnerNumberModel(TaskQuery.MAX_LEVEL, 0, TaskQuery.MAX_LEVEL, 1);
-		min.addChangeListener(e -> levelsChanged(min, max, true));
-		max.addChangeListener(e -> levelsChanged(min, max, false));
-		controls.add(() ->
-		{
-			min.setValue(query.getMinLevel());
-			max.setValue(query.getMaxLevel());
-		});
-
-		JPanel fields = new JPanel(new BorderLayout(4, 0));
-		fields.setOpaque(false);
-		int width = (Ui.CONTENT_WIDTH - LABEL_WIDTH - 24) / 2;
-		fields.add(size(new JSpinner(min), width, ROW_HEIGHT), BorderLayout.WEST);
-		fields.add(label("to"), BorderLayout.CENTER);
-		fields.add(size(new JSpinner(max), width, ROW_HEIGHT), BorderLayout.EAST);
-		return labelled("Level", fields);
-	}
-
-	private void levelsChanged(SpinnerNumberModel min, SpinnerNumberModel max, boolean minMoved)
-	{
-		if (filling)
-		{
-			return;
-		}
-		int low = min.getNumber().intValue();
-		int high = max.getNumber().intValue();
-		if (low > high)
-		{
-			// Push the other end along instead of showing an empty range; that fires this again
-			(minMoved ? max : min).setValue(minMoved ? low : high);
-			return;
-		}
-		query.setMinLevel(low);
-		query.setMaxLevel(high);
-		changed();
 	}
 
 	private static <T> List<Option<T>> options(Stream<T> values, Function<T, String> name, String any)

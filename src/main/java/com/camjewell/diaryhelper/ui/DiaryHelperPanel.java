@@ -81,8 +81,8 @@ public class DiaryHelperPanel extends PluginPanel
 
 	private static boolean itemsChanged(DiaryTask task, DiaryView old, DiaryView view)
 	{
-		return task.getItems().stream().anyMatch(need ->
-			!old.getAccount().count(need.getItem()).equals(view.getAccount().count(need.getItem())));
+		return TaskDetails.items(task, view.getAccount()).stream().anyMatch(item ->
+			!old.getAccount().count(item).equals(view.getAccount().count(item)));
 	}
 
 	private void redraw()
@@ -200,9 +200,9 @@ public class DiaryHelperPanel extends PluginPanel
 		rebuild(true);
 	}
 
-	private void openSkill(Skill skill, int level)
+	private void openSkill(Skill skill)
 	{
-		taskList().showSkill(skill, level);
+		taskList().showSkill(skill);
 		openTab(PanelState.Tab.TASKS);
 	}
 

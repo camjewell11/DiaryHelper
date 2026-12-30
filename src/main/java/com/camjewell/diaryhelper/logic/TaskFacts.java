@@ -67,10 +67,10 @@ public final class TaskFacts
 		return highest;
 	}
 
-	/** Whether the task asks for this skill at a level in the range. */
-	static boolean usesSkill(DiaryTask task, Skill skill, int min, int max)
+	/** Whether the task asks for this skill at this level or higher. */
+	static boolean usesSkill(DiaryTask task, Skill skill, int min)
 	{
 		return find(task, Requirements.SkillLevel.class).stream()
-			.anyMatch(level -> level.getSkill() == skill && level.getLevel() >= min && level.getLevel() <= max);
+			.anyMatch(level -> level.getSkill() == skill && level.getLevel() >= min);
 	}
 }

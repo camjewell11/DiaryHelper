@@ -1184,6 +1184,31 @@
                 "label": "Raiments of the Eye pieces"
               }
             ]
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 52
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 1,
+                "label": "Raiments of the Eye piece"
+              },
+              {
+                "gear": [
+                  "LANTERN_MAGIC"
+                ],
+                "count": 1,
+                "label": "abyssal lantern lit with magic logs"
+              }
+            ]
           }
         ]
       },

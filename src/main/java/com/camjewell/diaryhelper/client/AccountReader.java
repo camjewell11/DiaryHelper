@@ -2,14 +2,12 @@ package com.camjewell.diaryhelper.client;
 
 import com.camjewell.diaryhelper.data.DiaryItem;
 import com.camjewell.diaryhelper.data.DiaryRegion;
-import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.data.DiaryVar;
 import com.camjewell.diaryhelper.data.QuestVar;
 import com.camjewell.diaryhelper.logic.AccountSnapshot;
 import com.camjewell.diaryhelper.logic.ItemCount;
 import java.util.EnumMap;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 import javax.inject.Inject;
@@ -92,15 +90,7 @@ public class AccountReader
 
 	public Set<String> readCompleted(DiaryRegion region)
 	{
-		Set<String> completed = new HashSet<>();
-		for (DiaryTask task : region.getTasks())
-		{
-			if (task.getCompletion().isDone(value(task.getCompletion().getVar())))
-			{
-				completed.add(task.getId());
-			}
-		}
-		return completed;
+		return region.completed(this::value);
 	}
 
 	/** Amounts of the items the diaries use; items that aren't there are left out. */

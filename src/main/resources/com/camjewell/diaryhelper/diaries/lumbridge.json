@@ -1147,6 +1147,31 @@
                 "label": "Raiments of the Eye pieces"
               }
             ]
+          },
+          {
+            "all": [
+              {
+                "skill": "RUNECRAFT",
+                "level": 57
+              },
+              {
+                "gear": [
+                  "EYE_HAT",
+                  "EYE_TOP",
+                  "EYE_BOTTOMS",
+                  "EYE_BOOTS"
+                ],
+                "count": 2,
+                "label": "Raiments of the Eye pieces"
+              },
+              {
+                "gear": [
+                  "LANTERN_MAGIC"
+                ],
+                "count": 1,
+                "label": "abyssal lantern lit with magic logs"
+              }
+            ]
           }
         ]
       },
@@ -1164,13 +1189,11 @@
         "Craft all the water runes with one click."
       ],
       "notes": [
-        "Extracts don't count."
+        "Extracts don't count.",
+        "With all four Raiments pieces you can also try it from 38 Runecraft, but getting enough runes is down to luck."
       ],
       "location": "Water Altar, Lumbridge Swamp",
-      "wiki": "https://oldschool.runescape.wiki/w/Water_runes",
-      "unverified": [
-        "The wiki also allows 57 Runecraft with two Raiments pieces and a lit abyssal lantern, or 38 with four pieces and luck. Those options aren't checked."
-      ]
+      "wiki": "https://oldschool.runescape.wiki/w/Water_runes"
     },
     {
       "id": "lumbridge_elite_06",
