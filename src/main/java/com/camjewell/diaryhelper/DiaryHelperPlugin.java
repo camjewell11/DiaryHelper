@@ -9,6 +9,7 @@ import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.data.DiaryVar;
 import com.camjewell.diaryhelper.data.QuestVar;
 import com.camjewell.diaryhelper.logic.AccountSnapshot;
+import com.camjewell.diaryhelper.logic.ChompyKills;
 import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.JournalMatcher;
 import com.camjewell.diaryhelper.logic.RegionProgress;
@@ -22,12 +23,15 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Set;
 import javax.inject.Inject;
 import javax.swing.SwingUtilities;
 import lombok.extern.slf4j.Slf4j;
+import net.runelite.api.ChatMessageType;
 import net.runelite.api.Client;
 import net.runelite.api.GameState;
+import net.runelite.api.events.ChatMessage;
 import net.runelite.api.events.GameStateChanged;
 import net.runelite.api.events.GameTick;
 import net.runelite.api.events.ItemContainerChanged;
@@ -49,6 +53,7 @@ import net.runelite.client.plugins.PluginDescriptor;
 import net.runelite.client.ui.ClientToolbar;
 import net.runelite.client.ui.NavigationButton;
 import net.runelite.client.util.ImageUtil;
+import net.runelite.client.util.Text;
 
 @Slf4j
 @PluginDescriptor(
@@ -101,6 +106,7 @@ public class DiaryHelperPlugin extends Plugin
 	private final Map<String, RegionProgress> progress = new HashMap<>();
 	private List<DiaryRegion> regions = Collections.emptyList();
 	private Map<DiaryItem, Integer> bank;
+	private Integer chompyKills;
 	private AccountSnapshot account;
 	private DiaryView shown;
 	private int ticksUntilReady;
@@ -272,6 +278,39 @@ public class DiaryHelperPlugin extends Plugin
 		{
 			readJournal();
 		}
+		else if (event.getGroupId() == InterfaceID.OBJECTBOX)
+		{
+			// The text is only filled in after the box has loaded
+			clientThread.invokeLater(() ->
+			{
+				Widget text = client.getWidget(InterfaceID.Objectbox.TEXT);
+				if (running && text != null)
+				{
+					readChompyKills(text.getText());
+				}
+			});
+		}
+	}
+
+	@Subscribe
+	public void onChatMessage(ChatMessage event)
+	{
+		if (event.getType() == ChatMessageType.GAMEMESSAGE || event.getType() == ChatMessageType.SPAM)
+		{
+			readChompyKills(event.getMessage());
+		}
+	}
+
+	private void readChompyKills(String message)
+	{
+		Integer kills = ChompyKills.after(Text.sanitizeMultilineText(message), chompyKills);
+		if (!Objects.equals(kills, chompyKills))
+		{
+			chompyKills = kills;
+			store.saveChompyKills(kills);
+			accountDirty = true;
+			log.debug("Chompy bird kills: {}", kills);
+		}
 	}
 
 	@Subscribe
@@ -301,6 +340,7 @@ public class DiaryHelperPlugin extends Plugin
 		progress.clear();
 		progress.putAll(store.loadProgress(regions));
 		bank = store.loadBank();
+		chompyKills = store.loadChompyKills();
 	}
 
 	private void forgetAccount()
@@ -309,6 +349,7 @@ public class DiaryHelperPlugin extends Plugin
 		reader.reset();
 		progress.clear();
 		bank = null;
+		chompyKills = null;
 	}
 
 	private void stopReading()
@@ -336,7 +377,7 @@ public class DiaryHelperPlugin extends Plugin
 		}
 		questsDirty = false;
 		accountDirty = false;
-		account = reader.read(bank);
+		account = reader.read(bank, chompyKills);
 		for (DiaryRegion region : regions)
 		{
 			syncRegion(region, sync);

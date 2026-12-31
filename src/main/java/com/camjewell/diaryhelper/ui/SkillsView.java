@@ -1,10 +1,12 @@
 package com.camjewell.diaryhelper.ui;
 
 import com.camjewell.diaryhelper.logic.DiaryView;
+import com.camjewell.diaryhelper.logic.Evaluation;
 import com.camjewell.diaryhelper.logic.SkillSummary;
 import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.util.List;
 import java.util.function.Consumer;
+import java.util.stream.Collectors;
 import javax.swing.Box;
 import javax.swing.ImageIcon;
 import javax.swing.JLabel;
@@ -13,11 +15,12 @@ import net.runelite.api.Skill;
 import net.runelite.client.game.SkillIconManager;
 
 /**
- * The next levels of each skill that open up tasks.
+ * The next levels of each skill that open tasks need, with those tasks.
  */
 final class SkillsView
 {
 	private static final int GOALS_PER_SKILL = 3;
+	private static final int TASKS_PER_GOAL = 3;
 
 	private SkillsView()
 	{
@@ -32,8 +35,8 @@ final class SkillsView
 		}
 		List<SkillSummary.SkillGoals> skills = SkillSummary.of(view, GOALS_PER_SKILL);
 		content.add(Ui.body(skills.isEmpty() ? "No open task needs a higher level."
-			: "The next levels your open tasks need. A level unlocks a task when nothing else is missing. "
-				+ "Click a skill to see its tasks.", Ui.MUTED, Ui.CONTENT_WIDTH));
+			: "The tasks each skill is holding back. Green ones need nothing but that level. "
+				+ "Click a skill to see all its tasks.", Ui.MUTED, Ui.CONTENT_WIDTH));
 
 		for (SkillSummary.SkillGoals skill : skills)
 		{
@@ -42,13 +45,9 @@ final class SkillsView
 			name.setIcon(new ImageIcon(icons.getSkillImage(skill.getSkill(), true)));
 			name.setIconTextGap(7);
 			card.add(Ui.row(name, Ui.label(String.valueOf(skill.getLevel()), Ui.ACCENT, Ui.HEADING)));
-			card.add(Box.createVerticalStrut(4));
 			for (SkillSummary.Goal goal : skill.getGoals())
 			{
-				card.add(Box.createVerticalStrut(4));
-				card.add(Ui.row(
-					Ui.label("Level " + goal.getLevel(), Ui.TEXT, Ui.BODY),
-					Ui.label(effect(goal), goal.getReady() > 0 ? Ui.color(TaskStatus.CAN_DO) : Ui.MUTED, Ui.BODY)));
+				goal(card, goal);
 			}
 			Ui.onClick(card, () -> openTasks.accept(skill.getSkill()));
 			content.add(Box.createVerticalStrut(Ui.GAP));
@@ -56,14 +55,26 @@ final class SkillsView
 		}
 	}
 
-	/** What reaching the level does for the tasks that ask for it. */
-	private static String effect(SkillSummary.Goal goal)
+	private static void goal(Card card, SkillSummary.Goal goal)
 	{
-		String tasks = goal.getTasks() == 1 ? " task" : " tasks";
-		if (goal.getReady() == 0)
+		card.add(Box.createVerticalStrut(8));
+		card.add(Ui.text("At level " + goal.getLevel(), Ui.MUTED, Ui.BODY_BOLD, Ui.CARD_WIDTH));
+		List<SkillSummary.GoalTask> tasks = goal.getTasks();
+		for (SkillSummary.GoalTask task : tasks.subList(0, Math.min(TASKS_PER_GOAL, tasks.size())))
 		{
-			return goal.getTasks() + tasks + (goal.getTasks() == 1 ? " needs more" : " need more");
+			boolean ready = task.getAlsoNeeds().isEmpty();
+			card.add(Ui.bullet(task.getTask().getText(), ready ? Ui.color(TaskStatus.CAN_DO) : Ui.TEXT, Ui.CARD_WIDTH));
+			card.add(Ui.detail(task.getRegion().getName() + ", " + task.getTask().getTier().getDisplayName()));
+			if (!ready)
+			{
+				card.add(Ui.detail("Also needs: " + task.getAlsoNeeds().stream().map(Evaluation.Problem::getText)
+					.collect(Collectors.joining(", "))));
+			}
+			card.add(Box.createVerticalStrut(3));
 		}
-		return "Unlocks " + (goal.getReady() < goal.getTasks() ? goal.getReady() + " of " : "") + goal.getTasks() + tasks;
+		if (tasks.size() > TASKS_PER_GOAL)
+		{
+			card.add(Ui.detail("and " + (tasks.size() - TASKS_PER_GOAL) + " more"));
+		}
 	}
 }

@@ -23,6 +23,7 @@ public class ProgressStore
 {
 	private static final String PROGRESS_PREFIX = "progress.";
 	private static final String BANK_KEY = "bank";
+	private static final String CHOMPY_KEY = "chompyKills";
 
 	private final ConfigManager configManager;
 	private final Gson gson;
@@ -96,6 +97,18 @@ public class ProgressStore
 	public void saveBank(Map<DiaryItem, Integer> bank)
 	{
 		configManager.setRSProfileConfiguration(DiaryHelperConfig.GROUP, BANK_KEY, gson.toJson(bank));
+	}
+
+	/** Null when the total has never been checked on this account. */
+	public Integer loadChompyKills()
+	{
+		return configManager.getRSProfileKey() == null ? null
+			: configManager.getRSProfileConfiguration(DiaryHelperConfig.GROUP, CHOMPY_KEY, Integer.class);
+	}
+
+	public void saveChompyKills(int kills)
+	{
+		configManager.setRSProfileConfiguration(DiaryHelperConfig.GROUP, CHOMPY_KEY, kills);
 	}
 
 	private String read(String key)

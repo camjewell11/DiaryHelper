@@ -267,6 +267,16 @@ final class Ui
 		return entry("\u2022", text, color, width);
 	}
 
+	/** Small text under a bullet, in line with the bullet's text. */
+	static JComponent detail(String text)
+	{
+		JPanel detail = new Block();
+		detail.setLayout(new BorderLayout());
+		detail.setBorder(BorderFactory.createEmptyBorder(0, INDENT, 0, 0));
+		detail.add(small(text, MUTED, CARD_WIDTH - INDENT));
+		return detail;
+	}
+
 	static JTextArea small(String text, Color color, int width)
 	{
 		return text(text, color, SMALL, width);

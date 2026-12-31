@@ -54,13 +54,15 @@ public class AccountReader
 
 	/**
 	 * @param bank last-seen bank amounts, or null if the bank has never been seen
+	 * @param chompyKills last-seen total, or null if it has never been checked
 	 */
-	public AccountSnapshot read(Map<DiaryItem, Integer> bank)
+	public AccountSnapshot read(Map<DiaryItem, Integer> bank, Integer chompyKills)
 	{
 		AccountSnapshot.AccountSnapshotBuilder builder = AccountSnapshot.builder()
 			.quests(quests)
 			.questPoints(client.getVarpValue(VarPlayerID.QP))
-			.bankSeen(bank != null);
+			.bankSeen(bank != null)
+			.chompyKills(chompyKills);
 
 		for (Skill skill : Skill.values())
 		{

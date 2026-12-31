@@ -3,6 +3,7 @@ package com.camjewell.diaryhelper.logic;
 import com.camjewell.diaryhelper.data.DiaryItem;
 import com.camjewell.diaryhelper.data.DiaryVar;
 import java.util.Map;
+import javax.annotation.Nullable;
 import lombok.Builder;
 import lombok.Singular;
 import lombok.Value;
@@ -30,6 +31,9 @@ public class AccountSnapshot
 	Map<DiaryItem, ItemCount> items;
 	int questPoints;
 	int combatLevel;
+	/** Null until the player has checked it on an ogre bow. */
+	@Nullable
+	Integer chompyKills;
 	/** Whether the bank has been opened on this account since the plugin was installed. */
 	boolean bankSeen;
 

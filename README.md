@@ -8,7 +8,7 @@ stopping you from doing the rest. It covers all 492 tasks in the 12 diaries.
 - **Diaries**: progress for every region and tier. Click a region for its tasks, and a task for its
   requirements, items, steps and wiki link.
 - **Tasks**: search every task by text, region, skill, quest or item, then filter and sort.
-- **Skills**: the next levels that open tasks need, and how many tasks each level makes possible.
+- **Skills**: the next levels that open tasks need, the tasks at each level, and what else those tasks need.
 
 | Status | Meaning |
 | --- | --- |
@@ -25,6 +25,9 @@ pieces you own do count.
 
 Other items never change a status. They are listed with where they were last seen: worn, in your inventory, or
 in your bank the last time you opened it.
+
+The game only shows your chompy bird total when you use **Check kills** on an ogre bow. Do that once, and the plugin
+counts from there.
 
 ## Settings
 

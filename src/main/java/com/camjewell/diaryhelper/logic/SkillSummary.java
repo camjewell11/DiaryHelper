@@ -1,15 +1,16 @@
 package com.camjewell.diaryhelper.logic;
 
+import com.camjewell.diaryhelper.data.DiaryRegion;
 import com.camjewell.diaryhelper.data.DiaryTask;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
-import java.util.TreeSet;
-import java.util.stream.Collectors;
+import java.util.TreeMap;
 import lombok.Value;
 import net.runelite.api.Skill;
 
 /**
- * For each skill, the next levels that open up diary tasks.
+ * For each skill, the next levels that open diary tasks need, and which tasks those are.
  */
 public final class SkillSummary
 {
@@ -29,10 +30,17 @@ public final class SkillSummary
 	public static class Goal
 	{
 		int level;
-		/** Open tasks that ask for exactly this level. */
-		int tasks;
-		/** Of those, the ones that need nothing else after this level. */
-		int ready;
+		/** Tasks that need nothing else come first. */
+		List<GoalTask> tasks;
+	}
+
+	@Value
+	public static class GoalTask
+	{
+		DiaryRegion region;
+		DiaryTask task;
+		/** What is still in the way at this level, without boosts. */
+		List<Evaluation.Problem> alsoNeeds;
 	}
 
 	/** Skills with no higher level to reach are left out. */
@@ -44,12 +52,6 @@ public final class SkillSummary
 		{
 			return result;
 		}
-		List<DiaryTask> open = view.getRegions().stream()
-			.flatMap(region -> region.getTasks().stream())
-			.filter(task -> task.getStatus() != null && task.getStatus() != TaskStatus.COMPLETED)
-			.map(DiaryView.TaskView::getTask)
-			.collect(Collectors.toList());
-
 		for (Skill skill : Skill.values())
 		{
 			Integer level = account.getLevels().get(skill);
@@ -57,30 +59,15 @@ public final class SkillSummary
 			{
 				continue;
 			}
-			List<DiaryTask> using = open.stream()
-				.filter(task -> TaskFacts.usesSkill(task, skill, level + 1))
-				.collect(Collectors.toList());
-			TreeSet<Integer> levels = new TreeSet<>();
-			using.forEach(task -> TaskFacts.find(task, Requirements.SkillLevel.class).stream()
-				.filter(need -> need.getSkill() == skill && need.getLevel() > level)
-				.forEach(need -> levels.add(need.getLevel())));
-
 			List<Goal> goals = new ArrayList<>();
-			long readyBefore = ready(using, account);
-			for (int next : levels)
+			tasksByLevel(view, account, skill, level).forEach((next, tasks) ->
 			{
-				if (goals.size() == goalsPerSkill)
+				if (goals.size() < goalsPerSkill)
 				{
-					break;
+					tasks.sort(Comparator.comparing(task -> !task.getAlsoNeeds().isEmpty()));
+					goals.add(new Goal(next, tasks));
 				}
-				long ready = ready(using, account.toBuilder().level(skill, next).build());
-				int tasks = (int) using.stream()
-					.filter(task -> TaskFacts.find(task, Requirements.SkillLevel.class).stream()
-						.anyMatch(need -> need.getSkill() == skill && need.getLevel() == next))
-					.count();
-				goals.add(new Goal(next, tasks, (int) (ready - readyBefore)));
-				readyBefore = ready;
-			}
+			});
 			if (!goals.isEmpty())
 			{
 				result.add(new SkillGoals(skill, level, goals));
@@ -89,10 +76,41 @@ public final class SkillSummary
 		return result;
 	}
 
-	private static long ready(List<DiaryTask> tasks, AccountSnapshot account)
+	private static TreeMap<Integer, List<GoalTask>> tasksByLevel(DiaryView view, AccountSnapshot account, Skill skill,
+		int level)
 	{
-		return tasks.stream()
-			.filter(task -> Requirements.all(task.getRequirements(), account, BoostPool.none()).getOutcome() == Outcome.MET)
-			.count();
+		TreeMap<Integer, List<GoalTask>> levels = new TreeMap<>();
+		for (DiaryView.RegionView region : view.getRegions())
+		{
+			for (DiaryView.TaskView open : region.getTasks())
+			{
+				if (open.getStatus() == null || open.getStatus() == TaskStatus.COMPLETED)
+				{
+					continue;
+				}
+				DiaryTask task = open.getTask();
+				List<Evaluation.Problem> now = problems(task, account);
+				TaskFacts.find(task, Requirements.SkillLevel.class).stream()
+					.filter(need -> need.getSkill() == skill && need.getLevel() > level)
+					.mapToInt(Requirements.SkillLevel::getLevel)
+					.distinct()
+					.forEach(next ->
+					{
+						List<Evaluation.Problem> then = problems(task, account.toBuilder().level(skill, next).build());
+						// The same when the player already has an alternative to this skill
+						if (!then.equals(now))
+						{
+							levels.computeIfAbsent(next, key -> new ArrayList<>())
+								.add(new GoalTask(region.getRegion(), task, then));
+						}
+					});
+			}
+		}
+		return levels;
+	}
+
+	private static List<Evaluation.Problem> problems(DiaryTask task, AccountSnapshot account)
+	{
+		return Requirements.all(task.getRequirements(), account, BoostPool.none()).getProblems();
 	}
 }

@@ -193,6 +193,11 @@ public class DiaryLoader
 			kinds++;
 			result = new Requirements.CombatLevel(json.combat);
 		}
+		if (json.chompyKills > 0)
+		{
+			kinds++;
+			result = new Requirements.ChompyBirds(json.chompyKills);
+		}
 		if (json.var != null)
 		{
 			kinds++;
@@ -295,6 +300,7 @@ public class DiaryLoader
 		String note;
 		int questPoints;
 		int combat;
+		int chompyKills;
 		DiaryVar var;
 		int min;
 		String label;

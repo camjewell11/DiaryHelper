@@ -5,6 +5,7 @@ import com.camjewell.diaryhelper.data.DiaryVar;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.util.Locale;
 import java.util.stream.Collectors;
 import lombok.Value;
 import net.runelite.api.Quest;
@@ -383,6 +384,31 @@ public final class Requirements
 		public String describe()
 		{
 			return count + " " + label;
+		}
+	}
+
+	@Value
+	public static class ChompyBirds implements Requirement
+	{
+		int kills;
+
+		@Override
+		public Evaluation evaluate(AccountSnapshot account, BoostPool boosts)
+		{
+			Integer known = account.getChompyKills();
+			if (known == null)
+			{
+				return Evaluation.of(Outcome.UNKNOWN,
+					"Check: " + describe() + " (use Check kills on an ogre bow to update this)");
+			}
+			return known >= kills ? Evaluation.met()
+				: Evaluation.of(Outcome.UNMET, String.format(Locale.ENGLISH, "Chompy bird kills %,d/%,d", known, kills));
+		}
+
+		@Override
+		public String describe()
+		{
+			return String.format(Locale.ENGLISH, "%,d chompy bird kills", kills);
 		}
 	}
 

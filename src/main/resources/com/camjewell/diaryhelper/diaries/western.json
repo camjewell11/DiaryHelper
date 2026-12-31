@@ -111,7 +111,7 @@
             "state": "FINISHED"
           },
           {
-            "check": "30 chompy bird kills (right-click an ogre bow to see your total)"
+            "chompyKills": 30
           }
         ]
       },
@@ -131,10 +131,7 @@
         "Talk to Rantz with an ogre bow in your inventory and claim a hat."
       ],
       "location": "Rantz, Feldip Hills",
-      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
-      "unverified": [
-        "Chompy kills aren't checked, so this never shows as Can do now."
-      ]
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat"
     },
     {
       "id": "western_easy_07",
@@ -447,7 +444,7 @@
             "state": "FINISHED"
           },
           {
-            "check": "125 chompy bird kills (right-click an ogre bow to see your total)"
+            "chompyKills": 125
           }
         ]
       },
@@ -467,10 +464,7 @@
         "Talk to Rantz with an ogre bow in your inventory and claim a hat."
       ],
       "location": "Rantz, Feldip Hills",
-      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
-      "unverified": [
-        "Chompy kills aren't checked, so this never shows as Can do now."
-      ]
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat"
     },
     {
       "id": "western_medium_09",
@@ -907,7 +901,7 @@
             "state": "FINISHED"
           },
           {
-            "check": "300 chompy bird kills (right-click an ogre bow to see your total)"
+            "chompyKills": 300
           }
         ]
       },
@@ -927,10 +921,7 @@
         "Talk to Rantz with an ogre bow in your inventory and claim a hat."
       ],
       "location": "Rantz, Feldip Hills",
-      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
-      "unverified": [
-        "Chompy kills aren't checked, so this never shows as Can do now."
-      ]
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat"
     },
     {
       "id": "western_hard_10",
@@ -1289,7 +1280,7 @@
             "state": "FINISHED"
           },
           {
-            "check": "1,000 chompy bird kills (right-click an ogre bow to see your total)"
+            "chompyKills": 1000
           }
         ]
       },
@@ -1309,10 +1300,7 @@
         "Talk to Rantz with an ogre bow in your inventory and claim a hat."
       ],
       "location": "Rantz, Feldip Hills",
-      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat",
-      "unverified": [
-        "Chompy kills aren't checked, so this never shows as Can do now."
-      ]
+      "wiki": "https://oldschool.runescape.wiki/w/Chompy_bird_hat"
     },
     {
       "id": "western_elite_07",

@@ -204,6 +204,27 @@ public class RequirementsTest
 	}
 
 	@Test
+	public void chompyKillsComeFromTheBowsMessages()
+	{
+		String kill = "You scratch a notch on your bow for the chompy bird kill.";
+		assertNull(ChompyKills.after(kill, null));
+		assertNull(ChompyKills.after("Something else", null));
+		assertEquals(Integer.valueOf(1234),
+			ChompyKills.after("You've scratched up a total of 1,234 chompy bird kills so far!", null));
+		assertEquals(Integer.valueOf(1), ChompyKills.after("You've scratched up a total of 1 chompy bird kill so far!", 9));
+		assertEquals(Integer.valueOf(0),
+			ChompyKills.after("You've scratched up no kills yet! You've got to complete the quest first!", null));
+		assertEquals(Integer.valueOf(1000), ChompyKills.after(kill, 999));
+
+		Requirement birds = new Requirements.ChompyBirds(1000);
+		check(birds, LEVEL_50, BoostPool.none(), Outcome.UNKNOWN,
+			"Check: 1,000 chompy bird kills (use Check kills on an ogre bow to update this)");
+		check(birds, LEVEL_50.toBuilder().chompyKills(999).build(), BoostPool.none(), Outcome.UNMET,
+			"Chompy bird kills 999/1,000");
+		check(birds, LEVEL_50.toBuilder().chompyKills(1000).build(), BoostPool.none(), Outcome.MET);
+	}
+
+	@Test
 	public void otherKinds()
 	{
 		check(new Requirements.SkillTotal(List.of(Skill.ATTACK, Skill.STRENGTH), 130), LEVEL_50, BoostPool.none(),

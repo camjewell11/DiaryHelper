@@ -118,13 +118,27 @@ public class TaskQueryTest
 	}
 
 	@Test
-	public void skillSummaryCountsTasksAndWhatBecomesPossible()
+	public void skillSummaryListsTasksAndWhatElseTheyNeed()
 	{
 		List<SkillSummary.SkillGoals> skills = SkillSummary.of(VIEW, 2);
 		SkillSummary.SkillGoals magic = skills.stream().filter(goals -> goals.getSkill() == Skill.MAGIC).findFirst().get();
-		assertEquals(List.of(new SkillSummary.Goal(60, 1, 1), new SkillSummary.Goal(70, 1, 1)), magic.getGoals());
+		assertEquals(List.of("60 magic []", "70 either []"), describe(magic));
 		// The quest is still missing, so Prayer alone doesn't make its task possible
 		SkillSummary.SkillGoals prayer = skills.stream().filter(goals -> goals.getSkill() == Skill.PRAYER).findFirst().get();
-		assertEquals(List.of(new SkillSummary.Goal(51, 1, 0)), prayer.getGoals());
+		assertEquals(List.of("51 quest [" + Quest.PRIEST_IN_PERIL.getName() + " not finished]"), describe(prayer));
+
+		// With 55 Ranged, the task that takes either skill no longer needs Magic
+		DiaryView ranged = Fixtures.view(Fixtures.account(50, QuestState.NOT_STARTED).toBuilder()
+			.level(Skill.RANGED, 55).build(), BoostPool.none(), Set.of("done"), REGIONS);
+		assertEquals(List.of("60 magic []"), describe(SkillSummary.of(ranged, 2).stream()
+			.filter(goals -> goals.getSkill() == Skill.MAGIC).findFirst().get()));
+	}
+
+	private static List<String> describe(SkillSummary.SkillGoals skill)
+	{
+		return skill.getGoals().stream().flatMap(goal -> goal.getTasks().stream()
+			.map(task -> goal.getLevel() + " " + task.getTask().getId() + " "
+				+ task.getAlsoNeeds().stream().map(Evaluation.Problem::getText).collect(Collectors.toList())))
+			.collect(Collectors.toList());
 	}
 }
