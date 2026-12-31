@@ -43,5 +43,6 @@ nothing anywhere.
   [RuneLite](https://github.com/runelite/runelite)'s Diary Requirements plugin (BSD 2-Clause).
 - Facts are checked against the [Old School RuneScape Wiki](https://oldschool.runescape.wiki)
   (CC BY-NC-SA 3.0).
+- The icon uses the achievement diary star from Old School RuneScape, © Jagex Ltd.
 
 Diary Helper itself is under the [BSD 2-Clause License](LICENSE).
