@@ -28,7 +28,7 @@ public final class Requirements
 	public static Evaluation all(List<Requirement> requirements, AccountSnapshot account, BoostPool boosts)
 	{
 		Outcome outcome = Outcome.MET;
-		List<String> problems = new ArrayList<>();
+		List<Evaluation.Problem> problems = new ArrayList<>();
 		int levels = 0;
 		for (Requirement requirement : requirements)
 		{
@@ -74,12 +74,14 @@ public final class Requirements
 		{
 			List<Evaluation> options = new ArrayList<>();
 			Outcome best = Outcome.UNMET;
+			Outcome boosted = Outcome.UNMET;
 			int levels = Integer.MAX_VALUE;
 			for (Requirement requirement : requirements)
 			{
 				Evaluation option = requirement.evaluate(account, boosts);
 				options.add(option);
 				best = Collections.max(List.of(best, option.getOutcome()));
+				boosted = Collections.max(List.of(boosted, option.withEveryBoost()));
 			}
 			if (best == Outcome.MET)
 			{
@@ -96,10 +98,10 @@ public final class Requirements
 				// Once a boost is enough, the options that need more than that are noise
 				if (best != Outcome.BOOST || option.getOutcome() == best)
 				{
-					texts.add(String.join(" and ", option.getProblems()));
+					texts.add(option.text());
 				}
 			}
-			return new Evaluation(best, Collections.singletonList(String.join(" or ", texts)), levels);
+			return Evaluation.of(best, new Evaluation.Problem(String.join(" or ", texts), boosted), levels);
 		}
 
 		@Override
@@ -143,11 +145,13 @@ public final class Requirements
 			String boost = boostable ? boosts.covering(this, current) : null;
 			if (boost != null)
 			{
-				return new Evaluation(Outcome.BOOST, Collections.singletonList(
-					"Needs +" + gap + " " + skill.getName() + " (" + boost + ")"), gap);
+				return Evaluation.of(Outcome.BOOST,
+					"Needs +" + gap + " " + skill.getName() + " (" + boost + ")", gap);
 			}
-			return new Evaluation(Outcome.UNMET, Collections.singletonList(
-				skill.getName() + " " + current + "/" + level + (boostable ? "" : " (can't boost)")), gap);
+			boolean possible = boostable && BoostPool.ALL.covering(this, current) != null;
+			return Evaluation.of(Outcome.UNMET, new Evaluation.Problem(
+				skill.getName() + " " + current + "/" + level + (boostable ? "" : " (can't boost)"),
+				possible ? Outcome.BOOST : Outcome.UNMET), gap);
 		}
 
 		@Override
@@ -177,8 +181,8 @@ public final class Requirements
 				}
 				current += level;
 			}
-			return current >= total ? Evaluation.met() : new Evaluation(Outcome.UNMET,
-				Collections.singletonList(names() + " " + current + "/" + total), total - current);
+			return current >= total ? Evaluation.met() : Evaluation.of(Outcome.UNMET,
+				names() + " " + current + "/" + total, total - current);
 		}
 
 		@Override
@@ -207,8 +211,8 @@ public final class Requirements
 				return Evaluation.of(Outcome.UNKNOWN, "Levels not read yet");
 			}
 			int highest = Collections.max(account.getLevels().values());
-			return highest >= level ? Evaluation.met() : new Evaluation(Outcome.UNMET,
-				Collections.singletonList("Highest skill " + highest + "/" + level), level - highest);
+			return highest >= level ? Evaluation.met() : Evaluation.of(Outcome.UNMET,
+				"Highest skill " + highest + "/" + level, level - highest);
 		}
 
 		@Override

@@ -174,7 +174,8 @@ public class PanelTest
 			.item(DiaryItem.ORANGE_SPICE, new ItemCount(3, 0, 6))
 			.item(DiaryItem.EYE_HAT, new ItemCount(0, 1, 0))
 			.build();
-		for (String id : List.of("falador_elite_01", "varrock_elite_05", "varrock_elite_03"))
+		for (String id : List.of("falador_elite_01", "varrock_elite_05", "varrock_elite_03",
+			"morytania_elite_01", "western_hard_10", "kandarin_elite_06"))
 		{
 			saved.clear();
 			PanelState state = state();
@@ -184,6 +185,16 @@ public class PanelTest
 				.filter(task -> task.getId().equals(id)).findFirst().get().getText());
 			draw("boosts-" + id, state, Fixtures.view(account, BoostPool.none(), Set.of(), REGIONS));
 		}
+	}
+
+	@Test
+	public void boostableLevels() throws Exception
+	{
+		PanelState state = state();
+		state.setTab(PanelState.Tab.TASKS);
+		state.getQuery().setSkill(Skill.SMITHING);
+		AccountSnapshot account = Fixtures.account(85, QuestState.NOT_STARTED);
+		draw("boostable", state, Fixtures.view(account, BoostPool.none(), Set.of(), REGIONS));
 	}
 
 	@Test

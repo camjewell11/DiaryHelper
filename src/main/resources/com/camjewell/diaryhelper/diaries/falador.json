@@ -905,7 +905,8 @@
           },
           {
             "skill": "PRAYER",
-            "level": 20
+            "level": 20,
+            "boostable": false
           },
           {
             "quest": "THE_SLUG_MENACE",

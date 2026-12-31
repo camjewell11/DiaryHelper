@@ -16,7 +16,7 @@ import net.runelite.api.QuestState;
 import net.runelite.api.Skill;
 
 /**
- * Lists what can boost a level high enough, and whether the player has it. This only informs: which boosts count
+ * Lists what can boost a level, whether it is enough, and whether the player has it. This only informs: which boosts count
  * towards a task's status is up to {@link BoostPool}.
  */
 public final class BoostGuide
@@ -34,6 +34,8 @@ public final class BoostGuide
 		/** The most it adds. */
 		int amount;
 		boolean random;
+		/** Whether the most it adds reaches the level. */
+		boolean enough;
 		/** Everything it takes; empty when it isn't an item. */
 		List<ItemNeed> items;
 		/** Something else to know, or empty. */
@@ -67,7 +69,10 @@ public final class BoostGuide
 		return levels;
 	}
 
-	/** Every boost that is enough: what the player has first, then guaranteed before random, then the smallest. */
+	/**
+	 * Every boost for the skill. First those that are enough: what the player has, then guaranteed before random, then
+	 * the smallest. After them the rest, largest first.
+	 */
 	public static List<Option> options(Requirements.SkillLevel need, AccountSnapshot account)
 	{
 		Skill skill = need.getSkill();
@@ -76,7 +81,7 @@ public final class BoostGuide
 		int saw = need.isSaw() ? Boost.CRYSTAL_SAW.amount(skill, level) : 0;
 
 		List<Option> options = new ArrayList<>();
-		if (saw >= gap)
+		if (saw > 0)
 		{
 			options.add(option(Boost.CRYSTAL_SAW, saw, false, gap, need, account));
 		}
@@ -88,18 +93,13 @@ public final class BoostGuide
 				continue;
 			}
 			int amount = boost.amount(skill, level);
-			if (amount >= gap)
-			{
-				options.add(option(boost, amount, false, gap, need, account));
-			}
-			else if (saw > 0 && saw < gap && amount + saw >= gap)
-			{
-				options.add(option(boost, amount + saw, true, gap - saw, need, account));
-			}
+			boolean withSaw = amount < gap && saw > 0 && saw < gap && amount + saw >= gap;
+			options.add(option(boost, withSaw ? amount + saw : amount, withSaw, gap, need, account));
 		}
-		options.sort(Comparator.comparing((Option option) -> !option.isAvailable())
-			.thenComparing(Option::isRandom)
-			.thenComparingInt(Option::getAmount));
+		options.sort(Comparator.comparing((Option option) -> !option.isEnough())
+			.thenComparing(option -> option.isEnough() && !option.isAvailable())
+			.thenComparing(option -> option.isEnough() && option.isRandom())
+			.thenComparingInt(option -> option.isEnough() ? option.getAmount() : -option.getAmount()));
 		return options;
 	}
 
@@ -107,19 +107,17 @@ public final class BoostGuide
 		AccountSnapshot account)
 	{
 		List<ItemNeed> items = new ArrayList<>();
-		String note = "";
-		boolean usable = true;
+		Quest quest = quest(boost);
+		boolean usable = quest == null || account.getQuests().get(quest) == QuestState.FINISHED;
+		String note = usable ? "" : "Needs " + quest.getName();
 		if (boost == Boost.SPICY_STEW)
 		{
 			DiaryItem spice = spice(need.getSkill());
 			items.add(item(DiaryItem.PLAIN_STEW, 1));
 			if (spice != null)
 			{
-				items.add(item(spice, doses(gap)));
+				items.add(item(spice, doses(withSaw ? gap - Boost.CRYSTAL_SAW.getFlat() : gap)));
 			}
-			usable = spice != null
-				&& account.getQuests().get(Quest.RECIPE_FOR_DISASTER__EVIL_DAVE) == QuestState.FINISHED;
-			note = usable ? "" : "Needs " + Quest.RECIPE_FOR_DISASTER__EVIL_DAVE.getName();
 		}
 		else if (boost.getItem() != null)
 		{
@@ -135,7 +133,23 @@ public final class BoostGuide
 			owned &= account.count(part.getItem()).total() >= part.getQuantity();
 		}
 		return new Option(boost.getDisplayName() + (withSaw ? " + " + Boost.CRYSTAL_SAW.getDisplayName() : ""), amount,
-			boost.isRandom(), Collections.unmodifiableList(items), note, owned && usable);
+			boost.isRandom(), amount >= gap, Collections.unmodifiableList(items), note, owned && usable);
+	}
+
+	@Nullable
+	private static Quest quest(Boost boost)
+	{
+		switch (boost)
+		{
+			case SPICY_STEW:
+				return Quest.RECIPE_FOR_DISASTER__EVIL_DAVE;
+			case OLDAK:
+				return Quest.DEATH_TO_THE_DORGESHUUN;
+			case ELIDINIS_STATUETTE:
+				return Quest.SPIRITS_OF_THE_ELID;
+			default:
+				return null;
+		}
 	}
 
 	private static ItemNeed item(DiaryItem item, int quantity)

@@ -975,6 +975,7 @@
       "id": "varrock_hard_10",
       "tier": "HARD",
       "text": "Squeeze through the obstacle pipe in Edgeville dungeon.",
+      "journalText": "Squeeze through an obstacle pipe in Edgeville dungeon.",
       "done": {
         "var": "VARROCK_2",
         "bit": 6

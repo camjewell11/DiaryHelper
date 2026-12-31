@@ -72,11 +72,11 @@ final class TaskDetails
 		parent.add(link);
 	}
 
-	/** Coloured by whether the account meets it without a boost. */
+	/** Coloured by whether the account meets it, could with a boost, or neither. */
 	static JTextArea requirement(Requirement requirement, AccountSnapshot account, int width)
 	{
 		Color color = account == null ? Color.WHITE
-			: Ui.color(requirement.evaluate(account, BoostPool.none()).getOutcome());
+			: Ui.color(requirement.evaluate(account, BoostPool.none()).withEveryBoost());
 		return Ui.small("- " + requirement.describe(), color, width);
 	}
 
@@ -103,14 +103,24 @@ final class TaskDetails
 			int gap = level.getLevel() - account.getLevels().get(level.getSkill());
 			heading(parent, "Boosts for " + level.getLevel() + " " + level.getSkill().getName() + " (needs +" + gap + ")",
 				width);
-			options.forEach(option -> boost(parent, option, account, width));
+			boolean enough = true;
+			for (BoostGuide.Option option : options)
+			{
+				if (enough && !option.isEnough())
+				{
+					enough = false;
+					parent.add(Ui.small("Not enough alone:", Ui.MUTED, width));
+				}
+				boost(parent, option, account, width);
+			}
 		}
 	}
 
 	private static void boost(JPanel parent, BoostGuide.Option option, AccountSnapshot account, int width)
 	{
 		String text = "- " + option.getName() + (option.isRandom() ? ", up to +" : ", +") + option.getAmount();
-		Color color = option.isAvailable() ? Ui.color(Outcome.MET) : Color.WHITE;
+		Color color = !option.isEnough() ? Ui.MUTED
+			: option.isAvailable() ? Ui.color(Outcome.MET) : Color.WHITE;
 		if (option.getItems().size() == 1)
 		{
 			text += ": " + where(option.getItems().get(0), account);

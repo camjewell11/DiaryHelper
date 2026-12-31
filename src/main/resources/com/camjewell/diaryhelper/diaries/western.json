@@ -140,6 +140,7 @@
       "id": "western_easy_07",
       "tier": "EASY",
       "text": "Teleport to Pest Control using the Minigame Teleport.",
+      "journalText": "Teleport to Pest Control using the Minigame teleports.",
       "done": {
         "var": "WESTERN_1",
         "bit": 7

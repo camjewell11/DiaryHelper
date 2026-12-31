@@ -457,6 +457,7 @@
       "id": "morytania_medium_08",
       "tier": "MEDIUM",
       "text": "Make a batch of cannonballs at the Port Phasmatys furnace.",
+      "journalText": "Make a batch of steel cannonballs at the Port Phasmatys furnace.",
       "done": {
         "var": "MORYTANIA_1",
         "bit": 19

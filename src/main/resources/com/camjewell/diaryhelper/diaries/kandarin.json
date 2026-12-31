@@ -942,7 +942,8 @@
           },
           {
             "skill": "DEFENCE",
-            "level": 50
+            "level": 50,
+            "boostable": false
           },
           {
             "check": "Penance Queen killed at least once"

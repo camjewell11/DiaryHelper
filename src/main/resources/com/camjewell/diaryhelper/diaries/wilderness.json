@@ -42,6 +42,7 @@
       "id": "wilderness_easy_03",
       "tier": "EASY",
       "text": "Pray at the Chaos Altar in the Western Wilderness.",
+      "journalText": "Pray at the Chaos Altar in Western Wilderness.",
       "done": {
         "var": "WILDERNESS_1",
         "bit": 3

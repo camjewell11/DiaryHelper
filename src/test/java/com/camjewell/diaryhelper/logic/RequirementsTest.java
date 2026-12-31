@@ -8,6 +8,7 @@ import com.camjewell.diaryhelper.data.Tier;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.stream.Collectors;
 import net.runelite.api.Quest;
 import net.runelite.api.QuestState;
 import net.runelite.api.Skill;
@@ -30,7 +31,8 @@ public class RequirementsTest
 	{
 		Evaluation evaluation = requirement.evaluate(account, boosts);
 		assertEquals(outcome, evaluation.getOutcome());
-		assertEquals(List.of(problems), evaluation.getProblems());
+		assertEquals(List.of(problems),
+			evaluation.getProblems().stream().map(Evaluation.Problem::getText).collect(Collectors.toList()));
 	}
 
 	private static TaskStatus status(AccountSnapshot account, BoostPool boosts, Set<String> done, DiaryTask task)
@@ -53,6 +55,26 @@ public class RequirementsTest
 		// Something definitely missing outweighs something unknown
 		assertEquals(TaskStatus.MISSING, status(LEVEL_50, BoostPool.none(), Set.of(), Fixtures.task("c", Tier.EASY, "C",
 			1, new Requirements.ManualCheck("rank"), Fixtures.skill(Skill.CRAFTING, 53))));
+	}
+
+	/** 85 to 90 Smithing takes a spicy stew, whether or not the player selected it. */
+	@Test
+	public void marksLevelsThatAnyBoostCouldReach()
+	{
+		AccountSnapshot account = LEVEL_50.toBuilder().level(Skill.SMITHING, 85).build();
+		Requirement near = Fixtures.skill(Skill.SMITHING, 90);
+		Requirement far = Fixtures.skill(Skill.SMITHING, 91);
+		Requirement fixed = Fixtures.unboostable(Skill.SMITHING, 90);
+		Evaluation all = Requirements.all(List.of(near, far, fixed), account, BoostPool.none());
+		assertEquals(Outcome.UNMET, all.getOutcome());
+		assertEquals(List.of(Outcome.BOOST, Outcome.UNMET, Outcome.UNMET),
+			all.getProblems().stream().map(Evaluation.Problem::getOutcome).collect(Collectors.toList()));
+
+		Evaluation any = new Requirements.Any(List.of(near, far)).evaluate(account, BoostPool.none());
+		assertEquals(Outcome.UNMET, any.getOutcome());
+		assertEquals(Outcome.BOOST, any.withEveryBoost());
+		assertEquals(Outcome.UNMET, new Requirements.All(List.of(near, far)).evaluate(account, BoostPool.none())
+			.withEveryBoost());
 	}
 
 	@Test
@@ -140,7 +162,7 @@ public class RequirementsTest
 		Requirement either = new Requirements.Any(List.of(magic, ranged));
 		check(either, LEVEL_50, BoostPool.none(), Outcome.UNMET, "Magic 50/60 or Ranged 50/55");
 		assertEquals(5, either.evaluate(LEVEL_50, BoostPool.none()).getLevelsMissing());
-		check(either, LEVEL_50, pool(Boost.RANGING_POTION), Outcome.BOOST, "Needs +5 Ranged (Ranging potion)");
+		check(either, LEVEL_50, pool(Boost.RANGING_POTION), Outcome.BOOST, "Needs +5 Ranged (Ranging or bastion potion)");
 		check(either, LEVEL_50.toBuilder().level(Skill.MAGIC, 60).build(), BoostPool.none(), Outcome.MET);
 	}
 

@@ -603,7 +603,8 @@
           },
           {
             "skill": "DEFENCE",
-            "level": 30
+            "level": 30,
+            "boostable": false
           }
         ]
       },

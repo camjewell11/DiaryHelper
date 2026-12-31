@@ -3,6 +3,7 @@ package com.camjewell.diaryhelper.ui;
 import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.logic.AccountSnapshot;
 import com.camjewell.diaryhelper.logic.DiaryView;
+import com.camjewell.diaryhelper.logic.Evaluation;
 import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.Color;
 import java.util.function.Consumer;
@@ -48,9 +49,9 @@ final class TaskRow
 		top.add(Ui.small(statusText, status == null ? Ui.MUTED : color, TEXT_WIDTH));
 		if (status != null && status != TaskStatus.COMPLETED && view.getEvaluation() != null)
 		{
-			for (String problem : view.getEvaluation().getProblems())
+			for (Evaluation.Problem problem : view.getEvaluation().getProblems())
 			{
-				top.add(Ui.small("- " + problem, color, TEXT_WIDTH));
+				top.add(Ui.small("- " + problem.getText(), Ui.color(problem.getOutcome()), TEXT_WIDTH));
 			}
 		}
 		Ui.onClick(top, () -> toggle.accept(task.getId()));

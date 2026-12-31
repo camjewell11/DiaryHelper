@@ -4,7 +4,10 @@ import com.camjewell.diaryhelper.Fixtures;
 import com.camjewell.diaryhelper.data.DiaryItem;
 import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.data.ItemNeed;
+import java.util.Arrays;
+import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
 import java.util.stream.Collectors;
 import net.runelite.api.QuestState;
 import net.runelite.api.Skill;
@@ -25,7 +28,7 @@ public class BoostGuideTest
 
 	private static List<String> names(List<BoostGuide.Option> options)
 	{
-		return options.stream().map(BoostGuide.Option::getName).collect(Collectors.toList());
+		return options.stream().filter(BoostGuide.Option::isEnough).map(BoostGuide.Option::getName).collect(Collectors.toList());
 	}
 
 	private static Requirements.SkillLevel level(Skill skill, int level)
@@ -42,7 +45,60 @@ public class BoostGuideTest
 		BoostGuide.Option first = BoostGuide.options(fishing, with(LEVEL_50, DiaryItem.SUPER_FISHING_POTION, 1)).get(0);
 		assertEquals("Super fishing potion", first.getName());
 		assertTrue(first.isAvailable());
-		assertEquals(List.of(), BoostGuide.options(level(Skill.FISHING, 60), LEVEL_50));
+		assertEquals(List.of(), names(BoostGuide.options(level(Skill.FISHING, 60), LEVEL_50)));
+	}
+
+	@Test
+	public void boostsThatAreNotEnoughComeLast()
+	{
+		List<BoostGuide.Option> options = BoostGuide.options(level(Skill.SMITHING, 53), LEVEL_50);
+		assertEquals(List.of("Kovac's grog", "Spicy stew (random)", "Dwarven stout(m)", "Dwarven stout"),
+			options.stream().map(BoostGuide.Option::getName).collect(Collectors.toList()));
+		assertEquals(List.of(true, true, false, false),
+			options.stream().map(BoostGuide.Option::isEnough).collect(Collectors.toList()));
+	}
+
+	/** Every boostable level in the diaries has a boost that isn't random, except Construction outside a house. */
+	@Test
+	public void everyBoostableLevelHasAGuaranteedBoost()
+	{
+		Fixtures.bundled().stream().flatMap(region -> region.getTasks().stream()).forEach(task ->
+			BoostGuide.levels(task.getRequirements(), Fixtures.account(1, QuestState.FINISHED)).forEach(level ->
+			{
+				AccountSnapshot account = Fixtures.account(level.getLevel() - 1, QuestState.FINISHED);
+				assertTrue(task.getId() + " " + level.describe(), BoostGuide.options(level, account).stream()
+					.anyMatch(option -> option.isEnough() && (!option.isRandom()
+						|| level.getSkill() == Skill.CONSTRUCTION && !level.isHouse())));
+			}));
+	}
+
+	/** The best guaranteed boost at level 80, from the OSRS Wiki's tables. */
+	@Test
+	public void largestGuaranteedBoosts()
+	{
+		Map<Skill, Integer> expected = new EnumMap<>(Skill.class);
+		expected.put(Skill.AGILITY, 5);
+		expected.put(Skill.COOKING, 6);
+		expected.put(Skill.CRAFTING, 4);
+		expected.put(Skill.FARMING, 3);
+		expected.put(Skill.FIREMAKING, 1);
+		expected.put(Skill.FISHING, 6);
+		expected.put(Skill.FLETCHING, 4);
+		expected.put(Skill.HERBLORE, 4);
+		expected.put(Skill.HITPOINTS, 16);
+		expected.put(Skill.HUNTER, 6);
+		expected.put(Skill.MAGIC, 12);
+		expected.put(Skill.MINING, 3);
+		expected.put(Skill.RANGED, 12);
+		expected.put(Skill.RUNECRAFT, 1);
+		expected.put(Skill.SLAYER, 5);
+		expected.put(Skill.SMITHING, 4);
+		expected.put(Skill.STRENGTH, 17);
+		expected.put(Skill.THIEVING, 3);
+		expected.put(Skill.WOODCUTTING, 3);
+		expected.forEach((skill, most) -> assertEquals(skill.getName(), most.intValue(), Arrays.stream(Boost.values())
+			.filter(boost -> !boost.isRandom() && boost.getSkills().contains(skill))
+			.mapToInt(boost -> boost.amount(skill, 80)).max().getAsInt()));
 	}
 
 	@Test
