@@ -3,7 +3,6 @@ package com.camjewell.diaryhelper.ui;
 import com.camjewell.diaryhelper.data.Tier;
 import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.TaskStatus;
-import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Component;
 import java.awt.GridLayout;
@@ -12,11 +11,8 @@ import java.util.List;
 import java.util.function.Consumer;
 import javax.swing.BorderFactory;
 import javax.swing.Box;
-import javax.swing.JLabel;
+import javax.swing.JComponent;
 import javax.swing.JPanel;
-import javax.swing.SwingConstants;
-import net.runelite.client.ui.ColorScheme;
-import net.runelite.client.ui.FontManager;
 
 /**
  * The total, and every region with its progress per tier.
@@ -27,70 +23,78 @@ final class OverviewView
 	{
 	}
 
-	static void build(JPanel content, DiaryView view, Consumer<String> openRegion)
+	static void build(JPanel content, DiaryView view, Consumer<String> openRegion, Consumer<TaskStatus> openStatus)
 	{
 		List<DiaryView.TaskView> all = new ArrayList<>();
 		view.getRegions().forEach(region -> all.addAll(region.getTasks()));
 
-		content.add(total(all, view));
+		content.add(total(all, view, openStatus));
 		for (DiaryView.RegionView region : view.getRegions())
 		{
-			content.add(Box.createVerticalStrut(6));
+			content.add(Box.createVerticalStrut(Ui.GAP));
 			content.add(region(region, openRegion));
 		}
 	}
 
-	private static JPanel total(List<DiaryView.TaskView> tasks, DiaryView view)
+	private static JPanel total(List<DiaryView.TaskView> tasks, DiaryView view, Consumer<TaskStatus> openStatus)
 	{
-		JPanel panel = Ui.column(ColorScheme.DARKER_GRAY_COLOR);
-		panel.setBorder(BorderFactory.createEmptyBorder(8, 8, 8, 8));
-		int width = Ui.CONTENT_WIDTH - 16;
+		Card card = Ui.card();
 		if (view.getAccount() == null)
 		{
-			panel.add(Ui.text("Log in to see what you can do", Color.WHITE, FontManager.getRunescapeBoldFont(), width));
-			return panel;
+			card.add(Ui.text("Log in to see what you can do", Ui.TEXT, Ui.HEADING, Ui.CARD_WIDTH));
+			return card;
 		}
+		long done = DiaryView.count(tasks, TaskStatus.COMPLETED);
+		card.add(Ui.label(done + " of " + tasks.size() + " done", Ui.TEXT, Ui.TITLE));
+		card.add(Box.createVerticalStrut(8));
+		card.add(statusBar(tasks, 8));
+		card.add(Box.createVerticalStrut(10));
+
+		JPanel buttons = Ui.grid(3);
+		for (TaskStatus status : List.of(TaskStatus.CAN_DO, TaskStatus.CAN_BOOST, TaskStatus.NEEDS_CHECKING))
+		{
+			Card button = new Card(Ui.CONTROL, Ui.CONTROL_HOVER);
+			button.setLayout(new GridLayout(2, 1));
+			button.setBorder(BorderFactory.createEmptyBorder(5, 2, 6, 2));
+			button.add(Ui.centered(String.valueOf(DiaryView.count(tasks, status)), Ui.color(status), Ui.TITLE));
+			button.add(Ui.centered(Ui.shortName(status), Ui.TEXT, Ui.SMALL));
+			for (Component part : button.getComponents())
+			{
+				((JComponent) part).setToolTipText(status.getDisplayName());
+			}
+			Ui.onClick(button, () -> openStatus.accept(status));
+			buttons.add(button);
+		}
+		card.add(buttons);
+		return card;
+	}
+
+	/** What is done, then what could be done. */
+	static JComponent statusBar(List<DiaryView.TaskView> tasks, int height)
+	{
+		ProgressBar bar = new ProgressBar(tasks.size(), height);
+		for (TaskStatus status : List.of(TaskStatus.COMPLETED, TaskStatus.CAN_DO, TaskStatus.CAN_BOOST))
+		{
+			bar.part(DiaryView.count(tasks, status), Ui.color(status));
+		}
+		return bar;
+	}
+
+	/** How many tasks can be done now, or null when there is nothing to say. */
+	static JComponent ready(List<DiaryView.TaskView> tasks)
+	{
 		long now = DiaryView.count(tasks, TaskStatus.CAN_DO);
-		long boost = DiaryView.count(tasks, TaskStatus.CAN_BOOST);
-		long check = DiaryView.count(tasks, TaskStatus.NEEDS_CHECKING);
-		panel.add(Ui.text(now + (now == 1 ? " task" : " tasks") + " you can do now", Ui.color(TaskStatus.CAN_DO),
-			FontManager.getRunescapeBoldFont(), width));
-		if (boost > 0)
-		{
-			panel.add(Ui.small(boost + " more with a boost", Ui.color(TaskStatus.CAN_BOOST), width));
-		}
-		if (check > 0)
-		{
-			panel.add(Ui.small(check + (check == 1 ? " needs" : " need") + " checking",
-				Ui.color(TaskStatus.NEEDS_CHECKING), width));
-		}
-		return panel;
+		return now == 0 ? null : Ui.pill(now + " now", Ui.color(TaskStatus.CAN_DO));
 	}
 
 	private static JPanel region(DiaryView.RegionView region, Consumer<String> openRegion)
 	{
-		JPanel card = Ui.column(ColorScheme.DARKER_GRAY_COLOR);
-		card.setBorder(BorderFactory.createEmptyBorder(6, 8, 6, 8));
+		Card card = Ui.card();
+		card.add(Ui.row(Ui.label(region.getRegion().getName(), Ui.TEXT, Ui.BODY_BOLD),
+			region.isSynced() ? ready(region.getTasks()) : Ui.label("Not synced", Ui.MUTED, Ui.SMALL)));
+		card.add(Box.createVerticalStrut(8));
 
-		JPanel header = new JPanel(new BorderLayout());
-		header.setOpaque(false);
-		header.setAlignmentX(Component.LEFT_ALIGNMENT);
-		JLabel name = new JLabel(region.getRegion().getName());
-		name.setFont(FontManager.getRunescapeBoldFont());
-		name.setForeground(Color.WHITE);
-		header.add(name, BorderLayout.WEST);
-
-		long now = DiaryView.count(region.getTasks(), TaskStatus.CAN_DO);
-		JLabel state = new JLabel(region.isSynced() ? now + " now" : "Not synced", SwingConstants.RIGHT);
-		state.setFont(FontManager.getRunescapeSmallFont());
-		state.setForeground(region.isSynced() && now > 0 ? Ui.color(TaskStatus.CAN_DO) : Ui.MUTED);
-		header.add(state, BorderLayout.EAST);
-		card.add(header);
-		card.add(Box.createVerticalStrut(4));
-
-		JPanel tiers = new JPanel(new GridLayout(1, Tier.values().length, 4, 0));
-		tiers.setOpaque(false);
-		tiers.setAlignmentX(Component.LEFT_ALIGNMENT);
+		JPanel tiers = Ui.grid(Tier.values().length);
 		for (Tier tier : Tier.values())
 		{
 			tiers.add(tier(region, tier));
@@ -105,18 +109,14 @@ final class OverviewView
 		List<DiaryView.TaskView> tasks = region.tier(tier);
 		long done = DiaryView.count(tasks, TaskStatus.COMPLETED);
 		boolean complete = region.isSynced() && done == tasks.size();
+		Color color = complete ? Ui.color(TaskStatus.CAN_DO) : Ui.TEXT;
 
-		JPanel cell = new JPanel(new GridLayout(2, 1));
-		cell.setBackground(ColorScheme.DARK_GRAY_COLOR);
-		cell.setBorder(BorderFactory.createEmptyBorder(3, 2, 3, 2));
-		JLabel name = new JLabel(tier.getDisplayName(), SwingConstants.CENTER);
-		name.setFont(FontManager.getRunescapeSmallFont());
-		name.setForeground(Ui.MUTED);
-		JLabel count = new JLabel((region.isSynced() ? done : "?") + "/" + tasks.size(), SwingConstants.CENTER);
-		count.setFont(FontManager.getRunescapeSmallFont());
-		count.setForeground(complete ? Ui.color(TaskStatus.CAN_DO) : Color.WHITE);
-		cell.add(name);
-		cell.add(count);
+		JPanel cell = Ui.column();
+		cell.add(Ui.label(tier.getDisplayName(), Ui.MUTED, Ui.SMALL));
+		cell.add(Box.createVerticalStrut(1));
+		cell.add(Ui.label((region.isSynced() ? done : "?") + "/" + tasks.size(), color, Ui.BODY));
+		cell.add(Box.createVerticalStrut(4));
+		cell.add(new ProgressBar(tasks.size(), 4).part(done, complete ? color : Ui.ACCENT));
 		return cell;
 	}
 }

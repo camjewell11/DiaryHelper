@@ -12,26 +12,26 @@ import java.awt.Dimension;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.Locale;
 import java.util.Objects;
 import java.util.function.Consumer;
 import java.util.function.Function;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
+import javax.swing.BorderFactory;
 import javax.swing.Box;
 import javax.swing.JCheckBox;
 import javax.swing.JComboBox;
 import javax.swing.JComponent;
-import javax.swing.JLabel;
 import javax.swing.JPanel;
-import javax.swing.JTextArea;
 import javax.swing.Timer;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 import lombok.Value;
 import net.runelite.api.Skill;
 import net.runelite.client.ui.ColorScheme;
-import net.runelite.client.ui.FontManager;
+import net.runelite.client.ui.components.FlatTextField;
 import net.runelite.client.ui.components.IconTextField;
 
 /**
@@ -41,19 +41,22 @@ import net.runelite.client.ui.components.IconTextField;
 final class TaskListView
 {
 	private static final String FILTERS_SECTION = "TASKS:FILTERS";
+	private static final List<TaskStatus> STATUSES = List.of(TaskStatus.CAN_DO, TaskStatus.CAN_BOOST,
+		TaskStatus.MISSING, TaskStatus.NEEDS_CHECKING, TaskStatus.COMPLETED);
 	private static final int PAGE = 40;
 	private static final int SEARCH_DELAY_MS = 200;
-	private static final int LABEL_WIDTH = 52;
-	private static final int ROW_HEIGHT = 24;
+	private static final int LABEL_WIDTH = 54;
+	private static final int ROW_HEIGHT = 28;
 
 	private final PanelState state;
 	private final TaskQuery query;
 	private final Runnable redraw;
 
-	private final JPanel root = Ui.column(ColorScheme.DARK_GRAY_COLOR);
-	private final JPanel filters = Ui.column(ColorScheme.DARK_GRAY_COLOR);
-	private final JPanel filterTitle = Ui.column(ColorScheme.DARK_GRAY_COLOR);
-	private final JPanel results = Ui.column(ColorScheme.DARK_GRAY_COLOR);
+	private final JPanel root = Ui.column();
+	private final JPanel filters = Ui.column();
+	private final JPanel statuses = Ui.grid(3);
+	private final JPanel filterButtons = Ui.grid(2);
+	private final JPanel results = Ui.column();
 	private final IconTextField search = new IconTextField();
 	private final Timer searchTimer;
 	/** Copies the query into each control. */
@@ -89,13 +92,16 @@ final class TaskListView
 		});
 		searchTimer.setRepeats(false);
 		buildSearch();
-		root.add(Box.createVerticalStrut(4));
+		root.add(Box.createVerticalStrut(Ui.GAP));
+		root.add(statuses);
+		root.add(Box.createVerticalStrut(Ui.GAP));
 		combo(root, "Sort", options(Stream.of(TaskSort.values()), TaskSort::getDisplayName, null),
 			query::getSort, query::setSort);
-		root.add(filterTitle);
+		root.add(Box.createVerticalStrut(4));
+		root.add(filterButtons);
 		root.add(filters);
 		buildFilters(regions);
-		root.add(Box.createVerticalStrut(4));
+		root.add(Box.createVerticalStrut(Ui.GAP));
 		root.add(results);
 		fill();
 	}
@@ -121,6 +127,15 @@ final class TaskListView
 		save();
 	}
 
+	/** Shows every task with this status. */
+	void showStatus(TaskStatus status)
+	{
+		reset();
+		query.setStatus(status);
+		fill();
+		save();
+	}
+
 	private void reset()
 	{
 		searchTimer.stop();
@@ -136,6 +151,12 @@ final class TaskListView
 	{
 		limit = PAGE;
 		state.saveQuery();
+	}
+
+	private void pickStatus(TaskStatus status)
+	{
+		query.setStatus(status);
+		changed();
 	}
 
 	private void changed()
@@ -157,7 +178,14 @@ final class TaskListView
 		search.setBackground(ColorScheme.DARKER_GRAY_COLOR);
 		search.setHoverBackgroundColor(ColorScheme.DARK_GRAY_HOVER_COLOR);
 		search.setToolTipText("Task, region, skill, quest or item");
-		size(search, Ui.CONTENT_WIDTH, 28);
+		for (Component part : search.getComponents())
+		{
+			if (part instanceof FlatTextField)
+			{
+				Ui.smooth(((FlatTextField) part).getTextField()).setFont(Ui.BODY);
+			}
+		}
+		size(search, Ui.CONTENT_WIDTH, 32);
 		search.addClearListener(searchTimer::restart);
 		search.getDocument().addDocumentListener(new DocumentListener()
 		{
@@ -193,6 +221,7 @@ final class TaskListView
 
 	private void buildFilters(List<DiaryView.RegionView> regions)
 	{
+		filters.add(Box.createVerticalStrut(Ui.GAP));
 		List<DiaryRegion> diaries = regions.stream().map(DiaryView.RegionView::getRegion).collect(Collectors.toList());
 		List<Option<String>> regionOptions = options(diaries.stream().map(DiaryRegion::getId),
 			id -> diaries.stream().filter(region -> region.getId().equals(id)).findFirst().get().getName(), null);
@@ -200,14 +229,14 @@ final class TaskListView
 		combo(filters, "Region", regionOptions, query::getRegion, query::setRegion);
 		combo(filters, "Tier", options(Stream.of(Tier.values()), Tier::getDisplayName, "Any"),
 			query::getTier, query::setTier);
-		combo(filters, "Status", options(Stream.of(TaskStatus.values()), TaskStatus::getDisplayName, "Any"),
-			query::getStatus, query::setStatus);
 		combo(filters, "Skill", options(Stream.of(Skill.values())
 			.sorted(Comparator.comparing(Skill::getName)), Skill::getName, "Any"), query::getSkill, query::setSkill);
 
-		JCheckBox hide = new JCheckBox("Hide completed");
-		hide.setFont(FontManager.getRunescapeSmallFont());
-		hide.setBackground(ColorScheme.DARK_GRAY_COLOR);
+		JCheckBox hide = Ui.smooth(new JCheckBox("Hide completed"));
+		hide.setFont(Ui.BODY);
+		hide.setForeground(Ui.TEXT);
+		hide.setOpaque(false);
+		hide.setFocusable(false);
 		hide.setAlignmentX(Component.LEFT_ALIGNMENT);
 		hide.addActionListener(e ->
 		{
@@ -216,15 +245,6 @@ final class TaskListView
 		});
 		controls.add(() -> hide.setSelected(query.isHideCompleted()));
 		filters.add(hide);
-
-		JTextArea clear = Ui.small("Clear search and filters", ColorScheme.BRAND_ORANGE, Ui.CONTENT_WIDTH);
-		Ui.onClick(clear, () ->
-		{
-			reset();
-			fill();
-			changed();
-		});
-		filters.add(clear);
 	}
 
 	private static <T> List<Option<T>> options(Stream<T> values, Function<T, String> name, String any)
@@ -241,9 +261,9 @@ final class TaskListView
 	private <T> void combo(JPanel parent, String title, List<Option<T>> options, Supplier<T> get,
 		Consumer<T> set)
 	{
-		JComboBox<Option<T>> box = new JComboBox<>();
+		JComboBox<Option<T>> box = Ui.smooth(new JComboBox<>());
 		options.forEach(box::addItem);
-		box.setFont(FontManager.getRunescapeSmallFont());
+		box.setFont(Ui.BODY);
 		box.setFocusable(false);
 		box.setMaximumRowCount(12);
 		box.addActionListener(e ->
@@ -267,7 +287,7 @@ final class TaskListView
 			box.setSelectedIndex(index);
 		});
 		parent.add(labelled(title, size(box, Ui.CONTENT_WIDTH - LABEL_WIDTH, ROW_HEIGHT)));
-		parent.add(Box.createVerticalStrut(2));
+		parent.add(Box.createVerticalStrut(4));
 	}
 
 	private static JPanel labelled(String title, JComponent field)
@@ -275,17 +295,9 @@ final class TaskListView
 		JPanel row = new JPanel(new BorderLayout());
 		row.setOpaque(false);
 		row.setAlignmentX(Component.LEFT_ALIGNMENT);
-		row.add(size(label(title), LABEL_WIDTH, ROW_HEIGHT), BorderLayout.WEST);
+		row.add(size(Ui.label(title, Ui.MUTED, Ui.BODY), LABEL_WIDTH, ROW_HEIGHT), BorderLayout.WEST);
 		row.add(field, BorderLayout.CENTER);
 		return size(row, Ui.CONTENT_WIDTH, ROW_HEIGHT);
-	}
-
-	private static JLabel label(String text)
-	{
-		JLabel label = new JLabel(text);
-		label.setFont(FontManager.getRunescapeSmallFont());
-		label.setForeground(Ui.MUTED);
-		return label;
 	}
 
 	/** Fixes the size, so a long entry can't make the panel wider. */
@@ -302,12 +314,28 @@ final class TaskListView
 	void update(DiaryView view, Consumer<String> toggle)
 	{
 		boolean open = state.isExpanded(FILTERS_SECTION);
-		int active = query.activeFilters();
-		filterTitle.removeAll();
-		JTextArea title = Ui.small((open ? "- " : "+ ") + "Filters" + (active == 0 ? "" : " (" + active + " on)"),
-			ColorScheme.BRAND_ORANGE, Ui.CONTENT_WIDTH);
-		Ui.onClick(title, () -> toggle.accept(FILTERS_SECTION));
-		filterTitle.add(title);
+		// The status has its own buttons
+		int active = query.activeFilters() - (query.getStatus() == null ? 0 : 1);
+		statuses.removeAll();
+		statuses.add(new FlatButton("All", null, query.getStatus() == null, () -> pickStatus(null)));
+		for (TaskStatus status : STATUSES)
+		{
+			FlatButton button = new FlatButton(Ui.shortName(status), Glyph.dot(Ui.color(status)),
+				query.getStatus() == status, () -> pickStatus(status));
+			button.setBorder(BorderFactory.createEmptyBorder());
+			button.setFont(Ui.SMALL.deriveFont(12f));
+			button.setToolTipText(status.getDisplayName());
+			statuses.add(button);
+		}
+		filterButtons.removeAll();
+		filterButtons.add(new FlatButton("Filters" + (active == 0 ? "" : " (" + active + ")"), Glyph.chevron(open),
+			false, () -> toggle.accept(FILTERS_SECTION)));
+		filterButtons.add(new FlatButton("Clear all", null, false, () ->
+		{
+			reset();
+			fill();
+			changed();
+		}));
 		filters.setVisible(open);
 
 		results.removeAll();
@@ -315,23 +343,20 @@ final class TaskListView
 		results.add(Ui.small(matches.size() + (matches.size() == 1 ? " task" : " tasks"), Ui.MUTED, Ui.CONTENT_WIDTH));
 		for (TaskQuery.Match match : matches.subList(0, Math.min(limit, matches.size())))
 		{
-			results.add(Box.createVerticalStrut(2));
-			String source = match.getRegion().getName() + " - " + match.getTask().getTask().getTier().getDisplayName();
+			results.add(Box.createVerticalStrut(6));
+			String source = match.getRegion().getName() + ", " + match.getTask().getTask().getTier().getDisplayName().toLowerCase(Locale.ROOT);
 			boolean synced = view.getRegions().stream()
 				.anyMatch(region -> region.getRegion() == match.getRegion() && region.isSynced());
 			results.add(TaskRow.build(match.getTask(), source, view.getAccount(), synced, state, toggle));
 		}
 		if (matches.size() > limit)
 		{
-			JTextArea more = Ui.small("Show more (" + (matches.size() - limit) + " left)", ColorScheme.BRAND_ORANGE,
-				Ui.CONTENT_WIDTH);
-			Ui.onClick(more, () ->
+			results.add(Box.createVerticalStrut(Ui.GAP));
+			results.add(new FlatButton("Show more (" + (matches.size() - limit) + " left)", null, false, () ->
 			{
 				limit += PAGE;
 				redraw.run();
-			});
-			results.add(Box.createVerticalStrut(4));
-			results.add(more);
+			}));
 		}
 	}
 }

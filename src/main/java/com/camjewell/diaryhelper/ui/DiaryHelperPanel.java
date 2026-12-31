@@ -2,19 +2,13 @@ package com.camjewell.diaryhelper.ui;
 
 import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.logic.DiaryView;
+import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.BorderLayout;
-import java.awt.Color;
-import java.awt.Component;
-import java.awt.GridLayout;
-import javax.swing.BorderFactory;
 import javax.swing.Box;
-import javax.swing.JLabel;
 import javax.swing.JPanel;
-import javax.swing.SwingConstants;
 import javax.swing.SwingUtilities;
 import net.runelite.api.Skill;
-import net.runelite.client.ui.ColorScheme;
-import net.runelite.client.ui.FontManager;
+import net.runelite.client.game.SkillIconManager;
 import net.runelite.client.ui.PluginPanel;
 
 /**
@@ -23,16 +17,18 @@ import net.runelite.client.ui.PluginPanel;
 public class DiaryHelperPanel extends PluginPanel
 {
 	private final PanelState state;
-	private final JPanel content = Ui.column(ColorScheme.DARK_GRAY_COLOR);
+	private final SkillIconManager icons;
+	private final JPanel content = Ui.column();
 
 	private DiaryView view;
 	private TaskListView taskList;
 	/** Drawing is skipped while the panel is closed and caught up on when it opens. */
 	private boolean open;
 
-	public DiaryHelperPanel(PanelState state)
+	public DiaryHelperPanel(PanelState state, SkillIconManager icons)
 	{
 		this.state = state;
+		this.icons = icons;
 		setLayout(new BorderLayout());
 		add(content, BorderLayout.NORTH);
 	}
@@ -107,7 +103,7 @@ public class DiaryHelperPanel extends PluginPanel
 		{
 			content.removeAll();
 			content.add(tabs());
-			content.add(Box.createVerticalStrut(8));
+			content.add(Box.createVerticalStrut(Ui.GAP + 2));
 			fill();
 		}
 		content.revalidate();
@@ -129,7 +125,7 @@ public class DiaryHelperPanel extends PluginPanel
 				content.add(taskList().getComponent());
 				break;
 			case SKILLS:
-				SkillsView.build(content, view, this::openSkill);
+				SkillsView.build(content, view, icons, this::openSkill);
 				break;
 			default:
 				DiaryView.RegionView region = view.getRegions().stream()
@@ -137,7 +133,7 @@ public class DiaryHelperPanel extends PluginPanel
 					.findFirst().orElse(null);
 				if (region == null)
 				{
-					OverviewView.build(content, view, this::openRegion);
+					OverviewView.build(content, view, this::openRegion, this::openStatus);
 				}
 				else
 				{
@@ -157,29 +153,16 @@ public class DiaryHelperPanel extends PluginPanel
 
 	private JPanel tabs()
 	{
-		JPanel row = new JPanel(new GridLayout(1, 3, 4, 0));
-		row.setBackground(ColorScheme.DARK_GRAY_COLOR);
-		row.setAlignmentX(Component.LEFT_ALIGNMENT);
+		JPanel row = Ui.grid(3);
 		row.add(tab("Diaries", PanelState.Tab.DIARIES));
 		row.add(tab("Tasks", PanelState.Tab.TASKS));
 		row.add(tab("Skills", PanelState.Tab.SKILLS));
 		return row;
 	}
 
-	private JLabel tab(String name, PanelState.Tab tab)
+	private FlatButton tab(String name, PanelState.Tab tab)
 	{
-		boolean selected = state.getTab() == tab;
-		JLabel label = new JLabel(name, SwingConstants.CENTER);
-		label.setFont(FontManager.getRunescapeFont());
-		label.setForeground(selected ? Color.WHITE : Ui.MUTED);
-		label.setOpaque(true);
-		label.setBackground(ColorScheme.DARKER_GRAY_COLOR);
-		label.setBorder(BorderFactory.createCompoundBorder(
-			BorderFactory.createMatteBorder(0, 0, 2, 0,
-				selected ? ColorScheme.BRAND_ORANGE : ColorScheme.DARKER_GRAY_COLOR),
-			BorderFactory.createEmptyBorder(5, 0, 4, 0)));
-		Ui.onClick(label, () -> openTab(tab));
-		return label;
+		return new FlatButton(name, null, state.getTab() == tab, () -> openTab(tab));
 	}
 
 	private void openTab(PanelState.Tab tab)
@@ -203,6 +186,12 @@ public class DiaryHelperPanel extends PluginPanel
 	private void openSkill(Skill skill)
 	{
 		taskList().showSkill(skill);
+		openTab(PanelState.Tab.TASKS);
+	}
+
+	private void openStatus(TaskStatus status)
+	{
+		taskList().showStatus(status);
 		openTab(PanelState.Tab.TASKS);
 	}
 

@@ -18,9 +18,8 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 import javax.swing.Box;
+import javax.swing.JComponent;
 import javax.swing.JPanel;
-import javax.swing.JTextArea;
-import net.runelite.client.ui.ColorScheme;
 import net.runelite.client.util.LinkBrowser;
 
 /**
@@ -28,6 +27,8 @@ import net.runelite.client.util.LinkBrowser;
  */
 final class TaskDetails
 {
+	private static final String BULLET = "\u2022";
+
 	private TaskDetails()
 	{
 	}
@@ -52,32 +53,30 @@ final class TaskDetails
 			heading(parent, "Items", width);
 			for (ItemNeed need : task.getItems())
 			{
-				item(parent, "- ", need, account, width);
+				item(parent, BULLET, need, account, width);
 			}
 		}
 		heading(parent, "Steps", width);
 		int number = 1;
 		for (String step : task.getSteps())
 		{
-			parent.add(Ui.small(number++ + ". " + step, Color.WHITE, width));
+			parent.add(Ui.entry(number++ + ".", step, Ui.TEXT, width));
 		}
 		list(parent, "Notes", task.getNotes(), width);
 		heading(parent, "Where", width);
-		parent.add(Ui.small(task.getLocation(), Color.WHITE, width));
+		parent.add(Ui.body(task.getLocation(), Ui.TEXT, width));
 		list(parent, "Not confirmed", task.getUnverified(), width);
 
-		parent.add(Box.createVerticalStrut(4));
-		JTextArea link = Ui.small("Open wiki page", ColorScheme.BRAND_ORANGE, width);
-		Ui.onClick(link, () -> LinkBrowser.browse(task.getWiki()));
-		parent.add(link);
+		parent.add(Box.createVerticalStrut(12));
+		parent.add(new FlatButton("Open wiki page", null, false, () -> LinkBrowser.browse(task.getWiki())));
 	}
 
 	/** Coloured by whether the account meets it, could with a boost, or neither. */
-	static JTextArea requirement(Requirement requirement, AccountSnapshot account, int width)
+	static JComponent requirement(Requirement requirement, AccountSnapshot account, int width)
 	{
-		Color color = account == null ? Color.WHITE
+		Color color = account == null ? Ui.TEXT
 			: Ui.color(requirement.evaluate(account, BoostPool.none()).withEveryBoost());
-		return Ui.small("- " + requirement.describe(), color, width);
+		return Ui.bullet(requirement.describe(), color, width);
 	}
 
 	/** Every item whose amount shows in the task's details. */
@@ -109,7 +108,7 @@ final class TaskDetails
 				if (enough && !option.isEnough())
 				{
 					enough = false;
-					parent.add(Ui.small("Not enough alone:", Ui.MUTED, width));
+					parent.add(Ui.body("Not enough alone:", Ui.MUTED, width));
 				}
 				boost(parent, option, account, width);
 			}
@@ -118,21 +117,21 @@ final class TaskDetails
 
 	private static void boost(JPanel parent, BoostGuide.Option option, AccountSnapshot account, int width)
 	{
-		String text = "- " + option.getName() + (option.isRandom() ? ", up to +" : ", +") + option.getAmount();
+		String text = option.getName() + (option.isRandom() ? ", up to +" : ", +") + option.getAmount();
 		Color color = !option.isEnough() ? Ui.MUTED
-			: option.isAvailable() ? Ui.color(Outcome.MET) : Color.WHITE;
+			: option.isAvailable() ? Ui.color(Outcome.MET) : Ui.TEXT;
 		if (option.getItems().size() == 1)
 		{
 			text += ": " + where(option.getItems().get(0), account);
 		}
-		parent.add(Ui.small(text, color, width));
+		parent.add(Ui.bullet(text, color, width));
 		if (option.getItems().size() > 1)
 		{
-			option.getItems().forEach(need -> item(parent, "   ", need, account, width));
+			option.getItems().forEach(need -> item(parent, "", need, account, width));
 		}
 		if (!option.getNote().isEmpty())
 		{
-			parent.add(Ui.small("   " + option.getNote(), Ui.MUTED, width));
+			parent.add(Ui.entry("", option.getNote(), Ui.MUTED, width));
 		}
 	}
 
@@ -145,7 +144,7 @@ final class TaskDetails
 			return;
 		}
 		heading(parent, "Gear that lowers the level", width);
-		gear.forEach(piece -> item(parent, "- ", new ItemNeed(piece, 1, false, ""), account, width));
+		gear.forEach(piece -> item(parent, BULLET, new ItemNeed(piece, 1, false, ""), account, width));
 	}
 
 	private static Set<DiaryItem> gear(DiaryTask task)
@@ -156,16 +155,16 @@ final class TaskDetails
 		return gear;
 	}
 
-	private static void item(JPanel parent, String bullet, ItemNeed need, AccountSnapshot account, int width)
+	private static void item(JPanel parent, String marker, ItemNeed need, AccountSnapshot account, int width)
 	{
 		String name = (need.getQuantity() > 1 ? String.format(Locale.ENGLISH, "%,d x ", need.getQuantity()) : "")
 			+ need.getItem().getDisplayName() + (need.isOptional() ? " (optional)" : "");
 		boolean found = account != null && account.count(need.getItem()).total() >= need.getQuantity();
-		parent.add(Ui.small(bullet + name + (account == null ? "" : ": " + where(need, account)),
-			found ? Ui.color(Outcome.MET) : Color.WHITE, width));
+		parent.add(Ui.entry(marker, name + (account == null ? "" : ": " + where(need, account)),
+			found ? Ui.color(Outcome.MET) : Ui.TEXT, width));
 		if (!need.getNote().isEmpty())
 		{
-			parent.add(Ui.small("  " + need.getNote(), Ui.MUTED, width));
+			parent.add(Ui.entry("", need.getNote(), Ui.MUTED, width));
 		}
 	}
 
@@ -194,13 +193,13 @@ final class TaskDetails
 		if (!lines.isEmpty())
 		{
 			heading(parent, title, width);
-			lines.forEach(line -> parent.add(Ui.small("- " + line, Ui.MUTED, width)));
+			lines.forEach(line -> parent.add(Ui.bullet(line, Ui.MUTED, width)));
 		}
 	}
 
 	private static void heading(JPanel parent, String title, int width)
 	{
-		parent.add(Box.createVerticalStrut(5));
-		parent.add(Ui.small(title, ColorScheme.BRAND_ORANGE, width));
+		parent.add(Box.createVerticalStrut(10));
+		parent.add(Ui.text(title, Ui.ACCENT, Ui.BODY_BOLD, width));
 	}
 }

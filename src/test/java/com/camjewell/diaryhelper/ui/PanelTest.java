@@ -10,6 +10,7 @@ import com.camjewell.diaryhelper.logic.BoostPool;
 import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.ItemCount;
 import com.camjewell.diaryhelper.logic.TaskQuery;
+import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.Component;
 import java.awt.Container;
 import java.awt.Graphics2D;
@@ -27,10 +28,12 @@ import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 import net.runelite.api.QuestState;
 import net.runelite.api.Skill;
+import net.runelite.client.game.SkillIconManager;
 import net.runelite.client.ui.PluginPanel;
 import net.runelite.client.ui.laf.RuneLiteLAF;
 import net.runelite.http.api.RuneLiteAPI;
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 import org.junit.Test;
 
@@ -61,7 +64,7 @@ public class PanelTest
 		SwingUtilities.invokeAndWait(() ->
 		{
 			RuneLiteLAF.setup();
-			DiaryHelperPanel panel = new DiaryHelperPanel(state);
+			DiaryHelperPanel panel = new DiaryHelperPanel(state, new SkillIconManager());
 			panel.show(view);
 			long start = System.nanoTime();
 			panel.onActivate();
@@ -195,6 +198,40 @@ public class PanelTest
 		state.getQuery().setSkill(Skill.SMITHING);
 		AccountSnapshot account = Fixtures.account(85, QuestState.NOT_STARTED);
 		draw("boostable", state, Fixtures.view(account, BoostPool.none(), Set.of(), REGIONS));
+	}
+
+	private static FlatButton button(Container container, String text)
+	{
+		for (Component child : container.getComponents())
+		{
+			FlatButton found = child instanceof FlatButton && ((FlatButton) child).getText().equals(text)
+				? (FlatButton) child : child instanceof Container ? button((Container) child, text) : null;
+			if (found != null)
+			{
+				return found;
+			}
+		}
+		return null;
+	}
+
+	@Test
+	public void buttonsSwitchTabsAndStatus() throws Exception
+	{
+		SwingUtilities.invokeAndWait(() ->
+		{
+			RuneLiteLAF.setup();
+			PanelState state = state();
+			DiaryHelperPanel panel = new DiaryHelperPanel(state, new SkillIconManager());
+			panel.show(view());
+			panel.onActivate();
+			button(panel, "Tasks").doClick(0);
+			assertEquals(PanelState.Tab.TASKS, state.getTab());
+			button(panel, "Boost").doClick(0);
+			assertEquals(TaskStatus.CAN_BOOST, state.getQuery().getStatus());
+			button(panel, "Clear all").doClick(0);
+			assertNull(state.getQuery().getStatus());
+			panel.close();
+		});
 	}
 
 	@Test

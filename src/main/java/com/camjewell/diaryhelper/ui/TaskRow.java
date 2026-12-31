@@ -6,19 +6,18 @@ import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.Evaluation;
 import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.Color;
+import java.awt.FlowLayout;
 import java.util.function.Consumer;
 import javax.swing.BorderFactory;
+import javax.swing.Box;
 import javax.swing.JPanel;
-import net.runelite.client.ui.ColorScheme;
 
 /**
  * One task with its status and what is missing. Clicking it shows the details.
  */
 final class TaskRow
 {
-	static final int STATUS_BAR = 3;
-	static final int PADDING = 6;
-	static final int TEXT_WIDTH = Ui.CONTENT_WIDTH - STATUS_BAR - 2 * PADDING;
+	private static final int TEXT_WIDTH = Ui.CARD_WIDTH - Card.EDGE;
 
 	private TaskRow()
 	{
@@ -32,34 +31,41 @@ final class TaskRow
 	{
 		DiaryTask task = view.getTask();
 		TaskStatus status = view.getStatus();
+		boolean completed = status == TaskStatus.COMPLETED;
+		boolean expanded = state.isExpanded(task.getId());
 		Color color = Ui.color(status);
 
-		JPanel row = Ui.column(ColorScheme.DARKER_GRAY_COLOR);
-		row.setBorder(BorderFactory.createCompoundBorder(
-			BorderFactory.createMatteBorder(0, STATUS_BAR, 0, 0, color),
-			BorderFactory.createEmptyBorder(4, PADDING, 4, PADDING)));
+		Card row = Ui.card();
+		row.setEdge(color);
+		row.setBorder(BorderFactory.createEmptyBorder(Ui.PADDING, Ui.PADDING + Card.EDGE, Ui.PADDING, Ui.PADDING));
 
-		JPanel top = Ui.column(ColorScheme.DARKER_GRAY_COLOR);
+		JPanel top = Ui.column();
 		if (!source.isEmpty())
 		{
 			top.add(Ui.small(source, Ui.MUTED, TEXT_WIDTH));
 		}
-		top.add(Ui.small(task.getText(), status == TaskStatus.COMPLETED ? Ui.MUTED : Color.WHITE, TEXT_WIDTH));
+		top.add(Ui.body(task.getText(), completed ? Ui.MUTED : Ui.TEXT, TEXT_WIDTH));
+		top.add(Box.createVerticalStrut(5));
 		String statusText = status != null ? status.getDisplayName() : synced ? "Log in to check" : "Not synced";
-		top.add(Ui.small(statusText, status == null ? Ui.MUTED : color, TEXT_WIDTH));
-		if (status != null && status != TaskStatus.COMPLETED && view.getEvaluation() != null)
+		JPanel pill = new JPanel(new FlowLayout(FlowLayout.LEFT, 0, 0));
+		pill.setOpaque(false);
+		pill.add(Ui.pill(statusText, status == null ? Ui.MUTED : color));
+		top.add(Ui.row(pill, Ui.icon(Glyph.chevron(expanded))));
+		if (status != null && !completed && view.getEvaluation() != null
+			&& !view.getEvaluation().getProblems().isEmpty())
 		{
+			top.add(Box.createVerticalStrut(5));
 			for (Evaluation.Problem problem : view.getEvaluation().getProblems())
 			{
-				top.add(Ui.small("- " + problem.getText(), Ui.color(problem.getOutcome()), TEXT_WIDTH));
+				top.add(Ui.bullet(problem.getText(), Ui.color(problem.getOutcome()), TEXT_WIDTH));
 			}
 		}
-		Ui.onClick(top, () -> toggle.accept(task.getId()));
+		Ui.onClick(top, row, () -> toggle.accept(task.getId()));
 		row.add(top);
 
-		if (state.isExpanded(task.getId()))
+		if (expanded)
 		{
-			TaskDetails.build(row, task, status == TaskStatus.COMPLETED, account, TEXT_WIDTH);
+			TaskDetails.build(row, task, completed, account, TEXT_WIDTH);
 		}
 		return row;
 	}

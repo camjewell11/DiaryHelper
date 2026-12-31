@@ -46,6 +46,7 @@ import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.events.ConfigChanged;
 import net.runelite.client.events.RuneScapeProfileChanged;
+import net.runelite.client.game.SkillIconManager;
 import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 import net.runelite.client.ui.ClientToolbar;
@@ -88,6 +89,9 @@ public class DiaryHelperPlugin extends Plugin
 	@Inject
 	private ProgressStore store;
 
+	@Inject
+	private SkillIconManager skillIcons;
+
 	private NavigationButton navigationButton;
 	/** Only used on the Swing thread. */
 	private DiaryHelperPanel panel;
@@ -120,7 +124,8 @@ public class DiaryHelperPlugin extends Plugin
 		List<DiaryRegion> loaded = new DiaryLoader(gson).loadAll();
 		panel = new DiaryHelperPanel(new PanelState(
 			key -> configManager.getConfiguration(DiaryHelperConfig.GROUP, key),
-			(key, value) -> configManager.setConfiguration(DiaryHelperConfig.GROUP, key, value), gson));
+			(key, value) -> configManager.setConfiguration(DiaryHelperConfig.GROUP, key, value), gson),
+			skillIcons);
 		navigationButton = NavigationButton.builder()
 			.tooltip("Diary Helper")
 			.icon(ImageUtil.loadImageResource(DiaryHelperPlugin.class, "panel_icon.png"))

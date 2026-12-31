@@ -7,10 +7,7 @@ import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.Requirement;
 import com.camjewell.diaryhelper.logic.TaskStatus;
 import com.camjewell.diaryhelper.logic.TierSummary;
-import java.awt.BorderLayout;
-import java.awt.Color;
-import java.awt.Component;
-import java.awt.Dimension;
+import java.awt.FlowLayout;
 import java.time.Instant;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
@@ -18,13 +15,11 @@ import java.time.format.FormatStyle;
 import java.util.List;
 import java.util.function.Consumer;
 import java.util.stream.Collectors;
-import javax.swing.BorderFactory;
 import javax.swing.Box;
+import javax.swing.JComponent;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-import javax.swing.JTextArea;
-import net.runelite.client.ui.ColorScheme;
-import net.runelite.client.ui.FontManager;
+import net.runelite.client.util.LinkBrowser;
 
 /**
  * One region: collapsible tiers with their tasks.
@@ -33,6 +28,7 @@ final class RegionDetailView
 {
 	private static final DateTimeFormatter SYNC_TIME =
 		DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM, FormatStyle.SHORT);
+	private static final int TASK_GAP = 4;
 
 	private RegionDetailView()
 	{
@@ -41,17 +37,30 @@ final class RegionDetailView
 	static void build(JPanel content, DiaryView view, DiaryView.RegionView region, PanelState state,
 		Runnable back, Consumer<String> toggle)
 	{
-		JTextArea backLink = Ui.small("< All diaries", ColorScheme.BRAND_ORANGE, Ui.CONTENT_WIDTH);
-		Ui.onClick(backLink, back);
-		content.add(backLink);
-		content.add(Box.createVerticalStrut(4));
-		content.add(Ui.text(region.getRegion().getName() + " Diary", Color.WHITE, FontManager.getRunescapeBoldFont(),
-			Ui.CONTENT_WIDTH));
-		content.add(Ui.small(syncText(region, view), Ui.MUTED, Ui.CONTENT_WIDTH));
+		List<DiaryView.TaskView> tasks = region.getTasks();
+		JPanel buttons = Ui.grid(2);
+		buttons.add(new FlatButton("All diaries", Glyph.back(), false, back));
+		buttons.add(new FlatButton("Open wiki", null, false, () -> LinkBrowser.browse(region.getRegion().getWiki())));
+		content.add(buttons);
+		content.add(Box.createVerticalStrut(Ui.GAP));
+
+		Card card = Ui.card();
+		card.add(Ui.text(region.getRegion().getName(), Ui.TEXT, Ui.TITLE, Ui.CARD_WIDTH));
+		if (region.isSynced())
+		{
+			card.add(Box.createVerticalStrut(4));
+			card.add(Ui.row(Ui.label(DiaryView.count(tasks, TaskStatus.COMPLETED) + " of " + tasks.size() + " done",
+				Ui.TEXT, Ui.BODY), OverviewView.ready(tasks)));
+			card.add(Box.createVerticalStrut(8));
+			card.add(OverviewView.statusBar(tasks, 8));
+		}
+		card.add(Box.createVerticalStrut(6));
+		card.add(Ui.small(syncText(region, view), Ui.MUTED, Ui.CARD_WIDTH));
+		content.add(card);
 
 		for (Tier tier : Tier.values())
 		{
-			content.add(Box.createVerticalStrut(6));
+			content.add(Box.createVerticalStrut(Ui.GAP));
 			tier(content, view.getAccount(), region, tier, state, toggle);
 		}
 	}
@@ -73,31 +82,24 @@ final class RegionDetailView
 		String section = region.getRegion().getId() + ":" + tier.name();
 		boolean expanded = state.isExpanded(section);
 		long done = DiaryView.count(tasks, TaskStatus.COMPLETED);
-		long now = DiaryView.count(tasks, TaskStatus.CAN_DO);
 
-		JPanel header = new JPanel(new BorderLayout())
+		Card header = Ui.card();
+		JLabel name = Ui.label(tier.getDisplayName(), Ui.TEXT, Ui.HEADING);
+		name.setIcon(Glyph.chevron(expanded));
+		name.setIconTextGap(7);
+		JPanel right = new JPanel(new FlowLayout(FlowLayout.RIGHT, 0, 0));
+		right.setOpaque(false);
+		JComponent ready = OverviewView.ready(tasks);
+		if (ready != null)
 		{
-			@Override
-			public Dimension getMaximumSize()
-			{
-				return new Dimension(Integer.MAX_VALUE, getPreferredSize().height);
-			}
-		};
-		header.setAlignmentX(Component.LEFT_ALIGNMENT);
-		header.setBackground(ColorScheme.DARKER_GRAY_COLOR);
-		header.setBorder(BorderFactory.createEmptyBorder(6, 8, 6, 8));
-		JLabel name = new JLabel((expanded ? "- " : "+ ") + tier.getDisplayName() + "  "
-			+ (region.isSynced() ? done : "?") + "/" + tasks.size());
-		name.setFont(FontManager.getRunescapeBoldFont());
-		name.setForeground(Color.WHITE);
-		header.add(name, BorderLayout.WEST);
-		if (now > 0)
-		{
-			JLabel ready = new JLabel(now + " now");
-			ready.setFont(FontManager.getRunescapeSmallFont());
-			ready.setForeground(Ui.color(TaskStatus.CAN_DO));
-			header.add(ready, BorderLayout.EAST);
+			right.add(ready);
+			right.add(Box.createHorizontalStrut(8));
 		}
+		right.add(Ui.label((region.isSynced() ? done : "?") + "/" + tasks.size(), Ui.TEXT, Ui.BODY));
+		header.add(Ui.row(name, right));
+		header.add(Box.createVerticalStrut(8));
+		header.add(new ProgressBar(tasks.size(), 4).part(done,
+			done == tasks.size() ? Ui.color(TaskStatus.CAN_DO) : Ui.ACCENT));
 		Ui.onClick(header, () -> toggle.accept(section));
 		content.add(header);
 
@@ -106,7 +108,7 @@ final class RegionDetailView
 			summary(content, account, region, tasks, section, state, toggle);
 			for (DiaryView.TaskView task : tasks)
 			{
-				content.add(Box.createVerticalStrut(2));
+				content.add(Box.createVerticalStrut(TASK_GAP));
 				content.add(TaskRow.build(task, "", account, region.isSynced(), state, toggle));
 			}
 		}
@@ -127,16 +129,16 @@ final class RegionDetailView
 
 		String section = tierSection + ":SUMMARY";
 		boolean expanded = state.isExpanded(section);
-		JPanel panel = Ui.column(ColorScheme.DARKER_GRAY_COLOR);
-		panel.setBorder(BorderFactory.createEmptyBorder(4, TaskRow.STATUS_BAR + TaskRow.PADDING, 4, TaskRow.PADDING));
-		JTextArea title = Ui.small((expanded ? "- " : "+ ") + "Requirements to finish this tier", Ui.MUTED, TaskRow.TEXT_WIDTH);
-		Ui.onClick(title, () -> toggle.accept(section));
+		Card panel = Ui.card();
+		JPanel title = Ui.row(Ui.label("Needed for this tier", Ui.TEXT, Ui.BODY), Ui.icon(Glyph.chevron(expanded)));
+		Ui.onClick(title, panel, () -> toggle.accept(section));
 		panel.add(title);
 		if (expanded)
 		{
-			combined.forEach(requirement -> panel.add(TaskDetails.requirement(requirement, account, TaskRow.TEXT_WIDTH)));
+			panel.add(Box.createVerticalStrut(6));
+			combined.forEach(requirement -> panel.add(TaskDetails.requirement(requirement, account, Ui.CARD_WIDTH)));
 		}
-		content.add(Box.createVerticalStrut(2));
+		content.add(Box.createVerticalStrut(TASK_GAP));
 		content.add(panel);
 	}
 }
