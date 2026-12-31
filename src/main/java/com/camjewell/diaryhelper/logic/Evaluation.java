@@ -19,7 +19,7 @@ public class Evaluation
 	public static class Problem
 	{
 		String text;
-		/** BOOST when any boost in the game is enough, even one the player didn't select. */
+		/** BOOST when any boost in the game is enough, even one the settings leave out. */
 		Outcome outcome;
 	}
 

@@ -7,7 +7,7 @@ import java.util.Set;
 import net.runelite.api.Skill;
 
 /**
- * The boosts the player says they have.
+ * The boosts that count towards a task's status.
  */
 public class BoostPool
 {

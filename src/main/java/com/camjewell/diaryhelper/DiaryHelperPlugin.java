@@ -9,8 +9,6 @@ import com.camjewell.diaryhelper.data.DiaryTask;
 import com.camjewell.diaryhelper.data.DiaryVar;
 import com.camjewell.diaryhelper.data.QuestVar;
 import com.camjewell.diaryhelper.logic.AccountSnapshot;
-import com.camjewell.diaryhelper.logic.Boost;
-import com.camjewell.diaryhelper.logic.BoostPool;
 import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.JournalMatcher;
 import com.camjewell.diaryhelper.logic.RegionProgress;
@@ -19,7 +17,6 @@ import com.camjewell.diaryhelper.ui.PanelState;
 import com.google.gson.Gson;
 import com.google.inject.Provides;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -426,9 +423,8 @@ public class DiaryHelperPlugin extends Plugin
 		{
 			return;
 		}
-		Collection<Boost> boosts = config.availableBoosts();
 		DiaryView view = DiaryView.create(regions, account, progress,
-			boosts == null ? BoostPool.none() : new BoostPool(boosts), ready);
+			config.countedBoosts().getPool(), ready);
 		if (view.equals(shown))
 		{
 			return;

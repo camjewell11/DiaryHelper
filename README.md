@@ -14,11 +14,11 @@ stopping you from doing the rest. It covers all 492 tasks in the 12 diaries.
 | --- | --- |
 | Completed | The game says the task is done. |
 | Can do now | Your real levels, quests and unlocks are enough. |
-| Can do with a boost | A boost you selected in the plugin's settings closes the gap. |
+| Can do with a boost | A boost closes the gap. |
 | Missing requirements | Something is missing; the task lists what. |
 | Needs checking | The game doesn't tell the plugin enough, such as how far you are in a quest. |
 
-A missing level shows in yellow when some boost is enough, even one you didn't select. A task's details list
+A missing level shows in yellow when some boost is enough, even one you left out in the settings. A task's details list
 every boost for that skill and where you have it, including spicy stews with the spice they need. Those that
 aren't enough alone are listed last. For the tasks where Raiments of the Eye lower the Runecraft level, the
 pieces you own do count.
@@ -28,8 +28,9 @@ in your bank the last time you opened it.
 
 ## Settings
 
-**Available boosts** is empty by default, so choose the boosts you have. Boosts of the same skill don't
-add up, except the crystal saw. Spicy stews are random, so they are only shown as a possibility.
+**Boosts to count** decides which boosts can make a task "Can do with a boost": every boost, only those that aren't
+random, or none. Boosts of the same skill don't add up, except the crystal saw. Spicy stews are random, so they are
+only shown as a possibility.
 
 ## Syncing
 

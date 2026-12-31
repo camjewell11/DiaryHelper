@@ -12,7 +12,6 @@ import java.awt.Dimension;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
-import java.util.Locale;
 import java.util.Objects;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -300,13 +299,13 @@ final class TaskListView
 		return size(row, Ui.CONTENT_WIDTH, ROW_HEIGHT);
 	}
 
-	/** Fixes the size, so a long entry can't make the panel wider. */
+	/** Ignores what the component asks for, so a long entry can't make the panel wider. It still fills the panel. */
 	private static <T extends JComponent> T size(T component, int width, int height)
 	{
 		Dimension size = new Dimension(width, height);
 		component.setMinimumSize(size);
 		component.setPreferredSize(size);
-		component.setMaximumSize(size);
+		component.setMaximumSize(new Dimension(Integer.MAX_VALUE, height));
 		component.setAlignmentX(Component.LEFT_ALIGNMENT);
 		return component;
 	}
@@ -344,7 +343,7 @@ final class TaskListView
 		for (TaskQuery.Match match : matches.subList(0, Math.min(limit, matches.size())))
 		{
 			results.add(Box.createVerticalStrut(6));
-			String source = match.getRegion().getName() + ", " + match.getTask().getTask().getTier().getDisplayName().toLowerCase(Locale.ROOT);
+			String source = match.getRegion().getName() + ", " + match.getTask().getTask().getTier().getDisplayName();
 			boolean synced = view.getRegions().stream()
 				.anyMatch(region -> region.getRegion() == match.getRegion() && region.isSynced());
 			results.add(TaskRow.build(match.getTask(), source, view.getAccount(), synced, state, toggle));

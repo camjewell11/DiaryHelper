@@ -31,7 +31,7 @@ public final class SkillSummary
 		int level;
 		/** Open tasks that ask for exactly this level. */
 		int tasks;
-		/** Open tasks this level is the last thing missing for. */
+		/** Of those, the ones that need nothing else after this level. */
 		int ready;
 	}
 

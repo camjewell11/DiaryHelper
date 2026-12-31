@@ -6,16 +6,20 @@ import com.camjewell.diaryhelper.data.DiaryRegion;
 import com.camjewell.diaryhelper.data.Tier;
 import com.camjewell.diaryhelper.logic.AccountSnapshot;
 import com.camjewell.diaryhelper.logic.Boost;
+import com.camjewell.diaryhelper.logic.BoostChoice;
 import com.camjewell.diaryhelper.logic.BoostPool;
 import com.camjewell.diaryhelper.logic.DiaryView;
 import com.camjewell.diaryhelper.logic.ItemCount;
 import com.camjewell.diaryhelper.logic.TaskQuery;
 import com.camjewell.diaryhelper.logic.TaskStatus;
+import java.awt.Color;
 import java.awt.Component;
 import java.awt.Container;
 import java.awt.Dimension;
+import java.awt.Font;
 import java.awt.Graphics2D;
 import java.awt.GraphicsEnvironment;
+import java.awt.RenderingHints;
 import java.awt.image.BufferedImage;
 import java.io.File;
 import java.io.IOException;
@@ -32,6 +36,7 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.JScrollBar;
 import javax.swing.JScrollPane;
+import javax.swing.JTextArea;
 import javax.swing.SwingUtilities;
 import net.runelite.api.QuestState;
 import net.runelite.api.Skill;
@@ -130,6 +135,33 @@ public class PanelTest
 		}
 	}
 
+	/** Some letters start left of where they are drawn, and text areas cut off what is outside them. */
+	@Test
+	public void firstLettersAreNotCutOff()
+	{
+		for (Font font : List.of(Ui.SMALL, Ui.BODY, Ui.BODY_BOLD))
+		{
+			for (String letter : "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""))
+			{
+				JTextArea area = Ui.text(letter, Color.WHITE, font, 40);
+				int inset = area.getInsets().left;
+				BufferedImage image = new BufferedImage(60, 40, BufferedImage.TYPE_INT_RGB);
+				Graphics2D graphics = image.createGraphics();
+				graphics.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
+				graphics.setFont(font);
+				graphics.drawString(letter, 20, 25);
+				graphics.dispose();
+				for (int x = 0; x < 20 - inset; x++)
+				{
+					for (int y = 0; y < image.getHeight(); y++)
+					{
+						assertEquals(font.getSize() + letter, 0, image.getRGB(x, y) & 0xFFFFFF);
+					}
+				}
+			}
+		}
+	}
+
 	@Test
 	public void overview() throws Exception
 	{
@@ -206,6 +238,11 @@ public class PanelTest
 		state.getQuery().setSkill(Skill.SMITHING);
 		AccountSnapshot account = Fixtures.account(85, QuestState.NOT_STARTED);
 		draw("boostable", state, Fixtures.view(account, BoostPool.none(), Set.of(), REGIONS));
+		state.getQuery().setSkill(null);
+		state.getQuery().setStatus(TaskStatus.CAN_BOOST);
+		state.getQuery().setSearch("w");
+		draw("boost-filter", state, Fixtures.view(Fixtures.account(78, QuestState.FINISHED), BoostChoice.EVERY.getPool(), Set.of(),
+			REGIONS.stream().filter(region -> region.getName().startsWith("W")).collect(Collectors.toList())));
 	}
 
 	/** Syncing again, as opening a journal does, must not move what the player is looking at. */
@@ -231,6 +268,47 @@ public class PanelTest
 				assertEquals(place, List.of(), movesDuring(state, before, next));
 			}
 		}
+	}
+
+	/** Views that are too short to scroll must be as wide as the others. */
+	@Test
+	public void keepsItsWidthWithoutScrolling() throws Exception
+	{
+		assumeFalse(GraphicsEnvironment.isHeadless());
+		SwingUtilities.invokeAndWait(() ->
+		{
+			RuneLiteLAF.setup();
+			PanelState state = state();
+			state.setTab(PanelState.Tab.TASKS);
+			DiaryHelperPanel panel = new DiaryHelperPanel(state, new SkillIconManager());
+			JFrame frame = new JFrame();
+			frame.add(panel.getWrappedPanel());
+			panel.getWrappedPanel().setPreferredSize(new Dimension(242, 700));
+			panel.show(view());
+			panel.onActivate();
+			frame.pack();
+			int scrolling = panel.getWidth();
+			assertTrue(panel.getHeight() > 700);
+			state.getQuery().setSearch("nothing like this");
+			panel.onActivate();
+			frame.validate();
+			assertTrue(panel.getHeight() < 700);
+			assertEquals(scrolling, panel.getWidth());
+			BufferedImage image = new BufferedImage(242, 300, BufferedImage.TYPE_INT_RGB);
+			Graphics2D graphics = image.createGraphics();
+			panel.getWrappedPanel().printAll(graphics);
+			graphics.dispose();
+			try
+			{
+				ImageIO.write(image, "png", new File("build/panel/short.png"));
+			}
+			catch (IOException e)
+			{
+				throw new UncheckedIOException(e);
+			}
+			panel.close();
+			frame.dispose();
+		});
 	}
 
 	private static DiaryView resynced(DiaryView view)

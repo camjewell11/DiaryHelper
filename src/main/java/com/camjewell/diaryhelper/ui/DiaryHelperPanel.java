@@ -6,6 +6,7 @@ import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.BorderLayout;
 import javax.swing.Box;
 import javax.swing.JPanel;
+import javax.swing.ScrollPaneConstants;
 import javax.swing.SwingUtilities;
 import net.runelite.api.Skill;
 import net.runelite.client.game.SkillIconManager;
@@ -31,6 +32,8 @@ public class DiaryHelperPanel extends PluginPanel
 		this.icons = icons;
 		setLayout(new BorderLayout());
 		add(content, BorderLayout.NORTH);
+		// Otherwise everything gets wider in the views that are too short to scroll
+		getScrollPane().setVerticalScrollBarPolicy(ScrollPaneConstants.VERTICAL_SCROLLBAR_ALWAYS);
 	}
 
 	public void show(DiaryView view)

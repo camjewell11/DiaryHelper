@@ -164,11 +164,4 @@ public enum Boost
 				return flat + baseLevel * percent / 100;
 		}
 	}
-
-	/** Shown in the config list. */
-	@Override
-	public String toString()
-	{
-		return displayName;
-	}
 }

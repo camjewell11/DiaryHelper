@@ -32,7 +32,8 @@ final class SkillsView
 		}
 		List<SkillSummary.SkillGoals> skills = SkillSummary.of(view, GOALS_PER_SKILL);
 		content.add(Ui.body(skills.isEmpty() ? "No open task needs a higher level."
-			: "The next levels your open tasks need. Click a skill to see its tasks.", Ui.MUTED, Ui.CONTENT_WIDTH));
+			: "The next levels your open tasks need. A level unlocks a task when nothing else is missing. "
+				+ "Click a skill to see its tasks.", Ui.MUTED, Ui.CONTENT_WIDTH));
 
 		for (SkillSummary.SkillGoals skill : skills)
 		{
@@ -46,13 +47,23 @@ final class SkillsView
 			{
 				card.add(Box.createVerticalStrut(4));
 				card.add(Ui.row(
-					Ui.label("Level " + goal.getLevel() + ": " + goal.getTasks()
-						+ (goal.getTasks() == 1 ? " task" : " tasks"), goal.getReady() > 0 ? Ui.TEXT : Ui.MUTED, Ui.BODY),
-					goal.getReady() == 0 ? null : Ui.pill("+" + goal.getReady() + " now", Ui.color(TaskStatus.CAN_DO))));
+					Ui.label("Level " + goal.getLevel(), Ui.TEXT, Ui.BODY),
+					Ui.label(effect(goal), goal.getReady() > 0 ? Ui.color(TaskStatus.CAN_DO) : Ui.MUTED, Ui.BODY)));
 			}
 			Ui.onClick(card, () -> openTasks.accept(skill.getSkill()));
 			content.add(Box.createVerticalStrut(Ui.GAP));
 			content.add(card);
 		}
+	}
+
+	/** What reaching the level does for the tasks that ask for it. */
+	private static String effect(SkillSummary.Goal goal)
+	{
+		String tasks = goal.getTasks() == 1 ? " task" : " tasks";
+		if (goal.getReady() == 0)
+		{
+			return goal.getTasks() + tasks + (goal.getTasks() == 1 ? " needs more" : " need more");
+		}
+		return "Unlocks " + (goal.getReady() < goal.getTasks() ? goal.getReady() + " of " : "") + goal.getTasks() + tasks;
 	}
 }

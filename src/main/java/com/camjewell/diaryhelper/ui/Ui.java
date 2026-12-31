@@ -38,6 +38,8 @@ final class Ui
 	/** Between cards. */
 	static final int GAP = 8;
 	private static final int INDENT = 10;
+	/** Room for letters such as W, which start slightly left of where they are drawn. */
+	private static final int OVERHANG = 2;
 
 	static final Color PAGE = ColorScheme.DARK_GRAY_COLOR;
 	static final Color CARD = ColorScheme.DARKER_GRAY_COLOR;
@@ -230,7 +232,7 @@ final class Ui
 		area.setFocusable(false);
 		area.setHighlighter(null);
 		area.setOpaque(false);
-		area.setBorder(BorderFactory.createEmptyBorder(1, 0, 2, 0));
+		area.setBorder(BorderFactory.createEmptyBorder(1, OVERHANG, 2, 0));
 		area.setForeground(color);
 		area.setFont(font);
 		area.setCursor(null);

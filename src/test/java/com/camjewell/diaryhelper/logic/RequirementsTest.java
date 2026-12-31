@@ -57,6 +57,19 @@ public class RequirementsTest
 			1, new Requirements.ManualCheck("rank"), Fixtures.skill(Skill.CRAFTING, 53))));
 	}
 
+	/** +3 Thieving has a guaranteed boost; +4 takes a spicy stew. */
+	@Test
+	public void settingDecidesWhichBoostsCount()
+	{
+		DiaryTask three = Fixtures.task("a", Tier.EASY, "A", 1, Fixtures.skill(Skill.THIEVING, 53));
+		DiaryTask four = Fixtures.task("b", Tier.EASY, "B", 1, Fixtures.skill(Skill.THIEVING, 54));
+		assertEquals(TaskStatus.CAN_BOOST, status(LEVEL_50, BoostChoice.EVERY.getPool(), Set.of(), three));
+		assertEquals(TaskStatus.CAN_BOOST, status(LEVEL_50, BoostChoice.EVERY.getPool(), Set.of(), four));
+		assertEquals(TaskStatus.CAN_BOOST, status(LEVEL_50, BoostChoice.RELIABLE.getPool(), Set.of(), three));
+		assertEquals(TaskStatus.MISSING, status(LEVEL_50, BoostChoice.RELIABLE.getPool(), Set.of(), four));
+		assertEquals(TaskStatus.MISSING, status(LEVEL_50, BoostChoice.NONE.getPool(), Set.of(), three));
+	}
+
 	/** 85 to 90 Smithing takes a spicy stew, whether or not the player selected it. */
 	@Test
 	public void marksLevelsThatAnyBoostCouldReach()
