@@ -10,6 +10,7 @@ import java.awt.Cursor;
 import java.awt.Dimension;
 import java.awt.Font;
 import java.awt.GridLayout;
+import java.awt.Rectangle;
 import java.awt.RenderingHints;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
@@ -215,6 +216,12 @@ final class Ui
 			public Dimension getMaximumSize()
 			{
 				return new Dimension(Integer.MAX_VALUE, getPreferredSize().height);
+			}
+
+			/** The hidden text cursor asks for this on every layout, which would scroll the whole panel. */
+			@Override
+			public void scrollRectToVisible(Rectangle area)
+			{
 			}
 		});
 		area.setLineWrap(true);

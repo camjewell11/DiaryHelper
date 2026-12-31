@@ -63,6 +63,14 @@ public class DiaryView
 			&& account.toBuilder().clearItems().build().equals(other.account.toBuilder().clearItems().build());
 	}
 
+	/** Keeps whether each region is synced, but not when. */
+	public DiaryView withoutSyncTimes()
+	{
+		return new DiaryView(loggedIn, account, regions.stream()
+			.map(region -> new RegionView(region.getRegion(), region.isSynced() ? 0L : null, region.getTasks()))
+			.collect(Collectors.toList()));
+	}
+
 	public static DiaryView create(List<DiaryRegion> regions, @Nullable AccountSnapshot account,
 		Map<String, RegionProgress> progress, BoostPool boosts, boolean loggedIn)
 	{

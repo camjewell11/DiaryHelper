@@ -37,10 +37,18 @@ public class DiaryHelperPanel extends PluginPanel
 	{
 		DiaryView old = this.view;
 		this.view = view;
-		if (old == null || !old.sameApartFromItems(view) || itemsShownChanged(old, view))
+		if (old == null || !sameApartFromItems(old, view) || itemsShownChanged(old, view))
 		{
 			redraw();
 		}
+	}
+
+	private boolean sameApartFromItems(DiaryView old, DiaryView view)
+	{
+		// Only a region's own page shows when it was synced
+		boolean showsTime = state.getTab() == PanelState.Tab.DIARIES && !state.getRegionId().isEmpty();
+		return showsTime ? old.sameApartFromItems(view)
+			: old.withoutSyncTimes().sameApartFromItems(view.withoutSyncTimes());
 	}
 
 	/** Stops pending work before the panel is thrown away. */

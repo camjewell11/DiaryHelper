@@ -13,18 +13,25 @@ import com.camjewell.diaryhelper.logic.TaskQuery;
 import com.camjewell.diaryhelper.logic.TaskStatus;
 import java.awt.Component;
 import java.awt.Container;
+import java.awt.Dimension;
 import java.awt.Graphics2D;
+import java.awt.GraphicsEnvironment;
 import java.awt.image.BufferedImage;
 import java.io.File;
 import java.io.IOException;
 import java.io.UncheckedIOException;
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.stream.Collectors;
 import javax.imageio.ImageIO;
+import javax.swing.JFrame;
 import javax.swing.JPanel;
+import javax.swing.JScrollBar;
+import javax.swing.JScrollPane;
 import javax.swing.SwingUtilities;
 import net.runelite.api.QuestState;
 import net.runelite.api.Skill;
@@ -35,6 +42,7 @@ import net.runelite.http.api.RuneLiteAPI;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
+import static org.junit.Assume.assumeFalse;
 import org.junit.Test;
 
 /**
@@ -198,6 +206,82 @@ public class PanelTest
 		state.getQuery().setSkill(Skill.SMITHING);
 		AccountSnapshot account = Fixtures.account(85, QuestState.NOT_STARTED);
 		draw("boostable", state, Fixtures.view(account, BoostPool.none(), Set.of(), REGIONS));
+	}
+
+	/** Syncing again, as opening a journal does, must not move what the player is looking at. */
+	@Test
+	public void staysInPlaceWhenDataChanges() throws Exception
+	{
+		assumeFalse(GraphicsEnvironment.isHeadless());
+		DiaryView before = view();
+		Set<String> done = new HashSet<>();
+		REGIONS.forEach(region -> region.getTasks().stream().limit(12).forEach(task -> done.add(task.getId())));
+		DiaryView synced = resynced(before);
+		DiaryView progressed = Fixtures.view(Fixtures.account(61, QuestState.IN_PROGRESS), BoostPool.none(), done, REGIONS);
+		for (String place : List.of("DIARIES", "TASKS", "SKILLS", "REGION"))
+		{
+			saved.clear();
+			PanelState state = state();
+			state.setTab(place.equals("REGION") ? PanelState.Tab.DIARIES : PanelState.Tab.valueOf(place));
+			state.setRegionId(place.equals("REGION") ? "VARROCK" : "");
+			state.toggle("VARROCK:HARD");
+			state.toggle("VARROCK:ELITE");
+			for (DiaryView next : List.of(synced, progressed))
+			{
+				assertEquals(place, List.of(), movesDuring(state, before, next));
+			}
+		}
+	}
+
+	private static DiaryView resynced(DiaryView view)
+	{
+		return new DiaryView(view.isLoggedIn(), view.getAccount(), view.getRegions().stream()
+			.map(region -> new DiaryView.RegionView(region.getRegion(), region.getSyncedAt() + 60_000, region.getTasks()))
+			.collect(Collectors.toList()));
+	}
+
+	/** Every scroll position the panel passes through. */
+	private static List<Integer> movesDuring(PanelState state, DiaryView before, DiaryView after) throws Exception
+	{
+		DiaryHelperPanel[] panel = new DiaryHelperPanel[1];
+		JFrame[] frame = new JFrame[1];
+		SwingUtilities.invokeAndWait(() ->
+		{
+			RuneLiteLAF.setup();
+			panel[0] = new DiaryHelperPanel(state, new SkillIconManager());
+			// Packed but never shown, so the layout runs as it does in the client
+			frame[0] = new JFrame();
+			frame[0].add(panel[0].getWrappedPanel());
+			panel[0].getWrappedPanel().setPreferredSize(new Dimension(242, 500));
+			frame[0].pack();
+			panel[0].show(before);
+			panel[0].onActivate();
+		});
+		settle();
+		JScrollBar bar = ((JScrollPane) SwingUtilities.getAncestorOfClass(JScrollPane.class, panel[0])).getVerticalScrollBar();
+		SwingUtilities.invokeAndWait(() -> bar.setValue(300));
+		settle();
+		List<Integer> moves = new ArrayList<>();
+		bar.addAdjustmentListener(e -> moves.add(e.getValue()));
+		SwingUtilities.invokeAndWait(() -> panel[0].show(after));
+		settle();
+		SwingUtilities.invokeAndWait(() ->
+		{
+			panel[0].close();
+			frame[0].dispose();
+		});
+		return moves;
+	}
+
+	/** Lets everything that is queued run, and whatever that queues. */
+	private static void settle() throws Exception
+	{
+		for (int i = 0; i < 5; i++)
+		{
+			SwingUtilities.invokeAndWait(() ->
+			{
+			});
+		}
 	}
 
 	private static FlatButton button(Container container, String text)

@@ -36,7 +36,6 @@ tasks.withType(JavaCompile).configureEach {
 test {
 	// The launcher has the usual name but isn't a test
 	exclude '**/DiaryHelperPluginTest*'
-	systemProperty 'java.awt.headless', 'true'
 }
 
 tasks.register('run', JavaExec) {
